@@ -1,7 +1,7 @@
 Quick Links
 - [Home](Home)
 - [Pokemon](Pokemon)
-- [Type Chart](Type-Chart)
+- [Types](Types)
 - [Moves](Moves)
 - [Abilities](Abilities)
 - [Items](Items)
