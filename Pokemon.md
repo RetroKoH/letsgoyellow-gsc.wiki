@@ -1,6 +1,6 @@
 Here is a list of all 255 Pokemon included in Let's Go Yellow, sorted in Expanded Pokedex Order. Note that there are four original Pokemon in this list, serving as new evolutions to existing Pokemon. Their existence is story-related. Despite the added capability of supporting more than 255 Pokemon thanks to Polished Crystal's 9-bit Pokemon index system, no more will be added to this list.
 
-1. [Bulbasaur](./Bulbasaur)
+1. [Bulbasaur](Bulbasaur)
 1. Ivysaur
 1. Venusaur
 1. Charmander
