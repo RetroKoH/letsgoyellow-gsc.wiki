@@ -84,3 +84,6 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * Snubbull
 * Granbull
 * Ursaluna
+
+# Type Master
+The Normal Type Master is [Silas](Master_Trainer_Silas). He is found in Fuchsia City, at the Safari Zone Zoo.
