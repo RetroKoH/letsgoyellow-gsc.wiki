@@ -86,4 +86,4 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * Ursaluna
 
 # Type Master
-The Normal Type Master is [Silas](Master Trainer Silas). He is found in Fuchsia City, at the Safari Zone Zoo.
+The Normal Type Master is [Silas](Master-Trainer-Silas). He is found in Fuchsia City, at the Safari Zone Zoo.
