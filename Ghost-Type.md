@@ -24,7 +24,7 @@ If the user has the Ability Scrappy or Night Vision, their Normal- and Fighting-
 Ghost-type Pokémon are immune to effects that prevent recall or escape (such as Mean Look and Shadow Tag), and they are also guaranteed to flee from any wild battle regardless of their Speed stat.
 
 # Pokemon
-There are 41 Ghost-type Pokémon in Let's Go: Yellow.
+There are 9 Ghost-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ghost-type Pokémon
 These Pokémon have no secondary typing.
