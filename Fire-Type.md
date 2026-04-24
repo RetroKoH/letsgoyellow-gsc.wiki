@@ -1,4 +1,4 @@
-<img width="96" height="96" alt="FireIcon" src="https://github.com/user-attachments/assets/02310d9e-3e50-4222-a746-32dd50d7ccad" />
+<img width="64" height="64" alt="FireIcon" src="https://github.com/user-attachments/assets/02310d9e-3e50-4222-a746-32dd50d7ccad" />
 
 The **Fire** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
