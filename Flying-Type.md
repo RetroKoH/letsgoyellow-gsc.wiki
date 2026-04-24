@@ -1,0 +1,78 @@
+<img width="64" height="64" alt="1776943840278167598842004583189" src="https://github.com/user-attachments/assets/b974b40b-90b5-434e-8101-252bbee14bf1" />
+
+The **Flying** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Flying-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| None | Rock<br>Steel | Ghost |
+
+## Defensive Properties
+Flying-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Fighting | None | Ghost |
+
+## Additional Properties
+Flying-type Pokémon are not considered grounded for effects that affect grounded Pokémon (e.g. entry hazards). This makes Flying-type Pokémon immune to the Ability Arena Trap and all entry hazards (except Stealth Rock). If Flying-type Pokémon lose their ungrounded status by methods like holding Iron Ball, they also lose their immunity to Ground-type Pokémon in addition to those benefitted from being ungrounded.
+
+# Pokemon
+There are 41 Flying-type Pokémon in Let's Go: Yellow.
+
+## Pure Flying-type Pokémon
+These Pokémon have no secondary typing.
+* Hoothoot
+* Noctowl
+
+## Dual-type Primary Flying Pokémon
+These Pokémon have two types, with Flying as the primary type. If "Secondary STAB" is enabled, the Flying type will receive a full 1.5x STAB modifier.
+* Pidgey
+* Pidgeotto
+* Pidgeot
+* Spearow
+* Fearow
+* Murkrow
+* Honchkrow
+
+## Dual-type Secondary Flying Pokémon
+These Pokémon have two types, with Flying as the secondary type. If "Secondary STAB" is enabled, the Flying type will receive a reduced 1.25x STAB modifier.
+* Charizard
+* Butterfree
+* Zubat
+* Golbat
+* Crobat
+* Farfetch'd
+* Doduo
+* Dodrio
+* Scyther
+* Gyarados
+* Aerodactyl
+* Articuno
+* Galarian Articuno
+* Zapdos
+* Galarian Zapdos
+* Moltres
+* Galarian Moltres
+* Dragonite
+* Ledyba
+* Ledian
+* Togetic
+* Togekiss
+* Natu
+* Xatu
+* Hoppip
+* Skiploom
+* Jumpluff
+* Yanma
+* Yanmega
+* Gligar
+* Gliscor
+* Skarmory
+
+# Type Master
+The Flying Type Master is [Walker](Master-Trainer-Walker). He is found in Vermilion City, not far from the harbor.
