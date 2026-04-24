@@ -2,26 +2,32 @@
 
 # Team
 ### Hitmontop
-* Item: Eject Button
-* Ability: Intimidate
-* Moves: Fake Out, Helping Hand, Rapid Spin, Close Combat
+* **Item:** Eject Button
+* **Ability:** Intimidate
+* **Nature:** Jolly (+Spe, -SpA)
+* **Moves:** Fake Out, Helping Hand, Rapid Spin, Close Combat
 ### Machamp
-* Item: Choice Band
-* Ability: No Guard
-* Moves: Dynamic Punch, Stone Edge, Bullet Punch, Earthquake
+* **Item:** Choice Band
+* **Ability:** No Guard
+* **Nature:** Adamant (+Atk, -SpA)
+* **Moves:** Dynamic Punch, Stone Edge, Bullet Punch, Earthquake
 ### Sirfetch'd
-* Item: Leek
-* Ability: Scrappy
-* Moves: Close Combat, X-Scissor, Leaf Blade, Night Slash
+* **Item:** Leek
+* **Ability:** Scrappy
+* **Nature:** Adamant (+Atk, -SpA)
+* **Moves:** Close Combat, X-Scissor, Leaf Blade, Night Slash
 ### Hitmonlee
-* Item: White Herb
-* Ability: Unburden
-* Moves: Fake Out, High Jump Kick, Blaze Kick, Stone Edge
+* **Item:** White Herb
+* **Ability:** Unburden
+* **Nature:** Jolly (+Spe, -SpA)
+* **Moves:** Fake Out, High Jump Kick, Blaze Kick, Stone Edge
 ### Hitmonchan
-* Item: Assault Vest
-* Ability: Iron Fist
-* Moves: Drain Punch, Fire Punch, Ice Punch, Thunder Punch
+* **Item:** Assault Vest
+* **Ability:** Iron Fist
+* **Nature:** Impish (+Def, -SpA)
+* **Moves:** Drain Punch, Fire Punch, Ice Punch, Thunder Punch
 ### Poliwrath
-* Item: Sitrus Berry
-* Ability: Water Absorb
-* Moves: Belly Drum, Drain Punch, Liquidation, Ice Punch
+* **Item:** Sitrus Berry
+* **Ability:** Water Absorb
+* **Nature:** Careful (+SpD, -SpA)
+* **Moves:** Belly Drum, Drain Punch, Liquidation, Ice Punch
