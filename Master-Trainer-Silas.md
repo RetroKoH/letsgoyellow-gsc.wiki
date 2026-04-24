@@ -17,17 +17,11 @@
 * Item: Guts
 * Ability: Flame Orb
 * Moves: Facade, Earthquake, Drain Punch, Swords Dance
-### Tauros
-* Item: Life Orb
-* Ability: Sheer Force
-* Moves: Body Slam, Stampede, Close Combat, Iron Head
 ### Ditto
 * Item: Metal Powder
 * Ability: Imposter
 * Moves: Transform
-
-# Dialogue
-...
-
-# Move Tutor
-...
+### Tauros
+* Item: Life Orb
+* Ability: Sheer Force
+* Moves: Body Slam, Stampede, Close Combat, Iron Head
