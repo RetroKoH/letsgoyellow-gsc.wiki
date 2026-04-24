@@ -75,4 +75,4 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * Ursaluna
 
 # Type Master
-The Normal Type Master is [Silas](Master-Trainer-Silas). He is found in Pallet Town, just outside the Lab.
+The Normal Type Master is [Silas](Master-Trainer-Silas). He is found in Pallet Town, near Route 1.
