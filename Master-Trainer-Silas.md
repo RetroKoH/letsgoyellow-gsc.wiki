@@ -1,4 +1,4 @@
-**Silas** is the Master Trainer of the [Normal type](./Normal-Type). He is found in Fuchsia City, at the Safari Zone Zoo, after the player has defeated the Elite 4 and become Champion.
+**Silas** is the Master Trainer of the [Normal type](./Normal-Type). He is found in Pallet Town near Route 1, after the player has defeated the Elite 4 and become Champion.
 
 # Team
 ### Porygon2
