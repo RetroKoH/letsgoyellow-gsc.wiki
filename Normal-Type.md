@@ -7,27 +7,16 @@ The **Normal** type is one of 18 types in Let's Go: Yellow.
 ## Offensive Properties
 Normal-type moves have the following effectiveness properties against these Pokémon types:
 
-**Super Effective (2x):**  
-None
-
-**Not Very Effective (0.5x):**  
-Rock  
-Steel
-
-**Ineffective (0x):**  
-Ghost
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| None | Rock<br>Steel | Ghost |
 
 ## Defensive Properties
 Normal-type Pokémon have the following interaction properties with these move types:
 
-**Weaknesses (2x):**  
-Fighting
-
-**Resistances (0.5x):**  
-None
-
-**Immunities (0x):**  
-Ghost
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Fighting | None | Ghost |
 
 ## Additional Properties
 If the user has the Ability Scrappy or Night Vision, their Normal-type moves will deal ×1 damage to Ghost-type Pokémon.
