@@ -1,0 +1,57 @@
+<img width="64" height="64" alt="DarkIcon" src="https://github.com/user-attachments/assets/897e5759-a368-4cc6-b8c7-5c48c7d2d53c" />
+
+The **Dark** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Dark-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| Psychic<br>Ghost | Fighting<br>Dark<br>Fairy | None |
+
+## Defensive Properties
+Dark-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Fighting<br>Bug<br>Fairy | Dark<br>Ghost | Psychic |
+
+## Additional Properties
+If the user has the Ability Night Vision, their Psychic-type moves will deal ×1 damage to Dark-type Pokémon.  
+
+Dark-type Pokémon are immune to opposing Pokémon's moves that gain priority due to the Ability Prankster.
+
+# Pokemon
+There are 18 Dark-type Pokémon in Let's Go: Yellow.
+
+## Pure Dark-type Pokémon
+These Pokémon have no secondary typing.
+* Alolan Meowth
+* Alolan Persian
+* Umbreon
+
+## Dual-type Primary Dark Pokémon
+These Pokémon have two types, with Dark as the primary type. If "Secondary STAB" is enabled, the Dark type will receive a full 1.5x STAB modifier.
+* Alolan Rattata
+* Alolan Raticate
+* Sneasel
+* Weavile
+* Houndour
+* Houndoom
+* Galarian Moltres
+
+## Dual-type Secondary Dark Pokémon
+These Pokémon have two types, with Dark as the secondary type. If "Secondary STAB" is enabled, the Dark type will receive a reduced 1.25x STAB modifier.
+* Adnokana
+* Alolan Grimer
+* Alolan Muk
+* Hypno
+* Ariados
+* Murkrow
+* Honchkrow
+* Tyranitar
+
+# Type Master
+The Dark Type Master is [Karen](Master-Trainer-Karen). She is found just east of Celadon City.
