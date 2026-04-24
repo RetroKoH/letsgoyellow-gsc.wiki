@@ -22,7 +22,7 @@ Rock-type Pokémon have the following interaction properties with these move typ
 Sandstorm
 
 # Pokemon
-There are 41 Rock-type Pokémon in Let's Go: Yellow.
+There are 23 Rock-type Pokémon in Let's Go: Yellow.
 
 ## Pure Rock-type Pokémon
 There are no pure Rock-type Pokémon in Let's Go: Yellow.
