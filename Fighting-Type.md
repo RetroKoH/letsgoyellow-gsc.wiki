@@ -1,4 +1,4 @@
-<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/141918b2-0a18-4a06-b201-70047b75532b" />
+<img width="64" height="64" alt="FightingIcon" src="https://github.com/user-attachments/assets/141918b2-0a18-4a06-b201-70047b75532b" />
 
 The **Fighting** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
