@@ -1,4 +1,4 @@
-<img width="64" height="64" alt="1776943840278167598842004583189" src="https://github.com/user-attachments/assets/b974b40b-90b5-434e-8101-252bbee14bf1" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/cab62317-9c67-42d1-b3bf-a24b71fa231b" />
 
 The **Flying** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
