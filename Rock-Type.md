@@ -1,4 +1,4 @@
-<img width="96" height="96" alt="RockIcon" src="https://github.com/user-attachments/assets/7f37cf72-e83b-4ed6-8db9-16cad2df1367" />
+<img width="64" height="64" alt="RockIcon" src="https://github.com/user-attachments/assets/7f37cf72-e83b-4ed6-8db9-16cad2df1367" />
 
 The **Rock** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
@@ -36,8 +36,6 @@ These Pokémon have two types, with Rock as the primary type. If "Secondary STAB
 * Golem
 * Alolan Golem
 * Onix
-* Omanyte
-* Omastar
 * Kabuto
 * Kabutops
 * Aerodactyl
@@ -53,6 +51,8 @@ These Pokémon have two types, with Rock as the secondary type. If "Secondary ST
 * Rhydon
 * Rhyperior
 * Kleavor
+* Omanyte
+* Omastar
 * Shuckle
 * Magcargo
 
