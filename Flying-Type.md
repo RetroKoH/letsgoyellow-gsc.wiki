@@ -9,14 +9,14 @@ Flying-type moves have the following effectiveness properties against these Pok�
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| None | Rock<br>Steel | Ghost |
+| Fighting<br>Bug<br>Grass | Rock<br>Steel<br>Electric | None |
 
 ## Defensive Properties
 Flying-type Pokémon have the following interaction properties with these move types:
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Fighting | None | Ghost |
+| Rock<br>Electric<br>Ice | Fighting<br>Bug<br>Grass | Ground |
 
 ## Additional Properties
 Flying-type Pokémon are not considered grounded for effects that affect grounded Pokémon (e.g. entry hazards). This makes Flying-type Pokémon immune to the Ability Arena Trap and all entry hazards (except Stealth Rock). If Flying-type Pokémon lose their ungrounded status by methods like holding Iron Ball, they also lose their immunity to Ground-type Pokémon in addition to those benefitted from being ungrounded.
