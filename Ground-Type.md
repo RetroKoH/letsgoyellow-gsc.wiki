@@ -26,7 +26,7 @@ Ground-type Pokémon are also immune to damage from the Sandstorm weather condit
 Ground-type moves cannot hit Pokémon under the effects of Magnet Rise or Telekinesis, the Air Balloon item, or the Abilities Levitate or Earth Eater, though all Pokémon except those with Earth Eater lose their immunity to Ground-type moves when they are grounded (such as by holding an Iron Ball). Ground-type moves will also affect Flying-type Pokémon when they lose their ungrounded status.
 
 # Pokemon
-There are 41 Ground-type Pokémon in Let's Go: Yellow.
+There are 32 Ground-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ground-type Pokémon
 These Pokémon have no secondary typing.
