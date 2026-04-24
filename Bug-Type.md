@@ -1,4 +1,4 @@
-<img width="96" height="96" alt="BugIcon" src="https://github.com/user-attachments/assets/8dd9dbac-411c-475c-bb0c-391d78857409" />
+<img width="64" height="64" alt="BugIcon" src="https://github.com/user-attachments/assets/8dd9dbac-411c-475c-bb0c-391d78857409" />
 
 The **Bug** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
