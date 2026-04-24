@@ -1,4 +1,4 @@
-<img width="96" height="96" alt="GroundIcon" src="https://github.com/user-attachments/assets/56f71d03-6a3d-4c51-b427-9a902599e48e" />
+<img width="64" height="64" alt="GroundIcon" src="https://github.com/user-attachments/assets/56f71d03-6a3d-4c51-b427-9a902599e48e" />
 
 The **Ground** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
