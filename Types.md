@@ -49,10 +49,6 @@ Here is a list of all 18 types Let's Go Yellow, sorted by index. Each type page 
 <img width="96" height="32" alt="WaterIC_PE" src="https://github.com/user-attachments/assets/51fd9d72-3860-4b10-a5db-de9022b37cd4" />
 </a>
 <br>
-<a href="./Water-Type">
-<img width="96" height="32" alt="WaterIC_PE" src="https://github.com/user-attachments/assets/51fd9d72-3860-4b10-a5db-de9022b37cd4" />
-</a>
-<br>
 <a href="./Grass-Type">
 <img width="96" height="32" alt="GrassIC_PE" src="https://github.com/user-attachments/assets/2f7d8cde-d592-49cc-87fd-420d7c49824b" />
 </a>
