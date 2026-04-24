@@ -1,0 +1,61 @@
+<img width="96" height="96" alt="BugIcon" src="https://github.com/user-attachments/assets/8dd9dbac-411c-475c-bb0c-391d78857409" />
+
+The **Bug** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Bug-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| Dark<br>Grass<br>Psychic | Fighting<br>Flying<br>Poison<br>Steel<br>Fire<br>Ghost<br>Fairy | None |
+
+## Defensive Properties
+Bug-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Flying<br>Rock<br>Fire | Fighting<br>Ground<br>Grass | None |
+
+## Additional Properties
+Bug-type Pokemon are immune to being Confused. (_New_)
+
+# Pokemon
+There are 24 Bug-type Pokémon in Let's Go: Yellow.
+
+## Pure Bug-type Pokémon
+These Pokémon have no secondary typing.
+* Caterpie
+* Metapod
+
+## Dual-type Primary Bug Pokémon
+These Pokémon have two types, with Bug as the primary type. If "Secondary STAB" is enabled, the Bug type will receive a full 1.5x STAB modifier.
+* Butterfree
+* Weedle
+* Kakuna
+* Beedrill
+* Paras
+* Parasect
+* Scyther
+* Scizor
+* Kleavor
+* Pinsir
+* Ledyba
+* Ledian
+* Spinarak
+* Ariados
+* Yanma
+* Yanmega
+* Pineco
+* Forretress
+* Shuckle
+* Heracross
+
+## Dual-type Secondary Bug Pokémon
+These Pokémon have two types, with Bug as the secondary type. If "Secondary STAB" is enabled, the Bug type will receive a reduced 1.25x STAB modifier.
+* Venonat
+* Venomoth
+
+# Type Master
+The Bug Type Master is [Bugsy](Master-Trainer-Bugsy). He is found in Viridian Forest.
