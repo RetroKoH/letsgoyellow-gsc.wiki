@@ -53,4 +53,4 @@ These Pokémon have two types, with Steel as the secondary type. If "Secondary S
 * Forretress
 
 # Type Master
-The Steel Type Master is [Silas](Master-Trainer-Silas). He is found in Fuchsia City, at the Safari Zone Zoo.
+The Steel Type Master is [Jasmine](Master-Trainer-Jasmine). She is found in Pallet Town.
