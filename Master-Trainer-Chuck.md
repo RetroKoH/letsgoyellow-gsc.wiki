@@ -1,4 +1,4 @@
-**Chuck** is the Master Trainer of the Fighting type. He is found in Saffron City, at the Fighting Dojo, after the player has defeated the Elite 4 and become Champion.
+**Chuck** is the Master Trainer of the [Fighting type](./Fighting-Type). He is found in Saffron City, at the Fighting Dojo, after the player has defeated the Elite 4 and become Champion.
 
 # Team
 ### Hitmontop
