@@ -70,4 +70,4 @@ These Pokémon have two types, with Ground as the secondary type. If "Secondary 
 * Pupitar
 
 # Type Master
-The Ground Type Master is [Silas](Master-Trainer-Russel). He is found outside on Route 2, outside of Diglett's Cave.
+The Ground Type Master is [Russel](Master-Trainer-Russel). He is found outside on Route 2, outside of Diglett's Cave.
