@@ -1,6 +1,6 @@
 <img width="64" height="64" alt="1776943840278167598842004583189" src="https://github.com/user-attachments/assets/b974b40b-90b5-434e-8101-252bbee14bf1" />
 
-The **Normal** type is one of 18 types in Let's Go: Yellow.
+The **Normal** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
 # Battle Properties
 
