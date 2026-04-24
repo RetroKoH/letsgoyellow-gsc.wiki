@@ -1,0 +1,48 @@
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/1c01e384-a990-4181-9854-08e08d61163e" />
+
+The **Ghost** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Ghost-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| Psychic<br>Ghost | Dark | Normal |
+
+## Defensive Properties
+Ghost-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Dark<br>Ghost | Poison<br>Bug | Normal<br>Fighting |
+
+## Additional Properties
+If the user has the Ability Scrappy or Night Vision, their Normal- and Fighting-type moves will deal ×1 damage to Ghost-type Pokémon, and their Ghost-type moves will deal x1 damage to Normal-type Pokémon.
+
+Ghost-type Pokémon are immune to effects that prevent recall or escape (such as Mean Look and Shadow Tag), and they are also guaranteed to flee from any wild battle regardless of their Speed stat.
+
+# Pokemon
+There are 41 Ghost-type Pokémon in Let's Go: Yellow.
+
+## Pure Ghost-type Pokémon
+These Pokémon have no secondary typing.
+* Misdreavus
+
+## Dual-type Primary Ghost Pokémon
+These Pokémon have two types, with Ghost as the primary type. If "Secondary STAB" is enabled, the Ghost type will receive a full 1.5x STAB modifier.
+* Paraspect
+* Gastly
+* Haunter
+* Gengar
+* Mismagius
+
+## Dual-type Secondary Ghost Pokémon
+These Pokémon have two types, with Ghost as the secondary type. If "Secondary STAB" is enabled, the Ghost type will receive a reduced 1.25x STAB modifier.
+* Ninetales
+* Annihilape
+* Alolan Marowak
+
+# Type Master
+The Ghost Type Master is [Morty](Master-Trainer-Morty). He is found in Lavender Tower's Pokémon Tower.
