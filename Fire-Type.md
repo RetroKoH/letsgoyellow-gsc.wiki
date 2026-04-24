@@ -1,4 +1,4 @@
-<img width="64" height="64" alt="FireIcon" src="https://github.com/user-attachments/assets/b974b40b-90b5-434e-8101-252bbee14bf1" />
+<img width="96" height="96" alt="FireIcon" src="https://github.com/user-attachments/assets/02310d9e-3e50-4222-a746-32dd50d7ccad" />
 
 The **Fire** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
@@ -9,17 +9,19 @@ Fire-type moves have the following effectiveness properties against these Pokém
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| None | Fire<br>Fire | Ghost |
+| Bug<br>Steel<br>Grass<br>Ice | Rock<br>Fire<br>Water<br>Dragon | None |
 
 ## Defensive Properties
 Fire-type Pokémon have the following interaction properties with these move types:
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Fighting | None | Ghost |
+| Ground<br>Rock<br>Water | Bug<br>Steel<br>Fire<br>Grass<br>Ice<br>Fairy | None |
 
 ## Additional Properties
-If the user has the Ability Scrappy or Night Vision, their Fire-type moves will deal ×1 damage to Ghost-type Pokémon.
+Fire-type Pokémon cannot get burned.
+
+Fire-type attacks have their base power increased by 50% in harsh sunlight, and decreased by 50% in rain.
 
 # Pokemon
 There are 22 Fire-type Pokémon in Let's Go: Yellow.
