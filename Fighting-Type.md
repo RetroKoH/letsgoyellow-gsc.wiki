@@ -21,7 +21,7 @@ Fighting-type Pokémon have the following interaction properties with these move
 ## Additional Properties
 If the user has the Ability Scrappy or Night Vision, their Fighting-type moves will deal ×1 damage to Ghost-type Pokémon.
 
-# Pokemon
+# Pokémon
 There are 20 Fighting-type Pokémon in Let's Go: Yellow.
 
 ## Pure Fighting-type Pokémon
