@@ -6,3 +6,5 @@ Mega Launcher boosts the base power of pulse moves used by a Pokémon with this 
 * Squirtle (_Hidden_)*
 * Wartortle (_Hidden_)*
 * Blastoise (_Hidden_)*
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
