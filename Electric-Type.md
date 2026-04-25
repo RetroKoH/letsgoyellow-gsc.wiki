@@ -1,0 +1,40 @@
+<img width="64" height="64" alt="17770851959622018447125262961372" src="https://github.com/user-attachments/assets/ab492f8d-862c-4673-ae45-69c4d1f72e87" />
+
+The **Electric** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Electric-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| Flying<br>Water | Grass<br>Electric<br>Dragon | Ground |
+
+## Defensive Properties
+Electric-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Ground | Steel<br>Flying<br>Electric | None |
+
+## Additional Properties
+Electric Pokémon can't be Paralyzed.
+
+# Pokémon
+There are 22 Electric-type Pokémon in Let's Go: Yellow.
+
+## Pure Electric-type Pokémon
+These Pokémon have no secondary typing.
+* ...
+
+## Dual-type Primary Electric Pokémon
+These Pokémon have two types, with Electric as the primary type. If "Secondary STAB" is enabled, the Electric type will receive a full 1.5x STAB modifier.
+* ...
+
+## Dual-type Secondary Electric Pokémon
+These Pokémon have two types, with Electric as the secondary type. If "Secondary STAB" is enabled, the Electric type will receive a reduced 1.25x STAB modifier.
+* ...
+
+# Type Master
+The Electric Type Master is [Wattson](Master-Trainer-Wattson). He is found at the Power Plant.
