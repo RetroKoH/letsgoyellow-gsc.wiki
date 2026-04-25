@@ -17,3 +17,7 @@ A Pokémon with this Ability can always flee and use Teleport successfully, rega
 * Sentret
 * Furret
 * Snubbull
+
+# Pokémon that no longer have Run Away
+* Ponyta
+* Rapidash
