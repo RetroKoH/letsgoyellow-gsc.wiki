@@ -4,6 +4,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Chlorophyll](Chlorophyll)
 * [Compound Eyes](Compound-Eyes)
 * [Honey Gather](Honey-Gather)
+* [Magnet Pull](Magnet-Pull)
 * [Overgrow](Overgrow)
 * [Rain Dish](Rain-Dish)
 * [Run Away](Run-Away)
