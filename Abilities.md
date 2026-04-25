@@ -7,6 +7,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Magnet Pull](Magnet-Pull)
 * [Mega Launcher](Mega-Launcher)
 * [Overgrow](Overgrow)
+* [Poison Point](Poison-Point)
 * [Rain Dish](Rain-Dish)
 * [Run Away](Run-Away)
 * [Solar Power](Solar-Power)
