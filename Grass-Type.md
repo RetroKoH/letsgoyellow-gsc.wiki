@@ -57,5 +57,30 @@ These Pokémon have two types, with Grass as the secondary type. If "Secondary S
 * Hisuian Voltorb
 * Hisuian Electrode
 
+# Moves
+There are 12 Grass-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Grass-type attacks are Special.
+
+## Physical
+* Bullet Seed
+* Leaf Blade
+* Power Whip
+* Razor Leaf
+
+## Special
+* Absorb
+* Chloroblast
+* Energy Ball
+* Leaf Storm
+* Mega Drain
+* Petal Dance
+* Solar Beam
+
+## Status
+* Growth
+* Leech Seed
+* Sleep Powder
+* Spore
+* Stun Spore
+
 # Type Master
 The Grass Type Master is [Julia](Master-Trainer-Julia). She is found in the Celadon Hotel.
