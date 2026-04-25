@@ -22,19 +22,39 @@ Electric-type Pokémon have the following interaction properties with these move
 Electric Pokémon can't be Paralyzed.
 
 # Pokémon
-There are 22 Electric-type Pokémon in Let's Go: Yellow.
+There are 23 Electric-type Pokémon in Let's Go: Yellow.
 
 ## Pure Electric-type Pokémon
 These Pokémon have no secondary typing.
-* ...
+* Pichu
+* Pikachu
+* Raichu
+* Voltorb
+* Electrode
+* Elekid
+* Electabuzz
+* Electivire
+* Jolteon
+* Mareep
+* Flaaffy 
 
 ## Dual-type Primary Electric Pokémon
 These Pokémon have two types, with Electric as the primary type. If "Secondary STAB" is enabled, the Electric type will receive a full 1.5x STAB modifier.
-* ...
+* Alolan Raichu
+* Magnemite
+* Magneton
+* Magnezone
+* Hisuian Voltorb
+* Hisuian Electrode
+* Ampharos
 
 ## Dual-type Secondary Electric Pokémon
 These Pokémon have two types, with Electric as the secondary type. If "Secondary STAB" is enabled, the Electric type will receive a reduced 1.25x STAB modifier.
-* ...
+* Alolan Geodude
+* Alolan Graveler
+* Alolan Golem
+* Chinchou
+* Lanturn
 
 # Type Master
 The Electric Type Master is [Wattson](Master-Trainer-Wattson). He is found at the Power Plant.
