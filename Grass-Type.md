@@ -58,7 +58,7 @@ These Pokémon have two types, with Grass as the secondary type. If "Secondary S
 * Hisuian Electrode
 
 # Moves
-There are 12 Grass-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Grass-type attacks are Special.
+There are 16 Grass-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Grass-type attacks are Special.
 
 ## Physical
 * Bullet Seed
