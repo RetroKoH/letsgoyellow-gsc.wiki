@@ -64,5 +64,30 @@ These Pokémon have two types, with Psychic as the secondary type. If "Secondary
 * Jynx
 * Hijynx
 
+# Moves
+There are 16 Psychic-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Psychic-type attacks are Special.
+
+## Physical
+* Psycho Cut
+* Zen Headbutt
+
+## Special
+* Confusion
+* Mirror Coat
+* Psybeam
+* Psychic
+* Psyshock
+
+## Status
+* Agility
+* Amnesia
+* Calm Mind
+* Hypnosis
+* Light Screen
+* Reflect
+* Rest
+* Teleport
+* Trick Room
+
 # Type Master
 The Psychic Type Master is [Will](Master-Trainer-Will). He is found in Saffron City.
