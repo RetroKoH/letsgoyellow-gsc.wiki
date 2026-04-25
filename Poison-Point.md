@@ -15,3 +15,5 @@ If a Pokémon with this Ability is hit by a multi-strike move that makes contact
 * Seadra
 * Paldean Wooper
 * Clodsire
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
