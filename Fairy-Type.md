@@ -55,5 +55,22 @@ These Pokémon have two types, with Fairy as the secondary type. If "Secondary S
 * Azumarill
 * Mismagius
 
+# Moves
+There are 7 Fairy-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fairy-type attacks are Special.
+
+## Physical
+* Play Rough
+
+## Special
+* Dazzling Gleam
+* Disarming Voice
+* Draining Kiss
+* Moonblast
+* Strange Steam
+
+## Status
+* Charm
+* Healing Light
+
 # Type Master
 The Fairy Type Master is [Mina](Master-Trainer-Mina). She is found at Mt. Moon Square.
