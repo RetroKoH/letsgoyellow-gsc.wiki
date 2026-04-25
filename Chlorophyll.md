@@ -20,3 +20,7 @@ During harsh sunlight, the effective Speed stat of Pokémon with Chlorophyll is 
 * Hoppip
 * Skiploom
 * Jumpluff
+
+
+# Pokémon that no longer have Chlorophyll
+* Vileplume
