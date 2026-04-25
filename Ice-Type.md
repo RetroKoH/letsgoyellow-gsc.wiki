@@ -21,8 +21,8 @@ Ice-type Pokémon have the following interaction properties with these move type
 ## Additional Properties
 The Defense stat of Ice-type Pokémon is increased by 50% during Hail. They also don't take damage in the weather condition.
 
-# Pokemon
-There are 22 Ice-type Pokémon in Let's Go: Yellow.
+# Pokémon
+There are 20 Ice-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ice-type Pokémon
 These Pokémon have no secondary typing.
@@ -43,7 +43,6 @@ These Pokémon have two types, with Ice as the primary type. If "Secondary STAB"
 * Swinub
 * Piloswine
 * Mamoswine
-
 
 ## Dual-type Secondary Ice Pokémon
 These Pokémon have two types, with Ice as the secondary type. If "Secondary STAB" is enabled, the Ice type will receive a reduced 1.25x STAB modifier.
