@@ -77,7 +77,7 @@ These Pokémon have two types, with Water as the secondary type. If "Secondary S
 * Kabutops
 
 # Moves
-There are 12 Water-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Water-type attacks are Physical.
+There are 12 Water-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Water-type attacks are Special.
 
 ## Physical
 * Aqua Jet
