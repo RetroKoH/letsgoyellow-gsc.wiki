@@ -53,5 +53,31 @@ These Pokémon have two types, with Fighting as the secondary type. If "Secondar
 * Poliwrath
 * Heracross
 
+# Moves
+There are 17 Fighting-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fighting-type attacks are Physical.
+
+## Physical
+* Body Press
+* Brick Break
+* Close Combat
+* Counter
+* Cross Chop
+* Double Kick
+* Drain Punch
+* Dynamic Punch
+* High Jump Kick
+* Low Kick
+* Low Sweep
+* Mach Punch
+* Seismic Toss
+* Superpower
+* Triple Kick
+
+## Special
+* Focus Blast
+
+## Status
+* Bulk Up
+
 # Type Master
 The Fighting Type Master is [Chuck](Master-Trainer-Chuck). He is found in Saffron City, at the Fighting Dojo.
