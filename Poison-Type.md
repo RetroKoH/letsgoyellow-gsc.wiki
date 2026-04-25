@@ -23,7 +23,7 @@ Poison-type Pokémon cannot become poisoned.
 
 When a Poison-type Pokémon uses the move Toxic, it cannot miss, bypassing accuracy checks and semi-invulnerable turns from moves such as Fly and Dig.
 
-# Pokemon
+# Pokémon
 There are 41 Poison-type Pokémon in Let's Go: Yellow.
 
 ## Pure Poison-type Pokémon
@@ -79,6 +79,30 @@ These Pokémon have two types, with Poison as the secondary type. If "Secondary 
 * Spinarak
 * Hisuian Sneasel
 * Sneasler
+
+# Moves
+There are 15 Poison-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Poison-type attacks are Physical.
+
+## Physical
+* Cross Poison
+* Gunk Shot
+* Poison Fang
+* Poison Jab
+* Poison Sting
+
+## Special
+* Acid
+* Clear Smog
+* Sludge
+* Sludge Bomb
+* Venoshock
+
+## Status
+* Acid Armor
+* Coil
+* Poison Gas
+* Poison Powder
+* Toxic
 
 # Type Master
 The Poison Type Master is [Janine](Master-Trainer-Janine). She is found in Fuchsia City, near Koga's Gym.
