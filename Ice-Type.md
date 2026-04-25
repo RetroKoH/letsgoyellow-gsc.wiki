@@ -19,7 +19,7 @@ Ice-type Pokémon have the following interaction properties with these move type
 | Fighting<br>Rock<br>Steel<br>Fire | Ice | None |
 
 ## Additional Properties
-N/A
+The Defense stat of Ice-type Pokémon is increased by 50% during Hail. They also don't take damage in the weather condition.
 
 # Pokemon
 There are 22 Ice-type Pokémon in Let's Go: Yellow.
