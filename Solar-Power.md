@@ -6,4 +6,6 @@ During harsh sunlight, Solar Power increases the Pokémon's Special Attack by 1.
 * Charmander (_Hidden_)
 * Charmeleon (_Hidden_)
 * Charizard (_Hidden_)
-* Solar Power (_Hidden_)*
+* Houndoom (_Hidden_)*
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
