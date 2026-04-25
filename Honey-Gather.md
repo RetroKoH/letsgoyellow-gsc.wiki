@@ -2,7 +2,7 @@
 
 Honey Gather prevents Bug- or Grass-type opponents from fleeing (including Teleport) or switching out as long as the user remains in battle. However, if a Pokémon with Honey Gather switches in, opponents are not prevented from switching out for that turn.
 
-Using U-turn, Volt Switch, Flip Turn, or Helping Hand will still cause the Pokémon to switch out. Holding a Shed Shell allows the Pokémon to switch out, but not flee or use either Teleport or Helping Hand. Having the Ability Run Away or holding a Smoke Ball allows the Pokémon to flee or switch out.
+Using U-turn, Volt Switch, Flip Turn, or Helping Hand will still cause the Pokémon to switch out. Holding a Shed Shell allows the Pokémon to switch out, but not flee or use either Teleport or Helping Hand. Having the Ability [Run Away](Run-Away) or holding a Smoke Ball allows the Pokémon to flee or switch out.
 
 If the player does not switch out a fainted Pokémon and instead attempts to flee, they will not be affected by a wild Pokémon with Shadow Tag.
 
