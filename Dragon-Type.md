@@ -39,5 +39,21 @@ These Pokémon have two types, with Dragon as the secondary type. If "Secondary 
 * Ampharos
 * Alolan Exeggutor
 
+# Moves
+There are 7 Dragon-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Dragon-type attacks are Special.
+
+## Physical
+* Dragon Claw
+* Dragon Tail
+* Outrage
+
+## Special
+* Draco Meteor
+* Dragon Breath
+* Dragon Pulse
+
+## Status
+* Dragon Dance
+
 # Type Master
 The Dragon Type Master is [Clair](Master-Trainer-Clair). She is found... somewhere...
