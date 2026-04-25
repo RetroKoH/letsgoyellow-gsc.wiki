@@ -58,7 +58,7 @@ These Pokémon have two types, with Fire as the secondary type. If "Secondary ST
 * Houndoom
 
 # Moves
-There are 12 Fire-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fire-type attacks are Physical.
+There are 12 Fire-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fire-type attacks are Special.
 
 ## Physical
 * Blaze Kick
