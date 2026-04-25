@@ -53,5 +53,26 @@ These Pokémon have two types, with Dark as the secondary type. If "Secondary ST
 * Honchkrow
 * Tyranitar
 
+# Moves
+There are 12 Dark-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Dark-type attacks are Physical.
+
+## Physical
+* Bite
+* Crunch
+* Foul Play
+* Knock Off
+* Night Slash
+* Pursuit
+* Sucker Punch
+
+## Special
+* Dark Pulse
+* Dream Eater
+* Snarl
+
+## Status
+* Nasty Plot
+* Taunt
+
 # Type Master
 The Dark Type Master is [Karen](Master-Trainer-Karen). She is found just east of Celadon City.
