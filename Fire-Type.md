@@ -23,7 +23,7 @@ Fire-type Pokémon cannot get burned.
 
 Fire-type attacks have their base power increased by 50% in harsh sunlight, and decreased by 50% in rain.
 
-# Pokemon
+# Pokémon
 There are 22 Fire-type Pokémon in Let's Go: Yellow.
 
 ## Pure Fire-type Pokémon
@@ -56,6 +56,27 @@ These Pokémon have two types, with Fire as the secondary type. If "Secondary ST
 * Paldean Tauros (Blaze)
 * Houndour
 * Houndoom
+
+# Moves
+There are 12 Fire-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fire-type attacks are Physical.
+
+## Physical
+* Blaze Kick
+* Fire Fang
+* Fire Punch
+* Flame Charge
+* Flare Blitz
+
+## Special
+* Ember
+* Fire Blast
+* Fire Spin
+* Flamethrower
+* Overheat
+
+## Status
+* Sunny Day
+* Will-O-Wisp
 
 # Type Master
 The Fire Type Master is [Melvin](Master-Trainer-Melvin). He is found in in the Mansion on Cinnabar Island.
