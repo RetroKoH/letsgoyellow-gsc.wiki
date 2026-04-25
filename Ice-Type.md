@@ -53,5 +53,29 @@ These Pokémon have two types, with Ice as the secondary type. If "Secondary STA
 * Sneasel
 * Weavile
 
+# Moves
+There are 15 Ice-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ice-type attacks are Special.
+
+## Physical
+* Avalanche
+* Ice Fang
+* Ice Punch
+* Ice Shard
+* Icicle Crash
+* Icicle Spear
+* Triple Axel
+
+## Special
+* Aurora Beam
+* Blizzard
+* Freeze-Dry
+* Ice Beam
+* Icy Wind
+
+## Status
+* Aurora Veil
+* Hail
+* Haze
+
 # Type Master
 The Ice Type Master is [Bryce](Master-Trainer-Bryce). He is found in the Seafoam Islands.
