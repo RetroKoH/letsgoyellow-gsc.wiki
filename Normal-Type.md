@@ -21,7 +21,7 @@ Normal-type Pokémon have the following interaction properties with these move t
 ## Additional Properties
 If the user has the Ability Scrappy or Night Vision, their Normal-type moves will deal ×1 damage to Ghost-type Pokémon.
 
-# Pokemon
+# Pokémon
 There are 41 Normal-type Pokémon in Let's Go: Yellow.
 
 ## Pure Normal-type Pokémon
@@ -73,6 +73,67 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * Snubbull
 * Granbull
 * Ursaluna
+
+# Moves
+There are 52 Normal-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Normal-type attacks are Physical.
+
+## Physical
+* Body Slam
+* Double-Edge
+* Explosion
+* Extreme Speed
+* Facade
+* Fake Out
+* False Swipe
+* Flail
+* Fury Attack
+* Headbutt
+* Horn Attack
+* Hyper Fang
+* Quick Attack
+* Rapid Spin
+* Slash
+* Stampede
+* Strike
+* Super Fang
+* Take Down
+* Thrash
+* Wrap
+
+## Special
+* Hyper Beam
+* Hyper Voice
+* Swift
+* Tri Attack
+* Weather Ball
+
+## Status
+* Belly Drum
+* Brace
+* Conversion
+* Disable
+* Double Team
+* Encore
+* Glare
+* Growl
+* Heal Bell
+* Helping Hand
+* Leer
+* Metronome
+* Protect
+* Recover
+* Recycle
+* Roar
+* Screech
+* Shell Smash
+* Sing
+* Smokescreen
+* Substitute
+* Swords Dance
+* Transform
+* Wish
+* Work Up
+* Yawn
 
 # Type Master
 The Normal Type Master is [Silas](Master-Trainer-Silas). He is found in Pallet Town, near Route 1.
