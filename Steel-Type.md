@@ -24,7 +24,7 @@ Steel-type Pokémon are immune to damage from the Sandstorm weather condition.
 Steel-type Pokémon cannot be affected by the Poison type in any way unless the opposing Pokémon has the Ability Potent Acid.
 
 # Pokémon
-There are 17 Steel-type Pokémon in Let's Go: Yellow.
+There are 9 Steel-type Pokémon in Let's Go: Yellow.
 
 ## Pure Steel-type Pokémon
 These Pokémon have no secondary typing.
