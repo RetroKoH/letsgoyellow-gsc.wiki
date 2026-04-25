@@ -2,4 +2,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 
 * [Chlorophyll](Chlorophyll)
 * [Overgrow](Overgrow)
+* [Rain Dish](Rain-Dish)
+* [Shell Armor](Shell-Armor)
 * [Thick Fat](Thick-Fat)
+* [Torrent](Torrent)
