@@ -3,6 +3,8 @@
 If a Pokémon with Thick Fat is attacked by an Ice- or Fire-type move, the opponent's Attack or Special Attack is reduced by 50% during damage calculation, effectively halving the damage the Pokémon takes.
 
 # Pokémon with Thick Fat
+* Bulbasaur*
+* Ivysaur*
 * Venusaur*
 * Alolan Rattata
 * Alolan Raticate
