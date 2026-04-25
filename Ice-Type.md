@@ -1,0 +1,58 @@
+<img width="64" height="64" alt="17770821810357523175747290590387" src="https://github.com/user-attachments/assets/3b93bf9f-6ce8-4c89-8d06-1dbb8c8c5fed" />
+
+The **Ice** type is one of 18 [types](./Types) in Let's Go: Yellow.
+
+# Battle Properties
+
+## Offensive Properties
+Ice-type moves have the following effectiveness properties against these Pokémon types:
+
+| **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
+| :---: | :---: | :---: |
+| Dragon | Steel | Fairy |
+
+## Defensive Properties
+Ice-type Pokémon have the following interaction properties with these move types:
+
+| **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
+| :---: | :---: | :---: |
+| Ice<br>Dragon<br>Fairy | Fire<br>Grass<br>Water<br>Electric | None |
+
+## Additional Properties
+N/A
+
+# Pokemon
+There are 22 Ice-type Pokémon in Let's Go: Yellow.
+
+## Pure Ice-type Pokémon
+These Pokémon have no secondary typing.
+* Alolan Vulpix
+* Glaceon
+
+## Dual-type Primary Ice Pokémon
+These Pokémon have two types, with Ice as the primary type. If "Secondary STAB" is enabled, the Ice type will receive a full 1.5x STAB modifier.
+* Alolan Sandshrew
+* Alolan Sandslash
+* Alolan Ninetales
+* Galarian Mr. Mime
+* Mr. Rime
+* Smoochum
+* Jynx
+* Hijynx
+* Articuno
+* Swinub
+* Piloswine
+* Mamoswine
+
+
+## Dual-type Secondary Ice Pokémon
+These Pokémon have two types, with Ice as the secondary type. If "Secondary STAB" is enabled, the Ice type will receive a reduced 1.25x STAB modifier.
+* Dewgong
+* Gnarwall
+* Cloyster
+* Lapras
+* Sneasel
+* Weavile
+
+# Type Master
+The Ice Type Master is [Bryce](Master-Trainer-Bryce). He is found in the Seafoam Islands.
