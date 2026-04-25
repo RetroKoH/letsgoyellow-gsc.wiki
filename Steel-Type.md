@@ -24,7 +24,7 @@ Steel-type Pokémon are immune to damage from the Sandstorm weather condition.
 Steel-type Pokémon cannot be affected by the Poison type in any way unless the opposing Pokémon has the Ability Potent Acid.
 
 # Pokémon
-There are 9 Steel-type Pokémon in Let's Go: Yellow.
+There are 17 Steel-type Pokémon in Let's Go: Yellow.
 
 ## Pure Steel-type Pokémon
 These Pokémon have no secondary typing.
@@ -53,7 +53,7 @@ These Pokémon have two types, with Steel as the secondary type. If "Secondary S
 * Forretress
 
 # Moves
-There are 13 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
+There are 9 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
 
 ## Physical
 * Bullet Punch
