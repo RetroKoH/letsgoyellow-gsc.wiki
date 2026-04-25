@@ -21,7 +21,7 @@ Water-type Pokémon have the following interaction properties with these move ty
 ## Additional Properties
 If the user has the Ability Scrappy or Night Vision, their Water-type moves will deal ×1 damage to Ghost-type Pokémon.
 
-# Pokemon
+# Pokémon
 There are 43 Water-type Pokémon in Let's Go: Yellow.
 
 ## Pure Water-type Pokémon
@@ -75,6 +75,27 @@ These Pokémon have two types, with Water as the secondary type. If "Secondary S
 * Paldean Tauros (Aqua Breed)
 * Kabuto
 * Kabutops
+
+# Moves
+There are 12 Water-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Water-type attacks are Physical.
+
+## Physical
+* Aqua Jet
+* Crabhammer
+* Flip Turn
+* Liquidation
+* Waterfall
+
+## Special
+* Bubble Beam
+* Hydro Pump
+* Scald
+* Surf
+* Water Gun
+* Water Pulse
+
+## Status
+* Rain Dance
 
 # Type Master
 The Water Type Master is [Briana](Master-Trainer-Briana). She is found on Route 20.
