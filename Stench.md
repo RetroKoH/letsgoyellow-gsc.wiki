@@ -12,3 +12,8 @@ Outside of battle, if a Pokémon with Stench is in the first place in the party 
 * Muk
 * Koffing
 * Weezing
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
+
+# Pokémon that no longer have Stench
+* Gloom
