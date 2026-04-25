@@ -57,5 +57,28 @@ These Pokémon have two types, with Bug as the secondary type. If "Secondary STA
 * Venonat
 * Venomoth
 
+# Moves
+There are 14 Bug-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Bug-type attacks are Physical.
+
+## Physical
+* Fell Stinger
+* Fury Cutter
+* Leech Life
+* Lunge
+* Megahorn
+* Pin Missile
+* U-Turn
+* Vise Grip
+* X-Scissor
+
+## Special
+* Bug Buzz
+* Signal Beam
+
+## Status
+* Quiver Dance
+* Sticky Web
+* String Shot
+
 # Type Master
 The Bug Type Master is [Bugsy](Master-Trainer-Bugsy). He is found in Viridian Forest.
