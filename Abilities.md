@@ -2,10 +2,13 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 
 * [Blaze](Blaze)
 * [Chlorophyll](Chlorophyll)
+* [Compound Eyes](Compound-Eyes)
+* [Honey Gather](Honey-Gather)
 * [Overgrow](Overgrow)
 * [Rain Dish](Rain-Dish)
 * [Solar Power](Solar-Power)
 * [Shell Armor](Shell-Armor)
 * [Thick Fat](Thick-Fat)
+* [Tinted Lens](Tinted-Lens)
 * [Tough Claws](Tough-Claws)
 * [Torrent](Torrent)
