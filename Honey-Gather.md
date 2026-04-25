@@ -10,3 +10,5 @@ Bug- and Grass-type Pokémon are now unaffected by Honey Gather if they have Gho
 
 # Pokémon with Honey Gather
 * Butterfree*
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
