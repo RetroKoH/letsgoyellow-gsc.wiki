@@ -25,7 +25,7 @@ Ground-type Pokémon are also immune to damage from the Sandstorm weather condit
 
 Ground-type moves cannot hit Pokémon under the effects of Magnet Rise or Telekinesis, the Air Balloon item, or the Abilities Levitate or Earth Eater, though all Pokémon except those with Earth Eater lose their immunity to Ground-type moves when they are grounded (such as by holding an Iron Ball). Ground-type moves will also affect Flying-type Pokémon when they lose their ungrounded status.
 
-# Pokemon
+# Pokémon
 There are 33 Ground-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ground-type Pokémon
@@ -69,6 +69,24 @@ These Pokémon have two types, with Ground as the secondary type. If "Secondary 
 * Mamoswine
 * Larvitar
 * Pupitar
+
+# Moves
+There are 9 Ground-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ground-type attacks are Physical.
+
+## Physical
+* Bonemerang
+* Bulldoze
+* Dig
+* Drill Run
+* Earthquake
+* Stomping Tantrum
+
+## Special
+* Earth Power
+* Mud Shot
+
+## Status
+* Sand Attack
 
 # Type Master
 The Ground Type Master is [Russel](Master-Trainer-Russel). He is found outside on Route 2, outside of Diglett's Cave.
