@@ -9,14 +9,14 @@ Ice-type moves have the following effectiveness properties against these Pokémo
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Dragon | Steel | Fairy |
+| Flying<br>Ground<br>Grass<br>Dragon | Steel<br>Fire<br>Water<br>Ice | None |
 
 ## Defensive Properties
 Ice-type Pokémon have the following interaction properties with these move types:
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Ice<br>Dragon<br>Fairy | Fire<br>Grass<br>Water<br>Electric | None |
+| Fighting<br>Rock<br>Steel<br>Fire | Ice | None |
 
 ## Additional Properties
 N/A
