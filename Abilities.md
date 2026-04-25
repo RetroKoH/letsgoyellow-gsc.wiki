@@ -10,6 +10,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Run Away](Run-Away)
 * [Solar Power](Solar-Power)
 * [Shell Armor](Shell-Armor)
+* [Shield Dust](Shield-Dust)
 * [Thick Fat](Thick-Fat)
 * [Tinted Lens](Tinted-Lens)
 * [Tough Claws](Tough-Claws)
