@@ -21,7 +21,7 @@ Fairy-type Pokémon have the following interaction properties with these move ty
 ## Additional Properties
 N/A
 
-# Pokemon
+# Pokémon
 There are 22 Fairy-type Pokémon in Let's Go: Yellow.
 
 ## Pure Fairy-type Pokémon
