@@ -21,7 +21,7 @@ Grass-type Pokémon have the following interaction properties with these move ty
 ## Additional Properties
 Grass-type Pokemon are immune to Leech Seed and Powder/Spore moves, as well as the Effect Spore Ability.
 
-# Pokemon
+# Pokémon
 There are 24 Grass-type Pokémon in Let's Go: Yellow.
 
 ## Pure Grass-type Pokémon
