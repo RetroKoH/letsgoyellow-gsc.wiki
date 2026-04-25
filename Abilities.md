@@ -6,6 +6,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Honey Gather](Honey-Gather)
 * [Overgrow](Overgrow)
 * [Rain Dish](Rain-Dish)
+* [Run Away](Run-Away)
 * [Solar Power](Solar-Power)
 * [Shell Armor](Shell-Armor)
 * [Thick Fat](Thick-Fat)
