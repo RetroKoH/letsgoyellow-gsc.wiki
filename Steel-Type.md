@@ -23,7 +23,7 @@ Steel-type Pokémon are immune to damage from the Sandstorm weather condition.
 
 Steel-type Pokémon cannot be affected by the Poison type in any way unless the opposing Pokémon has the Ability Potent Acid.
 
-# Pokemon
+# Pokémon
 There are 17 Steel-type Pokémon in Let's Go: Yellow.
 
 ## Pure Steel-type Pokémon
@@ -51,6 +51,25 @@ These Pokémon have two types, with Steel as the secondary type. If "Secondary S
 * Scizor
 * Pineco
 * Forretress
+
+# Moves
+There are 13 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
+
+## Physical
+* Bullet Punch
+* Double Iron Bash
+* Heavy Slam
+* Iron Head
+* Iron Tail
+* Metal Claw
+* Meteor Mash
+* Smart Strike
+
+## Special
+* Flash Cannon
+
+## Status
+None
 
 # Type Master
 The Steel Type Master is [Jasmine](Master-Trainer-Jasmine). She is found in Cerulean City.
