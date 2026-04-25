@@ -1,3 +1,5 @@
+<img width="64" height="64" alt="1777088221715245904288714732513" src="https://github.com/user-attachments/assets/326271df-d592-4a37-9e87-9af4d65856b5" />
+
 The **Psychic** type is one of 18 [types](./Types) in Let's Go: Yellow.
 
 # Battle Properties
@@ -17,22 +19,50 @@ Psychic-type Pokémon have the following interaction properties with these move 
 | Bug<br>Dark<br>Ghost | Fighting<br>Psychic | None |
 
 ## Additional Properties
-Psychic Pokémon can't be Paralyzed.
+N/A
 
 # Pokémon
-There are 22 Psychic-type Pokémon in Let's Go: Yellow.
+There are 31 Psychic-type Pokémon in Let's Go: Yellow.
 
 ## Pure Psychic-type Pokémon
 These Pokémon have no secondary typing.
-* ...
+* Abra
+* Kadabra
+* Alakazam
+* Galarian Ponyta
+* Galarian Slowpoke
+* Drowzee
+* Espeon
+* Mewtwo
+* Mew
 
 ## Dual-type Primary Psychic Pokémon
 These Pokémon have two types, with Psychic as the primary type. If "Secondary STAB" is enabled, the Psychic type will receive a full 1.5x STAB modifier.
-* ...
+* Galarian Rapidash
+* Hypno
+* Mime Jr.
+* Mr. Mime
+* Natu
+* Xatu
+* Galarian Articuno
 
 ## Dual-type Secondary Psychic Pokémon
 These Pokémon have two types, with Psychic as the secondary type. If "Secondary STAB" is enabled, the Psychic type will receive a reduced 1.25x STAB modifier.
-* ...
+* Alolan Raichu
+* Golduck
+* Slowpoke
+* Slowbro
+* Galarian Slowbro
+* Slowking
+* Galarian Slowking
+* Exeggcute
+* Exeggutor
+* Starmie
+* Galarian Mr. Mime
+* Mr. Rime
+* Smoochum
+* Jynx
+* Hijynx
 
 # Type Master
 The Psychic Type Master is [Will](Master-Trainer-Will). He is found in Saffron City.
