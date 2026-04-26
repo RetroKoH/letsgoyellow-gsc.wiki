@@ -5,10 +5,10 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Grass | Special | 40 | 100% | 16 |
 
-* Doesn't make contact.
-* **Affected by Protect.**
-* **Affected by King's Rock.**
-* **HP Absorption move.**
+* Doesn't make contact
+* **Affected by Protect**
+* **Affected by King's Rock**
+* **HP Absorption move**
 
 # Effect Information
 Absorb inflicts damage, and up to 50% of the damage dealt to the target is restored to the user as HP (but not less than 1 HP), restoring up to the Pokémon's maximum HP.
