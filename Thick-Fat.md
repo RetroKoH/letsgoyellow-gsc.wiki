@@ -6,7 +6,6 @@ If a Pokémon with Thick Fat is attacked by an Ice- or Fire-type move, the oppon
 * Bulbasaur*
 * Ivysaur*
 * Venusaur*
-* Alolan Rattata (_Hidden_)
 * Alolan Raticate (_Hidden_)
 * Miltank
 * Munchlax
@@ -21,5 +20,6 @@ If a Pokémon with Thick Fat is attacked by an Ice- or Fire-type move, the oppon
 *_This Pokémon either did not have this ability, or had it while assuming another form._
 
 # Pokémon that no longer have Thick Fat
+* Alolan Rattata (_Hidden_)
 * Seel
 * Dewgong
