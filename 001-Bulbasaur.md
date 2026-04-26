@@ -8,7 +8,7 @@ It evolves into [Ivysaur](002-Ivysaur) starting at level 16, which evolves into 
 
 # Abilities
 * [Overgrow](Overgrow)
-* [Thick Fat](Thick Fat)
+* [Thick Fat](Thick-Fat)
 * [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
