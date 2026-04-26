@@ -8,3 +8,16 @@ Effects that decrease accuracy without using stat stages, such as Wonder Skin an
 * Pidgey
 * Pidgeotto
 * Pidgeot
+* Spearow
+* Fearow
+* Farfetch'd
+* Hoothoot
+* Noctowl
+* Sneasel
+* Hisuian Sneasel
+* Skarmory
+
+# Pokémon that no longer have Keen Eye
+* Hitmonchan
+* Sentret
+* Furret
