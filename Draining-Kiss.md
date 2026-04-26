@@ -11,7 +11,7 @@
 * **[HP Draining move](Draining-Moves)**
 
 # Effect Information
-Draining Kiss inflicts damage, and up to 50% of the damage dealt to the target is restored to the user as HP (but not less than 1 HP), restoring up to the Pokémon's maximum HP.
+Draining Kiss inflicts damage, and up to 75% of the damage dealt to the target is restored to the user as HP (but not less than 1 HP), restoring up to the Pokémon's maximum HP.
 
 If the user is holding a Big Root, the HP restored is increased by 30% (making the restored HP 65% of the damage dealt). Big Root does not increase the damage dealt.
 
