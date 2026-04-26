@@ -5,10 +5,10 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Grass | Special | 75 | 100% | 12 |
 
-* Doesn't make contact.
-* **Affected by Protect.**
-* **Affected by King's Rock.**
-* **HP Absorption move.**
+* Doesn't make contact
+* **Affected by Protect**
+* **Affected by King's Rock**
+* **HP Absorption move**
 
 # Effect Information
 Mega Drain inflicts damage, and up to 50% of the damage dealt to the target is restored to the user as HP (but not less than 1 HP), restoring up to the Pokémon's maximum HP.
