@@ -5,7 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Dark | Special | 100 | 100% | 12 |
 
-* **Makes contact**
+* Doesn't make contact
 * **Affected by Protect**
 * **Affected by King's Rock**
 * **HP Absorption move**
