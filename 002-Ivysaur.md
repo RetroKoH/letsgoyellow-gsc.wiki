@@ -7,9 +7,9 @@ It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves int
 🟢 Ivysaur learns Absorb instead of Vine Whip.
 
 # Abilities
-* Overgrow
-* Thick Fat
-* Chlorophyll (_Hidden_)
+* [Overgrow](Overgrow)
+* [Thick Fat](Thick-Fat)
+* [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
 | **HP:** | 60 |
