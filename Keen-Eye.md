@@ -1,8 +1,8 @@
 **Keen Eye** is an [Ability](Abilities) in Pokémon Let's Go: Yellow.
 
-Keen Eye prevents other Pokémon from lowering the accuracy stat stage of the Pokémon with this Ability. This Ability also ignores the target's evasion stages. 
+Keen Eye prevents other Pokémon from lowering the Accuracy stat stage of the Pokémon with this Ability. This Ability also ignores the target's Evasion stages. 
 
-Effects that decrease accuracy without using stat stages, such as Wonder Skin and Sand Veil, are unaffected by Keen Eye. This Ability can be ignored with Mold Breaker.
+Effects that decrease Accuracy without using stat stages, such as Wonder Skin and Sand Veil, are unaffected by Keen Eye. This Ability can be ignored with Mold Breaker.
 
 # Pokémon with Keen Eye
 * Pidgey
