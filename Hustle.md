@@ -8,5 +8,12 @@ The accuracy of Special and Status moves are not affected.
 * Rattata (_Hidden_)
 * Alolan Rattata
 * Alolan Raticate
+* Nidoran♀ (_Hidden_)
+* Nidorina (_Hidden_)
+* Nidoran♂ (_Hidden_)
+* Nidorino (_Hidden_)
+* Togepi
+* Togetic
+* Togekiss
 
 *_This Pokémon either did not have this ability, or had it while assuming another form._
