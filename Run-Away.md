@@ -11,8 +11,6 @@ A Pokémon with this Ability can always flee and use Teleport successfully, rega
 * Venonat (_Hidden_)
 * Galarian Ponyta
 * Galarian Rapidash
-* Doduo
-* Dodrio
 * Eevee
 * Sentret
 * Furret
@@ -21,3 +19,5 @@ A Pokémon with this Ability can always flee and use Teleport successfully, rega
 # Pokémon that no longer have Run Away
 * Ponyta
 * Rapidash
+* Doduo
+* Dodrio
