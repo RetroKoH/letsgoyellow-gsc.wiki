@@ -18,6 +18,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Shield Dust](Shield-Dust)
 * [Sniper](Sniper)
 * [Stench](Stench)
+* [Strong Jaw](Strong-Jaw)
 * [Swarm](Swarm)
 * [Thick Fat](Thick-Fat)
 * [Tinted Lens](Tinted-Lens)
