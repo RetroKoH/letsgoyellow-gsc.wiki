@@ -1,5 +1,7 @@
 Here is a list of every Move included in Let's Go Yellow, sorted in alphabetical order. Some moves from later generations were implemented by the Polished Crystal team, while others were implemented by RetroKoH. Some moves have been reworked and/or modified to better suit the metagame by RetroKoH. New moves have been introduced by RetroKoH.
 
+**Note: **Information on moves that were originally in Let's Go Pikachu/Eevee, but have since been removed from this game, are documented [here](Scrapped-Moves).
+
 * [Absorb](Absorb)
 * Acid
 * Acid Armor
