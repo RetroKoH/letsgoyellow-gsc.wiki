@@ -58,7 +58,7 @@ Here is a list of every Move included in Let's Go Yellow, sorted in alphabetical
 * Dragon Dance
 * Dragon Pulse
 * Dragon Tail
-* Drain Punch
+* [Drain Punch](Drain Punch)
 * Draining Kiss
 * Dream Eater
 * Drill Peck
