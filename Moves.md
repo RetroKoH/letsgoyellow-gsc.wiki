@@ -60,7 +60,7 @@ Here is a list of every Move included in Let's Go Yellow, sorted in alphabetical
 * Dragon Tail
 * [Drain Punch](Drain-Punch)
 * [Draining Kiss](Draining-Kiss)
-* Dream Eater
+* [Dream Eater](Dream-Eater)
 * Drill Peck
 * Drill Run
 * Dual Wingbeat
