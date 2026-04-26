@@ -1,4 +1,4 @@
-**Bulbasaur** is a dual-type Grass/Poison [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Ivysaur** is a dual-type Grass/Poison [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves into [Venusaur](003-Venusaur) starting at level 32.
 
