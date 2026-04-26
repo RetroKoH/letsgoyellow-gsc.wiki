@@ -6,3 +6,5 @@ Effects that decrease accuracy without using stat stages, such as Wonder Skin an
 
 # Pokémon with Keen Eye
 * Pidgey
+* Pidgeotto
+* Pidgeot
