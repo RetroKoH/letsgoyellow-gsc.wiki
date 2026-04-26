@@ -5,6 +5,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Blaze](Blaze)
 * [Chlorophyll](Chlorophyll)
 * [Compound Eyes](Compound-Eyes)
+* [Gluttony](Gluttony)
 * [Guts](Guts)
 * [Honey Gather](Honey-Gather)
 * [Hustle](Hustle)
