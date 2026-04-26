@@ -2,7 +2,7 @@
 
 Strong Jaw boosts the base power of biting moves used by a Pokémon with this Ability by 50%.
 
-# Pokémon with Mega Launcher
+# Pokémon with Strong Jaw
 * Rattata (_Hidden_)*
 * Raticate (_Hidden_)*
 
