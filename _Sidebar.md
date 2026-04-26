@@ -1,6 +1,6 @@
 Quick Links
 - [Home](Home)
-- [Pokémon](Pokemon)
+- [Pokémon](Pokémon)
 - [Types](Types)
 - [Moves](Moves)
 - [Abilities](Abilities)
