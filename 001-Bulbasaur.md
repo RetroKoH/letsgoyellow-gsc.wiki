@@ -34,4 +34,6 @@ None
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | 1 | Strike | Normal | Physical |
-| 1 | Growl | Normal | Physical |
+| 1 | Growl | Normal | Status |
+| 7 | Absorb | Grass | Special |
+| 13 | Poison Powder | Poison | Status |
