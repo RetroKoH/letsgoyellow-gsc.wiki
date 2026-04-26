@@ -5,7 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Fighting | Physical | 75 | 100% | 12 |
 
-* Doesn't make contact
+* **Makes contact**
 * **Affected by Protect**
 * **Affected by King's Rock**
 * **Punching move**
@@ -18,4 +18,4 @@ If the user is holding a Big Root, the HP restored is increased by 30% (making t
 
 Drain Punch will heal the user when damaging a substitute, even if it was broken. When used on a Pokémon with the Liquid Ooze Ability, the user will lose the amount of HP it would have gained instead.
 
-When used by a Pokémon with Iron Fist, its power is increased by 20%.
+When used by a Pokémon with Iron Fist, its Power is increased by a factor of 4915/4096 (approximately 20%).
