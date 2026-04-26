@@ -126,7 +126,7 @@ Here is a list of every Move included in Let's Go Yellow, sorted in alphabetical
 * Knock Off
 * Leaf Blade
 * Leaf Storm
-* Leech Life
+* [Leech Life](Leech-Life)
 * Leech Seed
 * Leer
 * Lick
