@@ -17,5 +17,5 @@ If the user is holding a Big Root, the HP restored is increased by 30% (making t
 
 Absorb will heal the user when damaging a substitute, even if it was broken. When used on a Pokémon with the Liquid Ooze Ability, the user will lose the amount of HP it would have gained instead.
 
-Its Base Power (BP) has been buffed from 20 to 40 (Mega Drain's original BP), while Mega Drain has been buffed from 40 to 75 (Giga Drain's BP). These changes were adapted from the original Let's Go games to accomodate for thw omission of Giga Drain. PP has been adjusted accordingly.
+Its Base Power (BP) has been buffed from 20 to 40 (Mega Drain's original BP), while Mega Drain has been buffed from 40 to 75 (Giga Drain's BP). These changes were adapted from the original Let's Go games to accomodate for the omission of Giga Drain. PP has been adjusted accordingly.
 
