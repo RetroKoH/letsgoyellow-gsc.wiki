@@ -14,11 +14,11 @@ It evolves into [Ivysaur](Ivysaur) starting at level 16, which evolves into [Ven
 # Base Stats
 | **HP:** | 45 |
 | :--- | :---: |
-| **ATK:** | 49 |
-| **DEF:** | 49 |
+| **Attack:** | 49 |
+| **Defense:** | 49 |
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 65 |
-| **SPE:** | 45 |
+| **Speed:** | 45 |
 
 # Type Matchups
 ### Weaknesses
