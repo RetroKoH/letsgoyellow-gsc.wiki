@@ -6,6 +6,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Chlorophyll](Chlorophyll)
 * [Compound Eyes](Compound-Eyes)
 * [Honey Gather](Honey-Gather)
+* [Hustle](Hustle)
 * [Keen Eye](Keen-Eye)
 * [Magnet Pull](Magnet-Pull)
 * [Mega Launcher](Mega-Launcher)
