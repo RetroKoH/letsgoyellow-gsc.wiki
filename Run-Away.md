@@ -6,6 +6,7 @@ A Pokémon with this Ability can always flee and use Teleport successfully, rega
 * Caterpie (_Hidden_)
 * Weedle (_Hidden_)
 * Rattata
+* Alolan Rattata (_Hidden_)*
 * Raticate
 * Oddish (_Hidden_)
 * Venonat (_Hidden_)
