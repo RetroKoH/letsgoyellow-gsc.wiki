@@ -1,6 +1,13 @@
 **Sniper** is an [Ability](Abilities) in Pokémon Let's Go: Yellow.
 
-If a Pokémon with Thick Fat is attacked by an Ice- or Fire-type move, the opponent's Attack or Special Attack is reduced by 50% during damage calculation, effectively halving the damage the Pokémon takes.
+Sniper increases critical-hit damage by 50%, effectively boosting the critical hit multiplier to 2.25x instead of the usual 1.5x.
 
 # Pokémon with Sniper
 * Beedrill (_Hidden_)
+* Spearow (_Hidden_)
+* Fearow (_Hidden_)
+* Horsea
+* Seadra
+* Kingdra
+* Spinarak (_Hidden_)
+* Ariados (_Hidden_) 
