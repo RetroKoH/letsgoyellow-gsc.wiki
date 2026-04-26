@@ -9,6 +9,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Guts](Guts)
 * [Honey Gather](Honey-Gather)
 * [Hustle](Hustle)
+* [Intimidate](Intimidate)
 * [Keen Eye](Keen-Eye)
 * [Magnet Pull](Magnet-Pull)
 * [Mega Launcher](Mega-Launcher)
