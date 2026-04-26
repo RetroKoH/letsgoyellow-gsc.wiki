@@ -37,3 +37,19 @@ None
 | 1 | Growl | Normal | Status |
 | 7 | Absorb | Grass | Special |
 | 13 | Poison Powder | Poison | Status |
+| 18 | Razor Leaf | Grass | Physical |
+| 20 | Leech Seed | Grass | Status |
+| 23 | Take Down | Normal | Physical |
+| 27 | Sleep Powder | Grass | Status |
+| 31 | Growth | Grass | Status |
+| 36 | Bullet Seed | Grass | Physical |
+| 40 | Healing Light | Fairy | Status |
+| 44 | Power Whip | Grass | Physical |
+| 48 | Solar Beam | Grass | Special |
+
+# Pokédex
+_A strange seed was planted on its back at birth._
+_The plant sprouts and grows with this Pokémon._
+
+_It can go for days without eating a single morsel._
+_In the bulb on its back, it stores energy._
