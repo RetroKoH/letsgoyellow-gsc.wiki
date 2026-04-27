@@ -1,6 +1,12 @@
 **Friend Guard** is an [Ability](Abilities) in Pokémon Let's Go: Yellow.
 
-Friend Guard reduces the damage that other allied Pokémon receive from attacks (from any Pokémon) by 25%. It does not reduce the damage dealt by moves that deal direct damage. It does not affect the Pokémon with the Ability itself.
+When a Pokémon with this Ability switches out to an ally, that ally takes 25% less damage from attacks for one turn.
 
-# Pokémon with Hustle
-* ...
+It does not reduce the damage dealt by moves that deal direct damage. It does not affect the Pokémon with the Ability itself. It also doesn't stack with consecutive switches.
+
+# Pokémon with Friend Guard
+* Cleffa (_Hidden_)
+* Clefairy (_Hidden_) 
+* Igglybuff (_Hidden_)
+* Jigglypuff (_Hidden_)
+* Happiny (_Hidden_)
