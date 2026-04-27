@@ -24,6 +24,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Shell Armor](Shell-Armor)
 * [Shield Dust](Shield-Dust)
 * [Sniper](Sniper)
+* [Static](Static)
 * [Stench](Stench)
 * [Strong Jaw](Strong-Jaw)
 * [Swarm](Swarm)
