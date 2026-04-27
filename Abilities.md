@@ -6,6 +6,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Chlorophyll](Chlorophyll)
 * [Compound Eyes](Compound-Eyes)
 * [Cute Charm](Cute-Charm)
+* [Friend Guard](Friend-Guard) (_Reworked_)
 * [Gluttony](Gluttony)
 * [Guts](Guts)
 * [Honey Gather](Honey-Gather) (_Reworked_)
