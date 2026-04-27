@@ -13,6 +13,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Intimidate](Intimidate)
 * [Keen Eye](Keen-Eye)
 * [Lightning Rod](Lightning-Rod)
+* [Magic Guard](Magic-Guard)
 * [Magnet Pull](Magnet-Pull)
 * [Mega Launcher](Mega-Launcher)
 * [Merciless](Merciless)
