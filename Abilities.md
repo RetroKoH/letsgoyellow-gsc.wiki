@@ -19,6 +19,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Overgrow](Overgrow)
 * [Poison Point](Poison-Point)
 * [Rain Dish](Rain-Dish)
+* [Rivalry](Rivalry)
 * [Run Away](Run-Away)
 * [Sand Rush](Sand-Rush)
 * [Sand Veil](Sand-Veil)
