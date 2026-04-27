@@ -46,4 +46,5 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Tinted Lens](Tinted-Lens)
 * [Tough Claws](Tough-Claws)
 * [Torrent](Torrent)
+* [Unaware](Unaware)
 * [Unnerve](Unnerve)
