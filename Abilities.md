@@ -25,6 +25,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Sand Veil](Sand-Veil)
 * [Solar Power](Solar-Power)
 * [Shed Skin](Shed-Skin)
+* [Sheer Force](Sheer-Force)
 * [Shell Armor](Shell-Armor)
 * [Shield Dust](Shield-Dust)
 * [Slush Rush](Slush-Rush)
