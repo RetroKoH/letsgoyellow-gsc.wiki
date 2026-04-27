@@ -29,6 +29,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Stench](Stench)
 * [Strong Jaw](Strong-Jaw)
 * [Swarm](Swarm)
+* [Tail Surf](Tail Surf)
 * [Technician](Technician)
 * [Thick Fat](Thick-Fat)
 * [Tinted Lens](Tinted-Lens)
