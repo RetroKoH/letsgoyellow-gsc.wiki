@@ -10,6 +10,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Defiant](Defiant)
 * [Drought](Drought)
 * [Flash Fire](Flash-Fire)
+* [Forewarn](Forewarn) (_Reworked_)
 * [Friend Guard](Friend-Guard) (_Reworked_)
 * [Gluttony](Gluttony)
 * [Guts](Guts)
