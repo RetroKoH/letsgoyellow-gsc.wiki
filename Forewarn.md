@@ -11,6 +11,7 @@ Forewarn's attack has a base power of 90 and an accuracy of 100.
 # Pokémon with Forewarn
 * Smoochum
 * Jynx
+* Hijynx
 
 # Pokémon that no longer have Forewarn
 * Drowzee
