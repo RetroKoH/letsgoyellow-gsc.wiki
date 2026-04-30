@@ -16,3 +16,4 @@ These immunities are lost if the Pokémon with Levitate is holding an Iron Ball.
 * Misdreavus
 * Mismagius
 
+*_This Pokémon either did not have this ability, or had it while assuming another form._
