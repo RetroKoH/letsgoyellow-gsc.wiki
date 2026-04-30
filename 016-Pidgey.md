@@ -3,7 +3,7 @@
 It evolves into [Pidgeotto](017-Pidgeotto) starting at level 18, which evolves into [Pidgeot](018-Pidgeot) starting at level 36.
 
 # Changes
-🔵 Pidgey's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Normal-type moves receive a reduced STAB boost.
+🔵 Pidgey's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Normal-type moves receive a reduced STAB boost.  
 🟡 Pidgey's former Hidden Ability, Big Pecks, is niw its second Ability.  
 🟢 Pidgey gains the Ability No Guard as its new Hidden Ability.  
 
