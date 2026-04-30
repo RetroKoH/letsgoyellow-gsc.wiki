@@ -12,6 +12,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Flash Fire](Flash-Fire)
 * [Forewarn](Forewarn) (_Reworked_)
 * [Friend Guard](Friend-Guard) (_Reworked_)
+* [Glitch](Glitch) (_New_)
 * [Gluttony](Gluttony)
 * [Guts](Guts)
 * [Honey Gather](Honey-Gather) (_Reworked_)
