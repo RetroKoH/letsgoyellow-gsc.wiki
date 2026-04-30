@@ -2,6 +2,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 
 * [Adaptability](Adaptability)
 * [Analytic](Analytic)
+* [Bad Dreams](Bad-Dreams)
 * [Big Pecks](Big-Pecks)
 * [Blaze](Blaze)
 * [Chlorophyll](Chlorophyll)
