@@ -1,6 +1,7 @@
 Here is a list of every Ability included in Let's Go Yellow, sorted in alphabetical order. Abilities were introduced to the Crystal engine by the Polished Crystal team. Some abilities have been re-added and/or modified to fit into a singles format by RetroKoH. New abilities have been introduced by RetroKoH.
 
 * [Adaptability](Adaptability)
+* [Analytic](Analytic)
 * [Big Pecks](Big-Pecks)
 * [Blaze](Blaze)
 * [Chlorophyll](Chlorophyll)
@@ -8,6 +9,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Compound Eyes](Compound-Eyes)
 * [Cute Charm](Cute-Charm)
 * [Defiant](Defiant)
+* [Download](Download)
 * [Drought](Drought)
 * [Flash Fire](Flash-Fire)
 * [Forewarn](Forewarn) (_Reworked_)
@@ -19,6 +21,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Hustle](Hustle)
 * [Intimidate](Intimidate)
 * [Keen Eye](Keen-Eye)
+* [Levitate](Levitate)
 * [Lightning Rod](Lightning-Rod)
 * [Magic Guard](Magic-Guard)
 * [Magnet Pull](Magnet-Pull)
