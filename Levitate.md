@@ -5,6 +5,9 @@ A Pokémon with this Ability is rendered immune to damaging Ground-type moves. I
 These immunities are lost if the Pokémon with Levitate is holding an Iron Ball.
 
 # Pokémon with Levitate
+* Magnemite*
+* Magneton*
+* Magnezone*
 * Gastly
 * Haunter
 * Koffing
@@ -12,3 +15,4 @@ These immunities are lost if the Pokémon with Levitate is holding an Iron Ball.
 * Galarian Weezing
 * Misdreavus
 * Mismagius
+
