@@ -47,6 +47,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Static](Static)
 * [Stench](Stench)
 * [Strong Jaw](Strong-Jaw)
+* [Sturdy](Sturdy)
 * [Swarm](Swarm)
 * [Tail Surf](Tail-Surf) (_New_)
 * [Technician](Technician)
