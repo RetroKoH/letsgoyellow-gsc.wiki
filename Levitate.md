@@ -5,9 +5,6 @@ A Pokémon with this Ability is rendered immune to damaging Ground-type moves. I
 These immunities are lost if the Pokémon with Levitate is holding an Iron Ball.
 
 # Pokémon with Levitate
-* 
-
-# Pokémon that no longer have Levitate
 * Gastly
 * Haunter
 * Koffing
