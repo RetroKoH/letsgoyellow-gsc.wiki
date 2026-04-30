@@ -1,0 +1,12 @@
+**Caterpie** is a Bug-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into [Metapod](011-Metapod) starting at level 7, which evolves into [Butterfree](012-Butterfree) starting at level 10.
+
+# Changes
+🟢 Caterpie gains the Ability Stench (based on Pokédex lore).  
+🟢 Caterpie gains the move Leech Life at Level 9 (in place of Bug Bite, which is not in this game).  
+
+# Abilities
+* [Shield Dust](Shield-Dust)
+* [Stench](Stench)
+* [Run Away](Run-Away) (_Hidden_)
