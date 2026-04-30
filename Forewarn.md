@@ -9,7 +9,9 @@ Forewarn cannot land a critical hit and its damage is not increased by Life Orb.
 Forewarn's attack has a base power of 90 and an accuracy of 100.
 
 # Pokémon with Forewarn
-* Drowzee
-* Hypno
 * Smoochum
 * Jynx
+
+# Pokémon that no longer have Forewarn
+* Drowzee
+* Hypno
