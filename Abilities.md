@@ -19,6 +19,8 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Guts](Guts)
 * [Honey Gather](Honey-Gather) (_Reworked_)
 * [Hustle](Hustle)
+* [Infiltrator](Infiltrator)
+* [Inner Focus](Inner-Focus)
 * [Intimidate](Intimidate)
 * [Keen Eye](Keen-Eye)
 * [Levitate](Levitate)
