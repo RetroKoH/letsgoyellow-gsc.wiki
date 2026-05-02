@@ -1,0 +1,13 @@
+**Rattata** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into [Raticate](020-Raticate) starting at level 20.
+
+It has a dual-type Dark/Normal variant: ([Alolan Rattata](019-Rattata-A)).
+
+# Changes
+N/A
+
+# Abilities
+* [Run Away](Run-Away)
+* [Guts](Guts)
+* [Hustle](Hustle) (_Hidden_)
