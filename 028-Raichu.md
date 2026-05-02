@@ -1,6 +1,6 @@
 **Raichu** is an Electric-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from [Pikachu](027-Pikachu) when exposed to a Thunder Stone.
+It evolves from [Pikachu](027-Pikachu) when exposed to a Thunder Stone. It is the final form of [Pichu](026-Pichu).
 
 # Changes
 N/A  
