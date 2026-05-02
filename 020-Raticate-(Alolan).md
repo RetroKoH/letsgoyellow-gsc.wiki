@@ -8,6 +8,6 @@ It is a regional variant of [Raticate](020-Raticate).
 N/A
 
 # Abilities
-* [Run Away](Run-Away)
-* [Guts](Guts)
-* [Strong Jaw](Strong-Jaw) (_Hidden_)
+* [Gluttony](Gluttony)
+* [Hustle](Hustle)
+* [Thick Fat](Thick-Fat) (_Hidden_)
