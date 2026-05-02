@@ -10,4 +10,4 @@ N/A
 # Abilities
 * [Gluttony](Gluttony)
 * [Hustle](Hustle)
-* [Run-Away](Run-Away) (_Hidden_)
+* [Thick Fat](Thick-Fat) (_Hidden_)
