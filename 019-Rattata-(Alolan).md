@@ -2,7 +2,7 @@
 
 It evolves into [Alolan Raticate](020-Raticate-(Alolan)) starting at level 20.
 
-It is the regional variant of ([Rattata](019-Rattata)).
+It is the regional variant of [Rattata](019-Rattata).
 
 # Changes
 N/A
