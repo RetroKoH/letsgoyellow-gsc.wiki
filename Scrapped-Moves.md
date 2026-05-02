@@ -4,7 +4,7 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 
 # Standard Moves
 * [Barrage](Barrage)
-* Barrier
+* [Barrier](Barrier)
 * Bide
 * Bind
 * Bone Club
