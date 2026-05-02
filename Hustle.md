@@ -16,4 +16,7 @@ The accuracy of Special and Status moves are not affected.
 * Togetic
 * Togekiss
 
+# Pokémon that no longer have Hustle
+* Raticate
+
 *_This Pokémon either did not have this ability, or had it while assuming another form._
