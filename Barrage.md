@@ -1,4 +1,4 @@
-**Barrage** is a [Move](Moves) that was scrapped from Pokémon Let's Go: Yellow.
+**Barrage** is a [Move](Moves) that was [scrapped](Scrapped-Moves) from Pokémon Let's Go: Yellow.
 
 # Move Data
 | Type | Category | Power | Accuracy | PP |
