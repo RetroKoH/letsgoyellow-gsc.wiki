@@ -1,0 +1,11 @@
+**Ekans** is a dual-type Poison/Dark [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves frok [Arbok](024-Arbok) when leveled up holding a special item.
+
+# Changes
+Adnokana is a new Pokémon designed exclusively for Let's Go Yellow.
+
+# Abilities
+* [Intimidate](Intimidate)
+* [Shed Skin](Shed-Skin)
+* [Merciless](Merciless) (_Hidden_)
