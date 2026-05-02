@@ -243,7 +243,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Venoshock
 * Vise Grip
 * Volt Switch
-* Water Gun
+* [Water Gun](Water-Gun)
 * Water Pulse
 * Waterfall
 * Weather Ball
