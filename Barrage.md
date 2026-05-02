@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Normal | Physical | 20 | is % | 16 |
+| Normal | Physical | 20 | 85% | 16 |
 
 * Doesn't make contact
 * **Affected by Protect**
