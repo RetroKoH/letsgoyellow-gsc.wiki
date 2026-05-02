@@ -3,7 +3,7 @@ Here is a list of every [Move](Moves) scrapped from Let's Go: Yellow, sorted in 
 The primary reason was to stay within the bounds of a 255-index limit for move IDs, but specific reasons will be detailed in each page.
 
 # Standard Moves
-* Barrage
+* [Barrage](Barrage)
 * Barrier
 * Bide
 * Bind
