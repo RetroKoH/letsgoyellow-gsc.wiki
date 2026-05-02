@@ -151,7 +151,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Night Slash
 * Outrage
 * Overheat
-* Peck
+* [Peck](Peck)
 * Petal Dance
 * Pin Missile
 * Play Rough
