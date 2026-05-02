@@ -2,6 +2,8 @@
 
 It evolves from [Pikachu](027-Pikachu) when exposed to a Thunder Stone. It is the final form of [Pichu](026-Pichu).
 
+It has a dual-type Electric/Psychic variant: [Alolan Raichu](028-Raichu-(Alolan)).
+
 # Changes
 N/A  
 
