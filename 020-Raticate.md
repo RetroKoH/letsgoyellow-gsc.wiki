@@ -5,7 +5,7 @@ It evolves from [Rattata](019-Rattata) starting at level 20.
 It has a dual-type Dark/Normal variant: ([Alolan Raticate](020-Raticate-A)).
 
 # Changes
-🟢 Raticate gains the Hidden Ability Strong Jaw, in place of Hustle.
+🟢 Raticate replaces [Hustle](Hustle) with Strong Jaw as its Hidden Ability.
 
 # Abilities
 * [Run Away](Run-Away)
