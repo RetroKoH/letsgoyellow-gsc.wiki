@@ -3,7 +3,7 @@
 It evolves into [Fearow](022-Fearow) starting at level 20.
 
 # Changes
-N/A
+🟢 Spearow gains the Ability Technician.    
 
 # Abilities
 * [Keen Eye](Keen-Eye)
