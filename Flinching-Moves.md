@@ -19,7 +19,6 @@ Pokémon with [Steadfast](Steadfast) gain Speed each time they flinch. [Serene G
 * [Ice Fang](Ice-Fang)
 * [Icicle Crash](Icicle-Crash)
 * [Iron Head](Iron-Head)
-* [Low Kick](Low-Kick)
 * [Rock Slide](Rock-Slide)
 * [Thunder Fang](Thunder-Fang)
 * [Waterfall](Waterfall)
