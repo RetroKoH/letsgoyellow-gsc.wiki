@@ -57,7 +57,7 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 * Tackle
 * Tail Whip
 * Twineedle
-* Withdraw
+* [Withdraw](Withdraw)
 
 # One-Hit KO Moves
 Fissure, Guillotine, and Horn Drill were removed from the game due to the removal of the OHKO mechanic entirely. Sheer Cold was considered as a standard Ice-type attack with 100% Frostbite chance, though this was nixed as well.
