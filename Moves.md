@@ -7,7 +7,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * [Acid Armor](Acid-Armor)
 * Acrobatics
 * Aerial Ace
-* Agility
+* [Agility](Agility)
 * Air Slash
 * Amnesia
 * Ancient Power
