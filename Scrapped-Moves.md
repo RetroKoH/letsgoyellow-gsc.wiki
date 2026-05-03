@@ -13,7 +13,7 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 * Comet Punch
 * Constrict
 * Cut
-* Defense Curl
+* [Defense Curl](Defense-Curl)
 * Dizzy Punch
 * Double Slap
 * Dragon Rage
@@ -22,7 +22,7 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 * Flash
 * Focus Energy
 * Fury Swipes
-* Harden
+* [Harden](Harden)
 * Heat Wave
 * Jump Kick
 * Karate Chop
