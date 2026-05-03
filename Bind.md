@@ -10,7 +10,9 @@
 * **Affected by King's Rock**
 
 # Effect Information
-Attacks and deals damage each turn for 2-5 turns.
+Attacks and deals ongoing damage at the end of each turn for 4-5 turns. End-turn damage is equal to 1/8 of the target's maximum HP. If the user is holding a Binding Band, the end turn damage of Bind will increase to 1/6 of the target's maximum HP. If the user is holding a Grip Claw, the duration will be 7 turns.
+
+It also traps the target, preventing switching and escape. If the user switches out, the target will be freed. If a trapped Pokémon uses Rapid Spin, it will be freed.
 
 # Reason(s) for scrapping
 Bind was amalgamated into Wrap, which was buffed and given to all former Bind users.
