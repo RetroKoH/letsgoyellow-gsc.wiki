@@ -7,7 +7,7 @@
 
 * **Makes contact**
 * **Affected by Protect**
-* **Affected by King's Rock**
+* Not affected by King's Rock
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
