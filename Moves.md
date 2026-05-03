@@ -22,7 +22,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Body Press
 * Body Slam
 * Bonemerang
-* Brace
+* [Brace](Brace)
 * Brave Bird
 * Brick Break
 * Bubble Beam
