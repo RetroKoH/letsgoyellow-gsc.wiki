@@ -252,7 +252,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Will-O-Wisp
 * Wing Attack
 * Wish
-* Work Up
+* [Work Up](Work-Up)
 * Wrap
 * X-Scissor
 * Yawn
