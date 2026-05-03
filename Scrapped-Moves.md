@@ -7,8 +7,8 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 * [Barrier](Barrier)
 * [Bide](Bide)
 * [Bind](Bind)
-* Bone Club
-* Bubble
+* [Bone Club](Bone-Club)
+* [Bubble](Bubble)
 * Clamp
 * Comet Punch
 * Constrict
