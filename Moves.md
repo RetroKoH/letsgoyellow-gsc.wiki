@@ -45,7 +45,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Cross Chop
 * Cross Poison
 * Crunch
-* Dark Pulse
+* [Dark Pulse](Dark-Pulse)
 * Dazzling Gleam
 * Dig
 * Disable
