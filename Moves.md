@@ -256,4 +256,4 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Wrap
 * X-Scissor
 * Yawn
-* Zen Headbutt
+* [Zen Headbutt](Zen-Headbutt)
