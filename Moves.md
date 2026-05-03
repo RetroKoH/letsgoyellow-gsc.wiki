@@ -102,7 +102,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Hail
 * Haze
 * Head Smash
-* Headbutt
+* [Headbutt](Headbutt)
 * Heal Bell
 * Healing Light
 * Heavy Slam
