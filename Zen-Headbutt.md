@@ -11,4 +11,4 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Zen Headbutt inflicts damage and has a 20% chance of causing the target to flinch.
+Zen Headbutt deals damage and has a 20% chance of causing the target to flinch.
