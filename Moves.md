@@ -50,7 +50,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Dig
 * Disable
 * Disarming Voice
-* Double Iron Bash
+* [Double Iron Bash](Double-Iron-Bash)
 * Double Kick
 * Double Team
 * Double-Edge
@@ -75,11 +75,11 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Explosion
 * Extreme Speed
 * Facade
-* Fake Out
+* [Fake Out](Fake-Out)
 * False Swipe
 * Fell Stinger
 * Fire Blast
-* Fire Fang
+* [Fire Fang](Fire-Fang)
 * Fire Punch
 * Fire Spin
 * Flail
@@ -113,14 +113,14 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Hurricane
 * Hydro Pump
 * Hyper Beam
-* Hyper Fang
+* [Hyper Fang](Hyper-Fang)
 * Hyper Voice
 * Hypnosis
 * Ice Beam
-* Ice Fang
+* [Ice Fang](Ice-Fang)
 * Ice Punch
 * Ice Shard
-* Icicle Crash
+* [Icicle Crash](Icicle-Crash)
 * Icicle Spear
 * Icy Wind
 * [Iron Head](Iron-Head)
@@ -179,7 +179,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Rest
 * Roar
 * Rock Blast
-* Rock Slide
+* [Rock Slide](Rock-Slide)
 * Rock Throw
 * Rollout
 * Roost
@@ -228,7 +228,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Teleport
 * Thrash
 * Thunder
-* Thunder Fang
+* [Thunder Fang](Thunder-Fang)
 * Thunder Punch
 * Thunder Shock
 * Thunder Wave
@@ -245,7 +245,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Volt Switch
 * [Water Gun](Water-Gun)
 * Water Pulse
-* Waterfall
+* [Waterfall](Waterfall)
 * Weather Ball
 * Whirlwind
 * Wild Charge
