@@ -6,7 +6,7 @@ The primary reason was to stay within the bounds of a 255-index limit for move I
 * [Barrage](Barrage)
 * [Barrier](Barrier)
 * [Bide](Bide)
-* Bind
+* [Bind](Bind)
 * Bone Club
 * Bubble
 * Clamp
