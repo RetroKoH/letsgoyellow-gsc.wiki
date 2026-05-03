@@ -11,4 +11,4 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Headbutt inflicts damage and has a 30% chance of causing the target to flinch.
+Headbutt deals damage and has a 30% chance of causing the target to flinch.
