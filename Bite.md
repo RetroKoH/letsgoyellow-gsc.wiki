@@ -12,6 +12,6 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Bite inflicts damage and has a 30% chance of causing the target to flinch.
+Bite deals damage and has a 30% chance of causing the target to flinch.
 
 When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by 50%.
