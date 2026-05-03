@@ -12,6 +12,6 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Dark Pulse deals damage and has a 20% chance of causing the target to flinch.
+Dark Pulse deals damage and has a 20% chance of causing the target to flinch, if the user attacks before the target.
 
 If used by a Pokémon with [Mega Launcher](Mega-Launcher), its power is increased by 50%.
