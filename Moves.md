@@ -123,7 +123,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Icicle Crash
 * Icicle Spear
 * Icy Wind
-* Iron Head
+* [Iron Head](Iron-Head)
 * Iron Tail
 * Knock Off
 * Leaf Blade
