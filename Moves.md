@@ -31,7 +31,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Bulldoze
 * Bullet Punch
 * Bullet Seed
-* Calm Mind
+* [Calm Mind](Calm-Mind)
 * Charm
 * Chloroblast
 * Clear Smog
