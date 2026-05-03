@@ -57,7 +57,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Draco Meteor
 * Dragon Breath
 * Dragon Claw
-* Dragon Dance
+* [Dragon Dance](Dragon-Dance)
 * Dragon Pulse
 * Dragon Tail
 * [Drain Punch](Drain-Punch)
