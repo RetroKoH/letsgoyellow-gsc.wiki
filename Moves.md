@@ -4,7 +4,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 
 * [Absorb](Absorb)
 * Acid
-* Acid Armor
+* [Acid Armor](Acid-Armor)
 * Acrobatics
 * Aerial Ace
 * Agility
