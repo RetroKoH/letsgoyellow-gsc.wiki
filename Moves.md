@@ -16,7 +16,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Aurora Veil
 * Avalanche
 * Belly Drum
-* Bite
+* [Bite](Bite)
 * Blaze Kick
 * Blizzard
 * Body Press
