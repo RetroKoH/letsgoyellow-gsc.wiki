@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Normal | Status | -- | -- | 24 |
+| Normal | Status | -- | -- | 20 |
 
 * Doesn't make contact
 * Not affected by Protect
