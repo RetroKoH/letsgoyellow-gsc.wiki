@@ -27,7 +27,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * Brick Break
 * Bubble Beam
 * Bug Buzz
-* Bulk Up
+* [Bulk Up](Bulk-Up)
 * Bulldoze
 * Bullet Punch
 * Bullet Seed
