@@ -11,4 +11,4 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Iron Head inflicts damage and has a 20% chance of causing the target to flinch.
+Iron Head deals damage and has a 20% chance of causing the target to flinch.
