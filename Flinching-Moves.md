@@ -23,7 +23,7 @@ Pokémon with [Steadfast](Steadfast) gain Speed each time they flinch. [Serene G
 * [Rock Slide](Rock-Slide)
 * [Thunder Fang](Thunder-Fang)
 * [Waterfall](Waterfall)
-* [Zen Headbutt](Zen Headbutt)
+* [Zen Headbutt](Zen-Headbutt)
 
 # Effect information
 A Pokémon holding a King's Rock or Razor Fang has a 10% chance of causing a target to flinch when using any attacking move that does not already have a chance to cause flinching. Each strike of a multistrike move has an independent chance of causing the target to flinch from either item.
