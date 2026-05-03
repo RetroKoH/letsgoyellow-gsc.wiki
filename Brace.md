@@ -1,4 +1,4 @@
-**Brace** is a [Move](Moves) that was [scrapped](Scrapped-Moves) from Pokémon Let's Go: Yellow.
+**Brace** is a [Move](Moves) in Pokémon Let's Go: Yellow.
 
 # Move Data
 | Type | Category | Power | Accuracy | PP |
