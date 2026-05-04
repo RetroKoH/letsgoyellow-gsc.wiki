@@ -11,6 +11,9 @@ Normal-type moves have the following effectiveness properties against these Pok�
 | :---: | :---: | :---: |
 | None | Rock<br>Steel | Ghost |
 
+### Additional Properties
+If the user has the Ability [Scrappy](Scrappy) or [Night Vision](Night-Vision), their Normal-type moves will deal ×1 damage to Ghost-type Pokémon.
+
 ## Defensive Properties
 Normal-type Pokémon have the following interaction properties with these move types:
 
@@ -18,8 +21,8 @@ Normal-type Pokémon have the following interaction properties with these move t
 | :---: | :---: | :---: |
 | Fighting | None | Ghost |
 
-## Additional Properties
-If the user has the Ability Scrappy or Night Vision, their Normal-type moves will deal ×1 damage to Ghost-type Pokémon.
+### Additional Properties
+If an enemy attacker has the Ability [Night Vision](Night-Vision), their Ghost-type moves will deal ×1 damage instead of 0x.
 
 # Pokémon
 There are 41 Normal-type Pokémon in Let's Go: Yellow.
