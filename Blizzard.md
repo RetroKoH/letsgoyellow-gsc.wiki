@@ -10,4 +10,4 @@
 # Effect Information
 Blizzard deals damage and has a 10% chance of inflicting the target with frostbite.
 
-When used during hail, Blizzard bypasses accuracy checks to always hit, unless the target is in the semi-invulnerable turn of a move such as Dig or Fly.
+When used during hail, Blizzard bypasses accuracy checks to always hit, unless the target is in the semi-invulnerable turn of Dig or Fly.
