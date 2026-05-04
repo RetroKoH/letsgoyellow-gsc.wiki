@@ -4,7 +4,6 @@ It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves int
 
 # Changes
 🟢 Ivysaur gains the Ability Thick Fat.  
-🟢 Ivysaur learns Absorb instead of Vine Whip.
 
 # Abilities
 * [Overgrow](Overgrow)
