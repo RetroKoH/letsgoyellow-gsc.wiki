@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Electric | Physical | 65 | 95% | 16 |
 
-* **Makes contact**
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Biting move](Biting-Moves)**
 * **[Paralysis-inducing move](Paralyzing-Moves)**
 * **[Flinching move](Flinching-Moves)**
