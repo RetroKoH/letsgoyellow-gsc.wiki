@@ -4,7 +4,6 @@ It evolves into [Ivysaur](002-Ivysaur) starting at level 16, which evolves into 
 
 # Changes
 🟢 Bulbasaur gains the Ability Thick Fat.  
-🟢 Bulbasaur learns Absorb instead of Vine Whip.
 
 # Abilities
 * [Overgrow](Overgrow)
@@ -36,10 +35,10 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | Strike | Normal | Physical |
 | 1 | Growl | Normal | Status |
-| 7 | Absorb | Grass | Special |
-| 13 | Poison Powder | Poison | Status |
+| 7 | Vine Whip | Grass | Special |
+| 10 | Leech Seed | Grass | Status |
+| 15 | Poison Powder | Poison | Status |
 | 18 | Razor Leaf | Grass | Physical |
-| 20 | Leech Seed | Grass | Status |
 | 23 | Take Down | Normal | Physical |
 | 27 | Sleep Powder | Grass | Status |
 | 31 | Growth | Grass | Status |
