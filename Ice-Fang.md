@@ -11,6 +11,6 @@
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
-Ice Fang deals damage and has a 10% chance of giving the opponent Frostbite. It also has an independent 10% chance of causing the target to flinch, if the user attacks before the target.
+Ice Fang deals damage and has a 10% chance of inflicting the target with frostbite. It also has an independent 10% chance of causing the target to flinch, if the user attacks before the target.
 
 When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by 50%.
