@@ -5,9 +5,6 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Ice | Physical | 85 | 90% | 10 |
 
-* Doesn't make contact
-* **Affected by Protect**
-* Not affected by King's Rock
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
