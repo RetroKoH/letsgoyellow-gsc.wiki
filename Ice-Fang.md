@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Ice | Physical | 65 | 95% | 16 |
 
-* **Makes contact**
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Biting move](Biting-Moves)**
 * **[Frostbite-inducing move](Freezing-Moves)**
 * **[Flinching move](Flinching-Moves)**
