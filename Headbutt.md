@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Normal | Physical | 70 | 100% | 16 |
 
-* **Makes contact**
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
