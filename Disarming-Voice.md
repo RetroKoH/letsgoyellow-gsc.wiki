@@ -5,6 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Fairy | Special | 40 | -- | 16 |
 
+* **[Precision move](Precision-Moves)**
 * **[Sound move](Sound-Moves)**
 
 # Effect Information
