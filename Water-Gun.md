@@ -5,9 +5,6 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Water | Special | 40 | 100% | 24 |
 
-* Doesn't make contact
-* **Affected by Protect**
-* **Affected by King's Rock**
 * **[Basic damaging move](Basic-Damaging-Moves)**
 
 # Effect Information
