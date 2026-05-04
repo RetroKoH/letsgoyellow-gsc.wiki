@@ -11,6 +11,9 @@ Poison-type moves have the following effectiveness properties against these Pok�
 | :---: | :---: | :---: |
 | Grass<br>Fairy | Poison<br>Ground<br>Rock<br>Ghost | Steel |
 
+### Additional Properties
+When a Poison-type Pokémon uses the move Toxic, it cannot miss, bypassing accuracy checks and semi-invulnerable turns from moves such as Fly and Dig.
+
 ## Defensive Properties
 Poison-type Pokémon have the following interaction properties with these move types:
 
@@ -18,10 +21,8 @@ Poison-type Pokémon have the following interaction properties with these move t
 | :---: | :---: | :---: |
 | Ground<br>Psychic | Fighting<br>Poison<br>Bug<br>Grass<br>Fairy | None |
 
-## Additional Properties
+### Additional Properties
 Poison-type Pokémon cannot become poisoned.  
-
-When a Poison-type Pokémon uses the move Toxic, it cannot miss, bypassing accuracy checks and semi-invulnerable turns from moves such as Fly and Dig.
 
 # Pokémon
 There are 41 Poison-type Pokémon in Let's Go: Yellow.
