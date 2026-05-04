@@ -48,19 +48,19 @@ These Pokémon have two types, with Ghost as the secondary type. If "Secondary S
 There are 9 Ghost-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ghost-type attacks are Special.
 
 ## Physical
-* Lick
-* Rage Fist
-* Shadow Bone
-* Shadow Claw
-* Shadow Sneak
+* [Lick](Lick)
+* [Rage Fist](Rage-Fist)
+* [Shadow Bone](Shadow-Bone)
+* [Shadow Claw](Shadow-Claw)
+* [Shadow Sneak](Shadow-Sneak)
 
 ## Special
-* Hex
-* Night Shade
-* Shadow Ball
+* [Hex](Hex)
+* [Night Shade](Night-Shade)
+* [Shadow Ball](Shadow-Ball)
 
 ## Status
-* Confuse Ray
+* [Confuse Ray](Confuse-Ray)
 
 # Type Master
 The Ghost Type Master is [Morty](Master-Trainer-Morty). He is found in Lavender Tower's Pokémon Tower.
