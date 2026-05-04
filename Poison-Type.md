@@ -11,9 +11,6 @@ Poison-type moves have the following effectiveness properties against these Pok�
 | :---: | :---: | :---: |
 | Grass<br>Fairy | Poison<br>Ground<br>Rock<br>Ghost | Steel |
 
-### Additional Properties
-When a Poison-type Pokémon uses the move Toxic, it cannot miss, bypassing accuracy checks and semi-invulnerable turns from moves such as Fly and Dig.
-
 ## Defensive Properties
 Poison-type Pokémon have the following interaction properties with these move types:
 
