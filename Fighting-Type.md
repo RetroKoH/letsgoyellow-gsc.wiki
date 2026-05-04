@@ -31,22 +31,22 @@ These Pokémon have no secondary typing.
 * [Machop](076-Machop)
 * [Machoke](077-Machoke)
 * [Machamp](078-Machamp)
-* [Galarian Farfetch'd](095-Farfetch'd-G)
+* [Galarian Farfetch'd](095-Farfetch'd-(Galarian))
 * [Sirfetch'd](096-Sirfetch'd)
 * [Tyrogue](121-Tyrogue)
 * [Hitmonlee](122-Hitmonlee)
 * [Hitmonchan](123-Hitmonchan)
 * [Hitmontop](124-Hitmontop)
-* [Paldean Tauros (Combat Breed)](161-Tauros-P)
+* [Paldean Tauros (Combat Breed)](161-Tauros-(Paldean))
 
 ## Dual-type Primary Fighting Pokémon
 These Pokémon have two types, with Fighting as the primary type. If "Secondary STAB" is enabled, the Fighting type will receive a full 1.5x STAB modifier.
 * [Annihilape](066-Annihilape)
-* [Hisuian Sneasel](235-Sneasel-H)
+* [Hisuian Sneasel](235-Sneasel-(Hisuian))
 * [Sneasler](237-Sneasler)
-* [Paldean Tauros (Blaze Breed)](161-Tauros-P)
-* [Paldean Tauros (Aqua Breed)](161-Tauros-P)
-* [Galarian Zapdos](187-Zapdos-G)
+* [Paldean Tauros (Blaze Breed)](161-Tauros-(Paldean))
+* [Paldean Tauros (Aqua Breed)](161-Tauros-(Paldean))
+* [Galarian Zapdos](187-Zapdos-(Galarian))
 
 ## Dual-type Secondary Fighting Pokémon
 These Pokémon have two types, with Fighting as the secondary type. If "Secondary STAB" is enabled, the Fighting type will receive a reduced 1.25x STAB modifier.
