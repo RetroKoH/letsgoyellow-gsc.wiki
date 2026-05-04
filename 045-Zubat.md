@@ -7,4 +7,4 @@ N/A
 
 # Abilities
 * [Inner Focus](Inner-Focus)
-* [Infiltrator](Infiltrator)(_Hidden_)
+* [Infiltrator](Infiltrator) (_Hidden_)
