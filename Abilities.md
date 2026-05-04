@@ -61,3 +61,4 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Torrent](Torrent)
 * [Unaware](Unaware)
 * [Unnerve](Unnerve)
+* [Wind Rider](Wind-Rider)
