@@ -6,3 +6,5 @@ When a Pokémon with Wind Rider is hit by a wind move, it takes no damage and it
 * Hoppip*
 * Skiploom*
 * Jumpluff*
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
