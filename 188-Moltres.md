@@ -2,6 +2,8 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+It has a dual-type Dark/Flying variant: [Galarian Moltres](188-Moltres-(Galarian)).
+
 # Changes
 🟡 Moltres' encounter location has been changed. It is no longer found on Victory Road.
 
