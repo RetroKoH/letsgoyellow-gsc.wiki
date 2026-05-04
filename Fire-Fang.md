@@ -7,7 +7,6 @@
 
 * **Makes contact**
 * **Affected by Protect**
-* Not affected by King's Rock
 * **[Biting move](Biting-Moves)**
 * **[Burn-inducing move](Burning-Moves)**
 * **[Flinching move](Flinching-Moves)**
