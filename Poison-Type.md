@@ -84,25 +84,25 @@ These Pokémon have two types, with Poison as the secondary type. If "Secondary 
 There are 15 Poison-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Poison-type attacks are Physical.
 
 ## Physical
-* Cross Poison
-* Gunk Shot
-* Poison Fang
-* Poison Jab
-* Poison Sting
+* [Cross Poison](Cross-Poison)
+* [Gunk Shot](Gunk-Shot)
+* [Poison Fang](Poison-Fang)
+* [Poison Jab](Poison-Jab)
+* [Poison Sting](Poison-Sting)
 
 ## Special
-* Acid
-* Clear Smog
-* Sludge
-* Sludge Bomb
-* Venoshock
+* [Acid](Acid)
+* [Clear Smog](Clear-Smog)
+* [Sludge](Sludge)
+* [Sludge Bomb](Sludge-Bomb)
+* [Venoshock](Venoshock)
 
 ## Status
-* Acid Armor
-* Coil
-* Poison Gas
-* Poison Powder
-* Toxic
+* [Acid Armor](Acid-Armor)
+* [Coil](Coil)
+* [Poison Gas](Poison-Gas)
+* [Poison Powder](Poison-Powder)
+* [Toxic](Toxic)
 
 # Type Master
 The Poison Type Master is [Janine](Master-Trainer-Janine). She is found in Fuchsia City, near Koga's Gym.
