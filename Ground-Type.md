@@ -77,19 +77,19 @@ These Pokémon have two types, with Ground as the secondary type. If "Secondary 
 There are 9 Ground-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ground-type attacks are Physical.
 
 ## Physical
-* Bonemerang
-* Bulldoze
-* Dig
-* Drill Run
-* Earthquake
-* Stomping Tantrum
+* [Bonemerang](Bonemerang)
+* [Bulldoze](Bulldoze)
+* [Dig](Dig)
+* [Drill Run](Drill-Run)
+* [Earthquake](Earthquake)
+* [Stomping Tantrum](Stomping-Tantrum)
 
 ## Special
-* Earth Power
-* Mud Shot
+* [Earth Power](Earth-Power)
+* [Mud Shot](Mud-Shot)
 
 ## Status
-* Sand Attack
+* [Sand Attack](Sand-Attack)
 
 # Type Master
 The Ground Type Master is [Russel](Master-Trainer-Russel). He is found outside on Route 2, outside of Diglett's Cave.
