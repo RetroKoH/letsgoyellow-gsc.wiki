@@ -8,7 +8,6 @@ Punching moves are [Moves](Moves) in Let's Go: Yellow that are based on punching
 * [Focus Punch](Focus-Punch)
 * [Ice Punch](Ice-Punch)
 * [Mach Punch](Mach-Punch)
-* [Meteor Mash](Meteor-Mash)
 * [Rage Fist](Rage-Fist)
 * [Thunder Punch](Thunder-Punch)
 
