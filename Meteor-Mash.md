@@ -1,4 +1,4 @@
-**Meteor Mash** is a [Move](Moves) in Pokémon Let's Go: Yellow.
+**Meteor Mash** is a [Move](Moves) in Pokémon Let's Go: Yellow. It is currently slated for removal.
 
 # Move Data
 | Type | Category | Power | Accuracy | PP |
