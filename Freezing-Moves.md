@@ -6,12 +6,12 @@ A frostbitten Pokémon takes damage equal to 1/16 of its maximum HP at the end o
 The frostbite status also adds a 1.5× multiplier to the catch rate of any given Pokémon.
 
 # List of Freezing Moves
-[Blizzard](Blizzard)
-[Freeze-Dry](Freeze-Dry)
-[Ice Beam](Ice-Beam)
-[Ice Fang](Ice-Fang)
-[Ice Punch](Ice-Punch)
-[Tri Attack](Tri-Attack)
+* [Blizzard](Blizzard)
+* [Freeze-Dry](Freeze-Dry)
+* [Ice Beam](Ice-Beam)
+* [Ice Fang](Ice-Fang)
+* [Ice Punch](Ice-Punch)
+* [Tri Attack](Tri-Attack)
 
 # Additional Information
 ### Other Causes
