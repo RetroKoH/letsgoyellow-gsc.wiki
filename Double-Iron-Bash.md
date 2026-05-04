@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Steel | Physical | 60 | 100% | 8 |
 
-* Makes contact
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
