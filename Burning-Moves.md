@@ -31,6 +31,6 @@ Pokémon with the [Water Veil](Water-Veil) Ability are completely immune to bein
 ### Curing
 A burn can be cured with the use of a Burn Heal or a Rawst Berry. In addition, like all other major status conditions, it can be cured by the items Full Heal, Full Restore, Heal Powder, or Lum Berry.
 
-The move [Rest](Rest) removes the burn status condition from the user, and Heal Bell removes it from all Pokémon in the user's party.
+The move [Rest](Rest) removes the status condition from the user, and Heal Bell removes it from all Pokémon in the user's party.
 
 Pokémon with the [Natural Cure](Natural-Cure) Ability will be cured upon switching out, those with the [Hydration](Hydration) Ability will be cured whilst it is raining. Pokémon with [Shed Skin](Shed-Skin) have a 30% chance of being cured every turn, and Pokémon with [Healer](Healer) that switch into battle will cure their ally that's switching out. Although Pokémon with the Water Veil Ability are normally immune to being burned, if they are somehow suffering from a burn regardless (such as a burn inflicted prior to them gaining Water Veil, or a burn inflicted by a Pokémon with [Mold Breaker](Mold-Breaker)), it will be immediately cured.
