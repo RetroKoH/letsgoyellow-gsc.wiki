@@ -3,257 +3,257 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 **Note:** Information on moves that were originally in Let's Go Pikachu/Eevee, but have since been removed from this game, are documented [here](Scrapped-Moves).
 
 * [Absorb](Absorb)
-* Acid
+* [Acid](Acid)
 * [Acid Armor](Acid-Armor)
-* Acrobatics
-* Aerial Ace
+* [Acrobatics](Acrobatics)
+* [Aerial Ace](Aerial-Ace)
 * [Agility](Agility)
 * [Air Slash](Air-Slash)
 * [Amnesia](Amnesia)
-* Ancient Power
-* Aqua Jet
-* Aurora Beam
-* Aurora Veil
-* Avalanche
-* Belly Drum
+* [Ancient Power](Ancient-Power)
+* [Aqua Jet](Aqua-Jet)
+* [Aurora Beam](Aurora-Beam)
+* [Aurora Veil](Aurora-Veil)
+* [Avalanche](Avalanche)
+* [Belly Drum](Belly-Drum)
 * [Bite](Bite)
-* Blaze Kick
-* Blizzard
-* Body Press
-* Body Slam
-* Bonemerang
+* [Blaze Kick](Blaze-Kick)
+* [Blizzard](Blizzard)
+* [Body Press](Body-Press)
+* [Body Slam](Body-Slam)
+* [Bonemerang](Bonemerang)
 * [Brace](Brace)
-* Brave Bird
-* Brick Break
-* Bubble Beam
-* Bug Buzz
+* [Brave Bird](Brave-Bird)
+* [Brick Break](Brick-Break)
+* [Bubble Beam](Bubble-Beam)
+* [Bug Buzz](Bug-Buzz)
 * [Bulk Up](Bulk-Up)
-* Bulldoze
-* Bullet Punch
-* Bullet Seed
+* [Bulldoze](Bulldoze)
+* [Bullet Punch](Bullet-Punch)
+* [Bullet Seed](Bullet-Seed)
 * [Calm Mind](Calm-Mind)
-* Charm
-* Chloroblast
-* Clear Smog
-* Close Combat
-* Coil
-* Confuse Ray
-* Confusion
-* Conversion
-* Counter
-* Crabhammer
-* Cross Chop
-* Cross Poison
-* Crunch
+* [Charm](Charm)
+* [Chloroblast](Chloroblast)
+* [Clear Smog](Clear-Smog)
+* [Close Combat](Close-Combat)
+* [Coil](Coil)
+* [Confuse Ray](Confuse-Ray)
+* [Confusion](Confusion)
+* [Conversion](Conversion)
+* [Counter](Counter)
+* [Crabhammer](Crabhammer)
+* [Cross Chop](Cross-Chop)
+* [Cross Poison](Cross-Poison)
+* [Crunch](Crunch)
 * [Dark Pulse](Dark-Pulse)
-* Dazzling Gleam
-* Dig
-* Disable
-* Disarming Voice
-* [Double Iron Bash](Double-Iron-Bash)
-* Double Kick
-* Double Team
-* Double-Edge
-* Draco Meteor
-* Dragon Breath
-* Dragon Claw
+* [Dazzling Gleam](Dazzling-Gleam)
+* [Dig](Dig)
+* [Disable](Disable)
+* [Disarming Voice](Disarming-Voice)
+* [Double Iron Bash](Double-Iron Bash)
+* [Double Kick](Double-Kick)
+* [Double Team](Double-Team)
+* [Double-Edge](Double-Edge)
+* [Draco Meteor](Draco-Meteor)
+* [Dragon Breath](Dragon-Breath)
+* [Dragon Claw](Dragon-Claw)
 * [Dragon Dance](Dragon-Dance)
-* Dragon Pulse
-* Dragon Tail
+* [Dragon Pulse](Dragon-Pulse)
+* [Dragon Tail](Dragon-Tail)
 * [Drain Punch](Drain-Punch)
 * [Draining Kiss](Draining-Kiss)
 * [Dream Eater](Dream-Eater)
-* Drill Peck
-* Drill Run
-* Dual Wingbeat
-* Dynamic Punch
-* Earth Power
-* Earthquake
-* Ember
-* Encore
-* Energy Ball
-* Explosion
-* Extreme Speed
-* Facade
+* [Drill Peck](Drill-Peck)
+* [Drill Run](Drill-Run)
+* [Dual Wingbeat](Dual-Wingbeat)
+* [Dynamic Punch](Dynamic-Punch)
+* [Earth Power](Earth-Power)
+* [Earthquake](Earthquake)
+* [Ember](Ember)
+* [Encore](Encore)
+* [Energy Ball](Energy-Ball)
+* [Explosion](Explosion)
+* [Extreme Speed](Extreme-Speed)
+* [Facade](Facade)
 * [Fake Out](Fake-Out)
-* False Swipe
-* Fell Stinger
-* Fire Blast
+* [False Swipe](False-Swipe)
+* [Fell Stinger](Fell-Stinger)
+* [Fire Blast](Fire-Blast)
 * [Fire Fang](Fire-Fang)
-* Fire Punch
-* Fire Spin
-* Flail
-* Flame Charge
-* Flamethrower
-* Flare Blitz
-* Flash Cannon
-* Flip Turn
-* Fly
-* Focus Blast
-* Foul Play
-* Freeze-Dry
-* Fury Attack
-* Fury Cutter
-* Glare
-* Growl
-* Growth
-* Gunk Shot
-* Gust
-* Hail
-* Haze
-* Head Smash
+* [Fire Punch](Fire-Punch)
+* [Fire Spin](Fire-Spin)
+* [Flail](Flail)
+* [Flame Charge](Flame-Charge)
+* [Flamethrower](Flamethrower)
+* [Flare Blitz](Flare-Blitz)
+* [Flash Cannon](Flash-Cannon)
+* [Flip Turn](Flip-Turn)
+* [Fly](Fly)
+* [Focus Blast](Focus-Blast)
+* [Foul Play](Foul-Play)
+* [Freeze-Dry](Freeze-Dry)
+* [Fury Attack](Fury-Attack)
+* [Fury Cutter](Fury-Cutter)
+* [Glare](Glare)
+* [Growl](Growl)
+* [Growth](Growth)
+* [Gunk Shot](Gunk-Shot)
+* [Gust](Gust)
+* [Hail](Hail)
+* [Haze](Haze)
+* [Head Smash](Head-Smash)
 * [Headbutt](Headbutt)
-* Heal Bell
-* Healing Light
-* Heavy Slam
-* Helping Hand
-* Hex
-* High Jump Kick
-* Horn Attack
-* Hurricane
-* Hydro Pump
-* Hyper Beam
+* [Heal Bell](Heal-Bell)
+* [Healing Light](Healing-Light)
+* [Heavy Slam](Heavy-Slam)
+* [Helping Hand](Helping-Hand)
+* [Hex](Hex)
+* [High Jump Kick](High-Jump Kick)
+* [Horn Attack](Horn-Attack)
+* [Hurricane](Hurricane)
+* [Hydro Pump](Hydro-Pump)
+* [Hyper Beam](Hyper-Beam)
 * [Hyper Fang](Hyper-Fang)
-* Hyper Voice
-* Hypnosis
-* Ice Beam
+* [Hyper Voice](Hyper-Voice)
+* [Hypnosis](Hypnosis)
+* [Ice Beam](Ice-Beam)
 * [Ice Fang](Ice-Fang)
-* Ice Punch
-* Ice Shard
+* [Ice Punch](Ice-Punch)
+* [Ice Shard](Ice-Shard)
 * [Icicle Crash](Icicle-Crash)
-* Icicle Spear
-* Icy Wind
+* [Icicle Spear](Icicle-Spear)
+* [Icy Wind](Icy-Wind)
 * [Iron Head](Iron-Head)
-* Iron Tail
-* Knock Off
-* Leaf Blade
-* Leaf Storm
+* [Iron Tail](Iron-Tail)
+* [Knock Off](Knock-Off)
+* [Leaf Blade](Leaf-Blade)
+* [Leaf Storm](Leaf-Storm)
 * [Leech Life](Leech-Life)
-* Leech Seed
-* Leer
-* Lick
-* Light Screen
-* Liquidation
-* Low Kick
-* Low Sweep
-* Lunge
-* Mach Punch
+* [Leech Seed](Leech-Seed)
+* [Leer](Leer)
+* [Lick](Lick)
+* [Light Screen](Light-Screen)
+* [Liquidation](Liquidation)
+* [Low Kick](Low-Kick)
+* [Low Sweep](Low-Sweep)
+* [Lunge](Lunge)
+* [Mach Punch](Mach-Punch)
 * [Mega Drain](Mega-Drain)
-* Megahorn
-* Metal Claw
-* Meteor Mash
-* Metronome
-* Mirror Coat
-* Moonblast
-* Mud Shot
-* Nasty Plot
-* Night Shade
-* Night Slash
-* Outrage
-* Overheat
+* [Megahorn](Megahorn)
+* [Metal Claw](Metal-Claw)
+* [Meteor Mash](Meteor-Mash)
+* [Metronome](Metronome)
+* [Mirror Coat](Mirror-Coat)
+* [Moonblast](Moonblast)
+* [Mud Shot](Mud-Shot)
+* [Nasty Plot](Nasty-Plot)
+* [Night Shade](Night-Shade)
+* [Night Slash](Night-Slash)
+* [Outrage](Outrage)
+* [Overheat](Overheat)
 * [Peck](Peck)
-* Petal Dance
-* Pin Missile
-* Play Rough
-* Poison Fang
-* Poison Gas
-* Poison Jab
-* Poison Powder
-* Poison Sting
-* Power Whip
-* Protect
-* Psybeam
-* Psychic
-* Psycho Cut
-* Psyshock
-* Pursuit
-* Quick Attack
-* Quiver Dance
-* Rage Fist
-* Rain Dance
-* Rapid Spin
-* Razor Leaf
-* Recover
-* Recycle
-* Reflect
-* Rest
-* Roar
-* Rock Blast
+* [Petal Dance](Petal-Dance)
+* [Pin Missile](Pin-Missile)
+* [Play Rough](Play-Rough)
+* [Poison Fang](Poison-Fang)
+* [Poison Gas](Poison-Gas)
+* [Poison Jab](Poison-Jab)
+* [Poison Powder](Poison-Powder)
+* [Poison Sting](Poison-Sting)
+* [Power Whip](Power-Whip)
+* [Protect](Protect)
+* [Psybeam](Psybeam)
+* [Psychic](Psychic)
+* [Psycho Cut](Psycho-Cut)
+* [Psyshock](Psyshock)
+* [Pursuit](Pursuit)
+* [Quick Attack](Quick-Attack)
+* [Quiver Dance](Quiver-Dance)
+* [Rage Fist](Rage-Fist)
+* [Rain Dance](Rain-Dance)
+* [Rapid Spin](Rapid-Spin)
+* [Razor Leaf](Razor-Leaf)
+* [Recover](Recover)
+* [Recycle](Recycle)
+* [Reflect](Reflect)
+* [Rest](Rest)
+* [Roar](Roar)
+* [Rock Blast](Rock-Blast)
 * [Rock Slide](Rock-Slide)
-* Rock Throw
-* Rollout
-* Roost
-* Sand Attack
-* Sandstorm
-* Scald
-* Screech
-* Seismic Toss
-* Shadow Ball
-* Shadow Bone
-* Shadow Claw
-* Shadow Sneak
-* Shell Smash
-* Signal Beam
-* Sing
-* Slash
-* Sleep Powder
-* Sludge
-* Sludge Bomb
-* Smart Strike
-* Smokescreen
-* Snarl
-* Solar Beam
-* Spore
-* Stampede
-* Stealth Rock
-* Sticky Web
-* Stomping Tantrum
-* Stone Axe
-* Stone Edge
-* Strange Steam
-* Strike
-* String Shot
-* Struggle
-* Stun Spore
-* Substitute
-* Sucker Punch
-* Sunny Day
-* Super Fang
-* Superpower
-* Surf
-* Swift
-* Swords Dance
-* Take Down
-* Taunt
-* Teleport
-* Thrash
-* Thunder
+* [Rock Throw](Rock-Throw)
+* [Rollout](Rollout)
+* [Roost](Roost)
+* [Sand Attack](Sand-Attack)
+* [Sandstorm](Sandstorm)
+* [Scald](Scald)
+* [Screech](Screech)
+* [Seismic Toss](Seismic-Toss)
+* [Shadow Ball](Shadow-Ball)
+* [Shadow Bone](Shadow-Bone)
+* [Shadow Claw](Shadow-Claw)
+* [Shadow Sneak](Shadow-Sneak)
+* [Shell Smash](Shell-Smash)
+* [Signal Beam](Signal-Beam)
+* [Sing](Sing)
+* [Slash](Slash)
+* [Sleep Powder](Sleep-Powder)
+* [Sludge](Sludge)
+* [Sludge Bomb](Sludge-Bomb)
+* [Smart Strike](Smart-Strike)
+* [Smokescreen](Smokescreen)
+* [Snarl](Snarl)
+* [Solar Beam](Solar-Beam)
+* [Spore](Spore)
+* [Stampede](Stampede)
+* [Stealth Rock](Stealth-Rock)
+* [Sticky Web](Sticky-Web)
+* [Stomping Tantrum](Stomping-Tantrum)
+* [Stone Axe](Stone-Axe)
+* [Stone Edge](Stone-Edge)
+* [Strange Steam](Strange-Steam)
+* [Strike](Strike)
+* [String Shot](String-Shot)
+* [Struggle](Struggle)
+* [Stun Spore](Stun-Spore)
+* [Substitute](Substitute)
+* [Sucker Punch](Sucker-Punch)
+* [Sunny Day](Sunny-Day)
+* [Super Fang](Super-Fang)
+* [Superpower](Superpower)
+* [Surf](Surf)
+* [Swift](Swift)
+* [Swords Dance](Swords-Dance)
+* [Take Down](Take-Down)
+* [Taunt](Taunt)
+* [Teleport](Teleport)
+* [Thrash](Thrash)
+* [Thunder](Thunder)
 * [Thunder Fang](Thunder-Fang)
-* Thunder Punch
-* Thunder Shock
-* Thunder Wave
-* Thunderbolt
-* Toxic
-* Transform
-* Tri Attack
-* Trick Room
-* Triple Axel
-* Triple Kick
-* U-Turn
-* Venoshock
-* Vise Grip
-* Volt Switch
+* [Thunder Punch](Thunder-Punch)
+* [Thunder Shock](Thunder-Shock)
+* [Thunder Wave](Thunder-Wave)
+* [Thunderbolt](Thunderbolt)
+* [Toxic](Toxic)
+* [Transform](Transform)
+* [Tri Attack](Tri-Attack)
+* [Trick Room](Trick-Room)
+* [Triple Axel](Triple-Axel)
+* [Triple Kick](Triple-Kick)
+* [U-Turn](U-Turn)
+* [Venoshock](Venoshock)
+* [Vise Grip](Vise-Grip)
+* [Volt Switch](Volt-Switch)
 * [Water Gun](Water-Gun)
-* Water Pulse
+* [Water Pulse](Water-Pulse)
 * [Waterfall](Waterfall)
-* Weather Ball
-* Whirlwind
-* Wild Charge
-* Will-O-Wisp
-* Wing Attack
-* Wish
+* [Weather Ball](Weather-Ball)
+* [Whirlwind](Whirlwind)
+* [Wild Charge](Wild-Charge)
+* [Will-O-Wisp](Will-O-Wisp)
+* [Wing Attack](Wing-Attack)
+* [Wish](Wish)
 * [Work Up](Work-Up)
-* Wrap
-* X-Scissor
-* Yawn
+* [Wrap](Wrap)
+* [X-Scissor](X-Scissor)
+* [Yawn](Yawn)
 * [Zen Headbutt](Zen-Headbutt)
