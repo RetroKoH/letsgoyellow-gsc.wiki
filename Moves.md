@@ -50,7 +50,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * [Dig](Dig)
 * [Disable](Disable)
 * [Disarming Voice](Disarming-Voice)
-* [Double Iron Bash](Double-Iron Bash)
+* [Double Iron Bash](Double-Iron-Bash)
 * [Double Kick](Double-Kick)
 * [Double Team](Double-Team)
 * [Double-Edge](Double-Edge)
