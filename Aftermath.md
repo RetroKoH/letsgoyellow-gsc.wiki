@@ -1,6 +1,8 @@
 **Aftermath** is an [Ability](Abilities) in Pokémon Let's Go: Yellow.
 
-Adaptability increases the Same Type Attack Bonus (STAB) of a Pokémon with this Ability from 1.5 to 2.
+When a Pokémon with this Ability faints due to damage from a move that makes contact, the attacking Pokémon takes damage equal to 1/4 of its own maximum HP. This effect will not activate if a Pokémon with [Damp](Damp) is on the field or if the Pokemon was knocked out by a move that dealt direct damage. 
+
+It now has the added secondary effect of halving the target's Defense stat when the Pokémon uses the move [Explosion](Explosion).
 
 # Pokémon with Aftermath
 * Voltorb
