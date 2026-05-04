@@ -26,7 +26,7 @@ A Pokémon has a 30% chance of being burned after making contact with another Po
 ### Prevention
 Fire-type Pokémon cannot be burned. If a burned Pokémon later gains the Fire type (e.g. Porygon using Conversion), it will remain burned.
 
-Pokémon with the [Water Veil](Water-Veil) Ability are completely immune to being burned, and Pokémon with [Leaf Guard](Leaf-Guard) will be protected from Burn (and other status conditions) in harsh sunlight. Pokémon with the Ability [Heatproof](Heatproof) will only lose half the HP each turn. Pokémon with Guts are immune to the Attack-reducing side effect (as noted above), while Pokémon with [Magic Guard](Magic-Guard) are immune to the HP loss, but still suffer from the Attack drop.
+Pokémon with the [Water Veil](Water-Veil) Ability are completely immune to being burned, and Pokémon with [Leaf Guard](Leaf-Guard) will be protected from being burned (and other status conditions) in harsh sunlight. Pokémon with the Ability [Heatproof](Heatproof) will only lose half the HP each turn. Pokémon with Guts are immune to the Attack-reducing side effect (as noted above), while Pokémon with [Magic Guard](Magic-Guard) are immune to the HP loss, but still suffer from the Attack drop.
 
 ### Curing
 A burn can be cured with the use of a Burn Heal or a Rawst Berry. In addition, like all other major status conditions, it can be cured by the items Full Heal, Full Restore, Heal Powder, or Lum Berry.
