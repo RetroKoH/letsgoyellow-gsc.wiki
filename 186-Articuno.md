@@ -2,6 +2,8 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+It has a dual-type Psychic/Flying variant: [Galarian Articuno](186-Articuno-(Galarian)).
+
 # Changes
 N/A.
 
