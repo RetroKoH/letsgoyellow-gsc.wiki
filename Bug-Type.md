@@ -61,24 +61,24 @@ These Pokémon have two types, with Bug as the secondary type. If "Secondary STA
 There are 14 Bug-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Bug-type attacks are Physical.
 
 ## Physical
-* Fell Stinger
-* Fury Cutter
-* Leech Life
-* Lunge
-* Megahorn
-* Pin Missile
-* U-Turn
-* Vise Grip
-* X-Scissor
+* [Fell Stinger](Fell-Stinger)
+* [Fury Cutter](Fury-Cutter)
+* [Leech Life](Leech-Life)
+* [Lunge](Lunge)
+* [Megahorn](Megahorn)
+* [Pin Missile](Pin-Missile)
+* [U-turn](U-turn)
+* [Vise Grip](Vise-Grip)
+* [X-Scissor](X-Scissor)
 
 ## Special
-* Bug Buzz
-* Signal Beam
+* [Bug Buzz](Bug-Buzz)
+* [Signal Beam](Signal-Beam)
 
 ## Status
-* Quiver Dance
-* Sticky Web
-* String Shot
+* [Quiver Dance](Quiver-Dance)
+* [Sticky Web](Sticky-Web)
+* [String Shot](String-Shot)
 
 # Type Master
 The Bug Type Master is [Bugsy](Master-Trainer-Bugsy). He is found in Viridian Forest.
