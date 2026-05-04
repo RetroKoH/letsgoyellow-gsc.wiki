@@ -60,18 +60,18 @@ These Pokémon have two types, with Electric as the secondary type. If "Secondar
 There are 8 Electric-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Electric-type attacks are Special.
 
 ## Physical
-* Thunder Fang
-* Thunder Punch
-* Wild Charge
+* [Thunder Fang](Thunder-Fang)
+* [Thunder Punch](Thunder-Punch)
+* [Wild Charge](Wild-Charge)
 
 ## Special
-* Thunder
-* Thunder Shock
-* Thunderbolt
-* Volt Switch
+* [Thunder](Thunder)
+* [Thunder Shock](Thunder-Shock)
+* [Thunderbolt](Thunderbolt)
+* [Volt Switch](Volt-Switch)
 
 ## Status
-* Thunder Wave
+* [Thunder Wave](Thunder-Wave)
 
 # Type Master
 The Electric Type Master is [Wattson](Master-Trainer-Wattson). He is found at the Power Plant.
