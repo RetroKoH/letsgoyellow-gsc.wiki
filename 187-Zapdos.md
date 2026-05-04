@@ -2,6 +2,8 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+It has a dual-type Fighting/Flying variant: [Galarian Zapdos](187-Zapdos-(Galarian)).
+
 # Changes
 N/A.
 
