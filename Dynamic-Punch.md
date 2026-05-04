@@ -7,7 +7,7 @@
 
 * **[Makes contact](Contact-Moves)**
 * **[Punching move](Punching-Moves)**
-* **[Confusion-inducing move](Confusion-Moves)
+* **[Confusion-inducing move](Confusion-Moves)**
 
 # Effect Information
 Dynamic Punch deals damage and confuses the target.
