@@ -1,6 +1,6 @@
 **Sentret** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Furret starting at level 15.
+It evolves into [Furret](195-Furret) starting at level 15.
 
 # Changes
 N/A
