@@ -80,22 +80,22 @@ These Pokémon have two types, with Water as the secondary type. If "Secondary S
 There are 12 Water-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Water-type attacks are Special.
 
 ## Physical
-* Aqua Jet
-* Crabhammer
-* Flip Turn
-* Liquidation
-* Waterfall
+* [Aqua Jet](Aqua-Jet)
+* [Crabhammer](Crabhammer)
+* [Flip Turn](Flip-Turn)
+* [Liquidation](Liquidation)
+* [Waterfall](Waterfall)
 
 ## Special
-* Bubble Beam
-* Hydro Pump
-* Scald
-* Surf
-* Water Gun
-* Water Pulse
+* [Bubble Beam](Bubble-Beam)
+* [Hydro Pump](Hydro-Pump)
+* [Scald](Scald)
+* [Surf](Surf)
+* [Water Gun](Water-Gun)
+* [Water Pulse](Water-Pulse)
 
 ## Status
-* Rain Dance
+* [Rain Dance](Rain-Dance)
 
 # Type Master
 The Water Type Master is [Briana](Master-Trainer-Briana). She is found on Route 20.
