@@ -5,7 +5,6 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Dark | Special | 80 | 100% | 16 |
 
-* **[Makes contact](Contact-Moves)**
 * **[Pulse move](Pulse-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
