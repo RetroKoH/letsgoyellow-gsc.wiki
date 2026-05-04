@@ -2,10 +2,10 @@
 
 It evolves from [Vulpix](040-Vulpix) when exposed to a Fire Stone.
 
-It has an Ice-type variant: [Alolan Ninetales](041-Ninetales-(Alolan)).
+It has a dual-type Ice/Fairy variant: [Alolan Ninetales](041-Ninetales-(Alolan)).
 
 # Changes
-🟢 Ninetales gains the Ghost type.
+🟢 Ninetales gains Ghost as a secondary type.
 
 # Abilities
 * [Flash Fire](Flash-Fire)
