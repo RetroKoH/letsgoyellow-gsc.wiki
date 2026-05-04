@@ -8,4 +8,4 @@
 * **[Burn-inducing move](Burning-Moves)**
 
 # Effect Information
-Will-O-Wisp inflicts Burn on the target.
+Will-O-Wisp inflicts a burn on the target.
