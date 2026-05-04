@@ -8,4 +8,4 @@
 * **[Burn-inducing move](Burning-Moves)**
 
 # Effect Information
-Scald deals damage and has a 30% chance of burning the opponent. If the target has Frostbite, they will be cured of the status condition.
+Scald deals damage and has a 30% chance of burning the opponent. If either the user or the target have Frostbite, they will be cured of the status condition upon move execution.
