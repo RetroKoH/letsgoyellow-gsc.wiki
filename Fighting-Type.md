@@ -65,7 +65,7 @@ There are 17 Fighting-type Moves in Let's Go: Yellow. If the Physical/Special sp
 * [Double Kick](Double-Kick)
 * [Drain Punch](Drain-Punch)
 * [Dynamic Punch](Dynamic-Punch)
-* [High Jump Kick](High-Jump Kick)
+* [High Jump Kick](High-Jump-Kick)
 * [Low Kick](Low-Kick)
 * [Low Sweep](Low-Sweep)
 * [Mach Punch](Mach-Punch)
