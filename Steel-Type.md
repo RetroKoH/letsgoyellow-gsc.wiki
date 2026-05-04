@@ -53,20 +53,19 @@ These Pokémon have two types, with Steel as the secondary type. If "Secondary S
 * Forretress
 
 # Moves
-There are 9 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
+There are 8 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
 
 ## Physical
-* Bullet Punch
-* Double Iron Bash
-* Heavy Slam
-* Iron Head
-* Iron Tail
-* Metal Claw
-* Meteor Mash
-* Smart Strike
+* [Bullet Punch](Bullet-Punch)
+* [Double Iron Bash](Double-Iron-Bash)
+* [Heavy Slam](Heavy-Slam)
+* [Iron Head](Iron-Head)
+* [Iron Tail](Iron-Tail)
+* [Metal Claw](Metal-Claw)
+* [Smart Strike](Smart-Strike)
 
 ## Special
-* Flash Cannon
+* [Flash Cannon](Flash-Cannon)
 
 ## Status
 None
