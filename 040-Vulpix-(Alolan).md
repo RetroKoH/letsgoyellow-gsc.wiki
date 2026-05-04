@@ -1,0 +1,12 @@
+**Alolan Vulpix** is an Ice-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into [Alolan Ninetales](041-Ninetales-(Alolan)) when exposed to an Ice Stone.
+
+It is a regional variant of [Vulpix](040-Vulpix).
+
+# Changes
+N/A
+
+# Abilities
+* [Snow Cloak](Snow-Cloak)
+* [Snow Warning](Snow-Warning) (_Hidden_)
