@@ -1,4 +1,4 @@
-**Galarian Zapdoe** is a dual-type Fighting/Flying Legendary [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Galarian Zapdos** is a dual-type Fighting/Flying Legendary [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It doesn't evolve into, or from, any known Pokémon.
 
