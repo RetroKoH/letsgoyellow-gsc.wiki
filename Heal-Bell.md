@@ -8,4 +8,4 @@
 * **[Sound move](Sound-Moves)**
 
 # Effect Information
-Heal Bell cures the user, as well as all Pokémon in the user's party, of all status conditions (sleep, poison, paralysis, freeze, and burn).
+Heal Bell cures the user, as well as all Pokémon in the user's party, of all status conditions (sleep, poison, paralysis, frostbite, and burn).
