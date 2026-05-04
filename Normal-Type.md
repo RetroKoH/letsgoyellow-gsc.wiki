@@ -26,53 +26,53 @@ There are 41 Normal-type Pokémon in Let's Go: Yellow.
 
 ## Pure Normal-type Pokémon
 These Pokémon have no secondary typing.
-* Rattata
-* Raticate
-* Meowth
-* Persian
-* Lickitung
-* Lickilicky
-* Happiny
-* Chansey
-* Blissey
-* Kangaskhan
-* Tauros
-* Miltank
-* Ditto
-* Eevee
-* Porygon
-* Porygon2
-* Porygon-Z
-* Munchlax
-* Snorlax
-* Sentret
-* Furret
-* Teddiursa
-* Ursaring
+* [Rattata](019-Rattata)
+* [Raticate](020-Raticate)
+* [Meowth](059-Meowth)
+* [Persian](060-Persian)
+* [Lickitung](125-Lickitung)
+* [Lickilicky](126-Lickilicky)
+* [Happiny](132-Happiny)
+* [Chansey](133-Chansey)
+* [Blissey](134-Blissey)
+* [Kangaskhan](137-Kangaskhan)
+* [Tauros](161-Tauros)
+* [Miltank](162-Miltank)
+* [Ditto](166-Ditto)
+* [Eevee](167-Eevee)
+* [Porygon](176-Porygon)
+* [Porygon2](177-Porygon2)
+* [Porygon-Z](178-Porygon_Z)
+* [Munchlax](184-Munchlax)
+* [Snorlax](185-Snorlax)
+* [Sentret](194-Sentret)
+* [Furret](195-Furret)
+* [Teddiursa](238-Teddiursa)
+* [Ursaring](239-Ursaring)
 
 ## Dual-type Primary Normal Pokémon
 These Pokémon have two types, with Normal as the primary type. If "Secondary STAB" is enabled, the Normal type will receive a full 1.5x STAB modifier.
-* Igglybuff
-* Jigglypuff
-* Wigglytuff
-* Farfetch'd
-* Doduo
-* Dodrio
-* Azurill
+* [Igglybuff](042-Igglybuff)
+* [Jigglypuff](043-Jigglypuff)
+* [Wigglytuff](044-Wigglytuff)
+* [Farfetch'd](095-Farfetch'd)
+* [Doduo](097-Doduo)
+* [Dodrio](098-Dodrio)
+* [Azurill](212-Azurill)
 
 ## Dual-type Secondary Normal Pokémon
 These Pokémon have two types, with Normal as the secondary type. If "Secondary STAB" is enabled, the Normal type will receive a reduced 1.25x STAB modifier.
-* Pidgey
-* Pidgeotto
-* Pidgeot
-* Alolan Rattata
-* Alolan Raticate
-* Spearow
-* Fearow
-* Politoed
-* Snubbull
-* Granbull
-* Ursaluna
+* [Pidgey](016-Pidgey)
+* [Pidgeotto](017-Pidgeotto)
+* [Pidgeot](018-Pidgeot)
+* ([Alolan Rattata](019-Rattata-(Alolan)))
+* ([Alolan Raticate](020-Raticate-(Alolan)))
+* [Spearow](021-Spearow)
+* [Fearow](022-Fearow)
+* [Politoed](072-Politoed)
+* [Snubbull](231-Snubbull)
+* [Granbull](232-Granbull)
+* [Ursaluna](240-Ursaluna)
 
 # Moves
 There are 52 Normal-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Normal-type attacks are Physical.
