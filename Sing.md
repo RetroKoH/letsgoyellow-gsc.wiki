@@ -6,7 +6,7 @@
 | Normal | Status | -- | 70% | 16 |
 
 * **[Sleep-inducing move](Drowsing-Moves)**
-* **[Sound move](Sound-moves)**
+* **[Sound move](Sound-Moves)**
 
 # Effect Information
 Sing puts the target to sleep.
