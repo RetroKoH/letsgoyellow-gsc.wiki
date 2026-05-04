@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Dark | Physical | 60 | 100% | 24 |
 
-* **Makes contact**
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Biting move](Biting-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
