@@ -11,4 +11,4 @@
 # Effect Information
 Stun Spore inflicts paralysis on the target.
 
-Grass-type and Pokémon, Pokémon with the [Overcoat](Overcoat) Ability, and Pokémon holding the Safety Goggles are now immune to Stun Spore.
+Grass-type and Pokémon, Pokémon with the [Overcoat](Overcoat) Ability, and Pokémon holding the Safety Goggles are immune to Stun Spore.
