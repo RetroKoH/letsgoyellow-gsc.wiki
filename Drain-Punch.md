@@ -5,10 +5,8 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Fighting | Physical | 75 | 100% | 12 |
 
-* **Makes contact**
-* **Affected by Protect**
-* **Affected by King's Rock**
-* **Punching move**
+* **[Makes contact](Contact-Moves)**
+* **[Punching move](Punching-Moves)**
 * **[HP Draining move](Draining-Moves)**
 
 # Effect Information
