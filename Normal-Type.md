@@ -65,8 +65,8 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * [Pidgey](016-Pidgey)
 * [Pidgeotto](017-Pidgeotto)
 * [Pidgeot](018-Pidgeot)
-* ([Alolan Rattata](019-Rattata-(Alolan)))
-* ([Alolan Raticate](020-Raticate-(Alolan)))
+* [Alolan Rattata](019-Rattata-(Alolan))
+* [Alolan Raticate](020-Raticate-(Alolan))
 * [Spearow](021-Spearow)
 * [Fearow](022-Fearow)
 * [Politoed](072-Politoed)
@@ -78,62 +78,62 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 There are 52 Normal-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Normal-type attacks are Physical.
 
 ## Physical
-* Body Slam
-* Double-Edge
-* Explosion
-* Extreme Speed
-* Facade
-* Fake Out
-* False Swipe
-* Flail
-* Fury Attack
-* Headbutt
-* Horn Attack
-* Hyper Fang
-* Quick Attack
-* Rapid Spin
-* Slash
-* Stampede
-* Strike
-* Super Fang
-* Take Down
-* Thrash
-* Wrap
+* [Body Slam](Body-Slam)
+* [Double-Edge](Double-Edge)
+* [Explosion](Explosion)
+* [Extreme Speed](Extreme-Speed)
+* [Facade](Facade)
+* [Fake Out](Fake-Out)
+* [False Swipe](False-Swipe)
+* [Flail](Flail)
+* [Fury Attack](Fury-Attack)
+* [Headbutt](Headbutt)
+* [Horn Attack](Horn-Attack)
+* [Hyper Fang](Hyper-Fang)
+* [Quick Attack](Quick-Attack)
+* [Rapid Spin](Rapid-Spin)
+* [Slash](Slash)
+* [Stampede](Stampede)
+* [Strike](Strike)
+* [Super Fang](Super-Fang)
+* [Take Down](Take-Down)
+* [Thrash](Thrash)
+* [Wrap](Wrap)
 
 ## Special
-* Hyper Beam
-* Hyper Voice
-* Swift
-* Tri Attack
-* Weather Ball
+* [Hyper Beam](Hyper-Beam)
+* [Hyper Voice](Hyper-Voice)
+* [Swift](Swift)
+* [Tri Attack](Tri-Attack)
+* [Weather Ball](Weather-Ball)
 
 ## Status
-* Belly Drum
-* Brace
-* Conversion
-* Disable
-* Double Team
-* Encore
-* Glare
-* Growl
-* Heal Bell
-* Helping Hand
-* Leer
-* Metronome
-* Protect
-* Recover
-* Recycle
-* Roar
-* Screech
-* Shell Smash
-* Sing
-* Smokescreen
-* Substitute
-* Swords Dance
-* Transform
-* Wish
-* Work Up
-* Yawn
+* [Belly Drum](Belly-Drum)
+* [Brace](Brace)
+* [Conversion](Conversion)
+* [Disable](Disable)
+* [Double Team](Double-Team)
+* [Encore](Encore)
+* [Glare](Glare)
+* [Growl](Growl)
+* [Heal Bell](Heal-Bell)
+* [Helping Hand](Helping-Hand)
+* [Leer](Leer)
+* [Metronome](Metronome)
+* [Protect](Protect)
+* [Recover](Recover)
+* [Recycle](Recycle)
+* [Roar](Roar)
+* [Screech](Screech)
+* [Shell Smash](Shell-Smash)
+* [Sing](Sing)
+* [Smokescreen](Smokescreen)
+* [Substitute](Substitute)
+* [Swords Dance](Swords-Dance)
+* [Transform](Transform)
+* [Wish](Wish)
+* [Work Up](Work-Up)
+* [Yawn](Yawn)
 
 # Type Master
 The Normal Type Master is [Silas](Master-Trainer-Silas). He is found in Pallet Town, near Route 1.
