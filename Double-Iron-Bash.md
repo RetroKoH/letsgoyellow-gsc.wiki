@@ -6,6 +6,7 @@
 | Steel | Physical | 60 | 100% | 8 |
 
 * **[Makes contact](Contact-Moves)**
+* **[Punching move](Punching-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
 # Effect Information
