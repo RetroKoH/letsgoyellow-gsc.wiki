@@ -9,6 +9,6 @@
 * **[Powder move](Powder-moves)**
 
 # Effect Information
-Sleep Powder puts the target to sleep.
+Sleep Powder puts the target to sleep. This cannot affect targets with Insomnia or Vital Spirit as their Ability.
 
 Grass-type and Pokémon, Pokémon with the [Overcoat](Overcoat) Ability, and Pokémon holding the Safety Goggles are immune to Sleep Powder.
