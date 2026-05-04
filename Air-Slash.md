@@ -5,7 +5,6 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Flying | Special | 75 | 95% | 16 |
 
-* **[Makes contact](Contact-Moves)**
 * **[Slicing move](Slicing-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
