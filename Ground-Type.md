@@ -11,6 +11,11 @@ Ground-type moves have the following effectiveness properties against these Pok�
 | :---: | :---: | :---: |
 | Poison<br>Rock<br>Steel<br>Fire<br>Electric | Bug<br>Grass | Flying |
 
+### Additional Properties
+Ground-type moves cannot hit Pokémon under the effects of Magnet Rise or Telekinesis, the Air Balloon item, or the Abilities Levitate or Earth Eater, though all Pokémon except those with Earth Eater lose their immunity to Ground-type moves when they are grounded (such as by holding an Iron Ball). Ground-type moves will also affect Flying-type Pokémon when they lose their ungrounded status.
+
+The Sandstorm condition increases the power of Ground-type moves by 30% if they have the Ability [Sand Force](Sand-Force).
+
 ## Defensive Properties
 Ground-type Pokémon have the following interaction properties with these move types:
 
@@ -18,12 +23,10 @@ Ground-type Pokémon have the following interaction properties with these move t
 | :---: | :---: | :---: |
 | Water<br>Grass<br>Ice | Poison<br>Rock | Electric |
 
-## Additional Properties
+### Additional Properties
 Ground-type Pokémon are immune to Thunder Wave.
 
-Ground-type Pokémon are also immune to damage from the Sandstorm weather condition, which also increases the power of Ground-type moves by 30% if they have the Ability Sand Force.
-
-Ground-type moves cannot hit Pokémon under the effects of Magnet Rise or Telekinesis, the Air Balloon item, or the Abilities Levitate or Earth Eater, though all Pokémon except those with Earth Eater lose their immunity to Ground-type moves when they are grounded (such as by holding an Iron Ball). Ground-type moves will also affect Flying-type Pokémon when they lose their ungrounded status.
+Ground-type Pokémon are also immune to damage from the Sandstorm weather condition.
 
 # Pokémon
 There are 33 Ground-type Pokémon in Let's Go: Yellow.
