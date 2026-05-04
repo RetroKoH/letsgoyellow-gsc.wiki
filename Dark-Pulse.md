@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Dark | Special | 80 | 100% | 16 |
 
-* Doesn't make contact
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Pulse move](Pulse-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
