@@ -1,0 +1,14 @@
+**Galarian Articuno** is a dual-type Psychic/Flying Legendary [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It doesn't evolve into, or from, any known Pokémon.
+
+It is a regional variant of [Articuno](186-Articuno).
+
+# Changes
+N/A.
+
+# Abilities
+* [Competitive](Competitive)
+
+# How to Obtain
+Galarian Articuno is found roaming after you show Articuno to Bill during the post-game.
