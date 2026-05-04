@@ -60,20 +60,20 @@ These Pokémon have two types, with Rock as the secondary type. If "Secondary ST
 There are 13 Rock-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Rock-type attacks are Physical.
 
 ## Physical
-* Head Smash
-* Rock Blast
-* Rock Slide
-* Rock Throw
-* Rollout
-* Stone Axe
-* Stone Edge
+* [Head Smash](Head-Smash)
+* [Rock Blast](Rock-Blast)
+* [Rock Slide](Rock-Slide)
+* [Rock Throw](Rock-Throw)
+* [Rollout](Rollout)
+* [Stone Axe](Stone-Axe)
+* [Stone Edge](Stone-Edge)
 
 ## Special
-* Ancient Power
+* [Ancient Power](Ancient-Power)
 
 ## Status
-* Sandstorm
-* Stealth Rock
+* [Sandstorm](Sandstorm)
+* [Stealth Rock](Stealth-Rock)
 
 # Type Master
 The Rock Type Master is [Chip](Master-Trainer-Chip). He is found in Mt. Moon.
