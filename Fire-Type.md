@@ -61,22 +61,22 @@ These Pokémon have two types, with Fire as the secondary type. If "Secondary ST
 There are 12 Fire-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fire-type attacks are Special.
 
 ## Physical
-* Blaze Kick
-* Fire Fang
-* Fire Punch
-* Flame Charge
-* Flare Blitz
+* [Blaze Kick](Blaze-Kick)
+* [Fire Fang](Fire-Fang)
+* [Fire Punch](Fire-Punch)
+* [Flame Charge](Flame-Charge)
+* [Flare Blitz](Flare-Blitz)
 
 ## Special
-* Ember
-* Fire Blast
-* Fire Spin
-* Flamethrower
-* Overheat
+* [Ember](Ember)
+* [Fire Blast](Fire-Blast)
+* [Fire Spin](Fire-Spin)
+* [Flamethrower](Flamethrower)
+* [Overheat](Overheat)
 
 ## Status
-* Sunny Day
-* Will-O-Wisp
+* [Sunny Day](Sunny-Day)
+* [Will-O-Wisp](Will-O-Wisp)
 
 # Type Master
 The Fire Type Master is [Melvin](Master-Trainer-Melvin). He is found in in the Mansion on Cinnabar Island.
