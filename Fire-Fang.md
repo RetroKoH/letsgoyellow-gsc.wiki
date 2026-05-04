@@ -5,8 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Fire | Physical | 65 | 95% | 16 |
 
-* **Makes contact**
-* **Affected by Protect**
+* **[Makes contact](Contact-Moves)**
 * **[Biting move](Biting-Moves)**
 * **[Burn-inducing move](Burning-Moves)**
 * **[Flinching move](Flinching-Moves)**
