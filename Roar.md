@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Normal | Status | -- | 85% | 24 |
+| Normal | Status | -- | -- | 20 |
 
 * **[Sound move](Sound-Moves)**
 * **Priority: -6**
