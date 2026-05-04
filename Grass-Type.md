@@ -61,27 +61,27 @@ These Pokémon have two types, with Grass as the secondary type. If "Secondary S
 There are 17 Grass-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Grass-type attacks are Special.
 
 ## Physical
-* Bullet Seed
-* Leaf Blade
-* Power Whip
-* Razor Leaf
-* Vine Whip
+* [Bullet Seed](Bullet-Seed)
+* [Leaf Blade](Leaf-Blade)
+* [Power Whip](Power-Whip)
+* [Razor Leaf](Razor-Leaf)
+* [Vine Whip](Vine-Whip)
 
 ## Special
-* Absorb
-* Chloroblast
-* Energy Ball
-* Leaf Storm
-* Mega Drain
-* Petal Dance
-* Solar Beam
+* [Absorb](Absorb)
+* [Chloroblast](Chloroblast)
+* [Energy Ball](Energy-Ball)
+* [Leaf Storm](Leaf-Storm)
+* [Mega Drain](Mega-Drain)
+* [Petal Dance](Petal-Dance)
+* [Solar Beam](Solar-Beam)
 
 ## Status
-* Growth
-* Leech Seed
-* Sleep Powder
-* Spore
-* Stun Spore
+* [Growth](Growth)
+* [Leech Seed](Leech-Seed)
+* [Sleep Powder](Sleep-Powder)
+* [Spore](Spore)
+* [Stun Spore](Stun-Spore)
 
 # Type Master
 The Grass Type Master is [Julia](Master-Trainer-Julia). She is found in the Celadon Hotel.
