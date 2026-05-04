@@ -108,7 +108,7 @@ Here is a list of every Move included in Let's Go: Yellow, sorted in alphabetica
 * [Heavy Slam](Heavy-Slam)
 * [Helping Hand](Helping-Hand)
 * [Hex](Hex)
-* [High Jump Kick](High-Jump Kick)
+* [High Jump Kick](High-Jump-Kick)
 * [Horn Attack](Horn-Attack)
 * [Hurricane](Hurricane)
 * [Hydro Pump](Hydro-Pump)
