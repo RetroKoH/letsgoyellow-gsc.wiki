@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Flying | Special | 75 | 95% | 16 |
 
-* Doesn't make contact
-* **Affected by Protect**
-* Not affected by King's Rock
+* **[Makes contact](Contact-Moves)**
 * **[Slicing move](Slicing-Moves)**
 * **[Flinching move](Flinching-Moves)**
 
