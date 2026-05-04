@@ -22,7 +22,7 @@ Normal-type Pokémon have the following interaction properties with these move t
 | Fighting | None | Ghost |
 
 ### Additional Properties
-If an enemy attacker has the Ability [Night Vision](Night-Vision), their Ghost-type moves will deal ×1 damage instead of 0x.
+If an enemy attacker has the Ability Night Vision, their Ghost-type moves will deal ×1 damage instead of 0x.
 
 # Pokémon
 There are 41 Normal-type Pokémon in Let's Go: Yellow.
