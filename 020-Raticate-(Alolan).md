@@ -2,7 +2,7 @@
 
 It evolves from [Alolan Rattata](019-Rattata-(Alolan)) when leveled up at night, starting at level 20.
 
-It is a regional variant of [Raticate](020-Raticate).
+It is a variant of [Raticate](020-Raticate).
 
 # Changes
 N/A
