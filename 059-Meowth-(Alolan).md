@@ -10,4 +10,4 @@ It is a variant of [Meowth](059-Meowth).
 # Abilities
 * Pickup
 * Technician
-* Super Luck (_Hidden_)
+* Rattled (_Hidden_)
