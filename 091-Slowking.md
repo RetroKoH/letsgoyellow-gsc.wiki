@@ -1,0 +1,13 @@
+**Slowking** is a dual-type Water/Psychic [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves from Slowpoke when leveled up while holding a King's Rock. It is one of Slowpoke's final forms, the other being Slowbro.
+
+It has a dual-type Poison/Psychic variant: [Galarian Slowking](091-Slowking-(Galarian)).
+
+# Changes
+N/A
+
+# Abilities
+* Oblivious
+* Own Tempo
+* Regenerator (_Hidden_)
