@@ -2,7 +2,7 @@
 
 It evolves into Alolan Dugtrio starting at level 26.
 
-It is a regional variant of [Diglett](057-Diglett).
+It is a variant of [Diglett](057-Diglett).
 
 # Changes
 N/A
