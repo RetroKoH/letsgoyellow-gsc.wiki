@@ -9,6 +9,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Chlorophyll](Chlorophyll)
 * [Competitive](Competitive)
 * [Compound Eyes](Compound-Eyes)
+* [Curious Medicine](Curious-Medicine)
 * [Cursed Spore](Cursed-Spore)
 * [Cute Charm](Cute-Charm)
 * [Defiant](Defiant)
