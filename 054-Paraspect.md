@@ -6,6 +6,6 @@ It evolves from Parasect when leveled up holding a special item. It is the final
 N/A
 
 # Abilities
-* Cursed Spore
-* Dry Skin
-* Damp (_Hidden_)
+* [Cursed Spore](Cursed-Spore)
+* [Dry Skin](Dry-Skin)
+* [Damp](Damp) (_Hidden_)
