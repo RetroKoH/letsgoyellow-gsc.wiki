@@ -2,7 +2,7 @@
 
 It evolves from Alolan Diglett starting at level 26.
 
-It is a regional variant of [Dugtrio](058-Dugtrio).
+It is a variant of [Dugtrio](058-Dugtrio).
 
 # Changes
 N/A
