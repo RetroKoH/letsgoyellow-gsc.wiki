@@ -2,7 +2,7 @@
 
 It evolves from Diglett starting at level 26.
 
-It has an dual-type Ground/Steel variant: [Alolan Dugtrio](058-Dugtrio-(Alolan)).
+It has a dual-type Ground/Steel variant: [Alolan Dugtrio](058-Dugtrio-(Alolan)).
 
 # Changes
 N/A
