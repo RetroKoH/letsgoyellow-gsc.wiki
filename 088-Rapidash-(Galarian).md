@@ -1,0 +1,13 @@
+**Galarian Rapidash** is a dual-type Psychic/Fairy [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves from Galarian Ponyta starting at level 36.
+
+It is a variant of [Rapidash](088-Rapidash).
+
+# Changes
+- Evolution level bumped down to 36.
+
+# Abilities
+* Run Away
+* Pastel Veil
+* Anticipation (_Hidden_)
