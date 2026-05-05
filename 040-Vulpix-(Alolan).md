@@ -2,7 +2,7 @@
 
 It evolves into [Alolan Ninetales](041-Ninetales-(Alolan)) when exposed to an Ice Stone.
 
-It is a regional variant of [Vulpix](040-Vulpix).
+It is a variant of [Vulpix](040-Vulpix).
 
 # Changes
 N/A
