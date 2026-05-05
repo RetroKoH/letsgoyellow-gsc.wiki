@@ -191,7 +191,7 @@ Here is a list of all 255 Pokemon included in Let's Go Yellow, sorted in Expande
 1. [Dratini](189-Dratini)
 1. [Dragonair](190-Dragonair)
 1. [Dragonite](191-Dragonite)
-1. [Mewtwo](192-Mewtwo)
+1. [Mewtwo](192-Mewtwo) ([Armored](192-Mewtwo-(Armored)))
 1. [Mew](193-Mew)
 1. [Sentret](194-Sentret)
 1. [Furret](195-Furret)
