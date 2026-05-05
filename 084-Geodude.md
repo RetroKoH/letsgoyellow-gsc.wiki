@@ -2,6 +2,8 @@
 
 It evolves into Graveler starting at level 25, which evolves into Golem when traded or when leveled up while holding a Linking Cord.
 
+It has a dual-type Rock/Electric variant: [Alolan Geodude](084-Geodude-(Alolan)).
+
 # Changes
 N/A
 
