@@ -1,0 +1,14 @@
+**Meowth** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into Persian starting at level 28.
+
+It has a Dark-type variant: [Alolan Meowth](059-Meowth-(Alolan)).
+It also has a Steel-type variant: [Galarian Meowth](059-Meowth-(Galarian)).
+
+# Changes
+- Meowth now has Super Luck as a Hidden Ability, replacing Unnerve.
+
+# Abilities
+* Pickup
+* Technician
+* Super Luck (_Hidden_)
