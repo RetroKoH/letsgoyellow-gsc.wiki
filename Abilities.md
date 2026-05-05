@@ -14,6 +14,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Defiant](Defiant)
 * [Download](Download)
 * [Drought](Drought)
+* [Effect Spore](Effect-Spore)
 * [Flash Fire](Flash-Fire)
 * [Forewarn](Forewarn) (_Reworked_)
 * [Friend Guard](Friend-Guard) (_Reworked_)
