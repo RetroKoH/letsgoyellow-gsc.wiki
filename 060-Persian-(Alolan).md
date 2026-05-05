@@ -1,6 +1,6 @@
 **Persian** is a Dark-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Meowth when leveled up at night, starting at level 28.
+It evolves from Alolan Meowth when leveled up at night, starting at level 28.
 
 It is a variant of [Persian](060-Persian).
 
