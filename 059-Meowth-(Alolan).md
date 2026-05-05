@@ -1,4 +1,4 @@
-**Alolan Meowth** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Alolan Meowth** is a Dark-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into Alolan Persian when leveled up at night, starting at level 28.
 
