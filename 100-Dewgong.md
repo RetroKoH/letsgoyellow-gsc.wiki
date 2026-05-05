@@ -8,5 +8,5 @@ It evolves into [Seel](099-Seel) starting at level 34 and evolves into Gnarwall 
 
 # Abilities
 * Snow Cloak
-* Early Bird
+* Hydration
 * Blubber (_Hidden_)
