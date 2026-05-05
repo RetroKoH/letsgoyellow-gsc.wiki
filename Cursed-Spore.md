@@ -2,12 +2,9 @@
 
 When a Pokémon with this Ability is hit by a move that makes contact, there is a 10% chance that the attacking Pokémon will become Cursed.
 
-If a Pokémon with this Ability is hit by a multistrike move that makes contact (such as Fury Swipes), each hit has an independent chance to activate this Ability. If Effect Spore causes the user of the multistrike move to fall asleep, the move ends immediately.
+A cursed Pokémon will lose 1/8 of its maximum HP at the end of each turn. The curse will remain until the Pokémon switches out or the battle ends. 
 
+Grass-type Pokémon, Pokémon with Overcoat, and Pokémon holding Safety Goggles are immune to Cursed Spore.
 
-# Pokémon with Defiant
-* Mankey _(Hidden)_
-* Primeape _(Hidden)_
-* Annihilape _(Hidden)_
-* Farfetch'd _(Hidden)_
-* Galarian Zapdos
+# Pokémon with Cursed Spore
+* Paraspect
