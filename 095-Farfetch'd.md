@@ -2,7 +2,7 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
-It has a Fighting-type variant: [Galarian Farfetch'd](095-Geodude-(Galarian)).
+It has a Fighting-type variant: [Galarian Farfetch'd](095-Farfetch'd-(Galarian)).
 
 # Changes
 N/A
