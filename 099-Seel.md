@@ -8,5 +8,5 @@ It evolves into [Dewgong](100-Dewgong) starting at level 34, which evolves into 
 
 # Abilities
 * Snow Cloak
-* Early Bird
+* Hydration
 * Blubber (_Hidden_)
