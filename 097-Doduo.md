@@ -1,6 +1,6 @@
 **Doduo** is a dual-type Normal/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into [Dodrio](097-Dodrio) starting at level 31.
+It evolves into [Dodrio](098-Dodrio) starting at level 31.
 
 # Changes
 N/A.
