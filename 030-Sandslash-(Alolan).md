@@ -2,7 +2,7 @@
 
 It evolves from [Alolan Sandshrew](029-Sandshrew-(Alolan)) when exposed to an Ice Stone.
 
-It is a regional variant of [Sandslash](030-Sandslash).
+It is a variant of [Sandslash](030-Sandslash).
 
 # Changes
 N/A
