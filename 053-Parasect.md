@@ -6,6 +6,6 @@ It evolves from Paras starting at level 24 and evolves into a Paraspect when lev
 N/A
 
 # Abilities
-* Effect Spore
-* Dry Skin
-* Damp (_Hidden_)
+* [Effect Spore](Effect-Spore)
+* [Dry Skin](Dry-Skin)
+* [Damp](Damp) (_Hidden_)
