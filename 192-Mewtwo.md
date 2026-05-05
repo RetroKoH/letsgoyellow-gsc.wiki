@@ -2,13 +2,14 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+It has an armored variant: [Armored Mewtwo](192-Mewtwo-(Armored)).
+
 # Changes
 N/A.
 
 # Abilities
 * [Pressure](Pressure)
 * [Unnerve](Unnerve) (_Hidden_)
-* [Neuroforce](Neuroforce) (_Armored_)
 
 # How to Obtain
 Mewtwo is found in Cerulean Cave after the player has defeated the Elite Four and become Champion.
