@@ -1,6 +1,6 @@
 **Galarian Weezing** is a dual-type Poison/Fairy [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Koffing starting at level 35.
+Despite being an evolution of Koffing, it cannot be obtained by evolving Koffing. It is obtained either by trading Weezing to a specific NPC, or by catching it in the Safari Zone.
 
 It is a variant of [Weezing](128-Weezing).
 
