@@ -7,4 +7,4 @@ N/A
 
 # Abilities
 * Inner Focus
-* Multiscale (_Hidden_)
+* [Multiscale](Multiscale) (_Hidden_)
