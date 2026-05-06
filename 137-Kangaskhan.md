@@ -2,7 +2,7 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
-It has an armored variant: [Strong Bond Kangaskhan](137-Kangaskhan-(Bonded)).
+It has a Parental Bond variant: [Strong Bond Kangaskhan](137-Kangaskhan-(Bonded)).
 
 # Changes
 N/A
