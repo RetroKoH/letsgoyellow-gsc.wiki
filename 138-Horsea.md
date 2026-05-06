@@ -1,6 +1,6 @@
 **Horsea** is a dual-type Ground/Rock [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Seadra starting at level 32, which evolves into Rhyperior when leveled up while holding a Dragon Scale.
+It evolves into Seadra starting at level 32, which evolves into Kingdra when leveled up while holding a Dragon Scale.
 
 # Changes
 N/A
