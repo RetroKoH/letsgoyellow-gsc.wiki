@@ -2,6 +2,8 @@
 
 It evolves from Koffing starting at level 35.
 
+It has a dual-type Poison/Fairy variant: [Galarian Weezing](128-Weezing-(Galarian)).
+
 # Changes
 N/A
 
