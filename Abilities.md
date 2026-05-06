@@ -34,6 +34,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Magnet Pull](Magnet-Pull)
 * [Mega Launcher](Mega-Launcher)
 * [Merciless](Merciless)
+* [Multiscale](Multiscale)
 * [No Guard](No-Guard)
 * [Overgrow](Overgrow)
 * [Poison Point](Poison-Point)
