@@ -2,6 +2,8 @@
 
 It evolves from Exeggcute when exposed to a Leaf Stone.
 
+It has a dual-type Electric/Dragon variant: [Alolan Raichu](118-Exeggutor-(Alolan)).
+
 # Changes
 N/A
 
