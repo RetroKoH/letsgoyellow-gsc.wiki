@@ -5,4 +5,4 @@ Multiscale reduces damage taken from damage-dealing moves by half when at maximu
 When hit with a multistrike move at maximum HP, only the first hit will have its damage reduced. All further hits deal full damage.
 
 # Pokémon with Multiscale
-* Dragonite
+* [Dragonite](191-Dragonite)
