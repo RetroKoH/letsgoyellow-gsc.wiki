@@ -6,5 +6,5 @@ It evolves from Dratini starting at level 30 and evolves into Dragonite at level
 N/A
 
 # Abilities
-* Shed Skin
-* Marvel Scale (_Hidden_)
+* [Shed Skin](Shed-Skin)
+* [Marvel Scale](Marvel-Scale) (_Hidden_)
