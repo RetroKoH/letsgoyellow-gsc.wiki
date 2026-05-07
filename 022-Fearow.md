@@ -9,3 +9,13 @@ It evolves from [Spearow](021-Spearow) starting at level 20.
 * [Keen Eye](Keen-Eye)
 * [Technician](Technician)
 * [Sniper](Sniper) (_Hidden_)
+
+# Base Stats
+| BST: | 442 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 90 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 61 |
+| **Sp. DEF:** | 61 |
+| **Speed:** | 100 |
