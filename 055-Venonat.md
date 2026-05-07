@@ -9,3 +9,13 @@ It evolves into [Venomoth](056-Venomoth) starting at level 31.
 * [Compound Eyes](Compound-Eyes)
 * [Tinted Lens](Tinted-Lens)
 * [Run Away](Run-Away) (_Hidden_)
+
+# Base Stats
+| BST: | 305 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 55 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 45 |
