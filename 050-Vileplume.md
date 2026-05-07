@@ -8,3 +8,13 @@ None
 # Abilities
 * [Heavy Petals](Heavy-Petals)
 * [Effect Spore](Effect-Spore) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 80 |
+| **Defense:** | 85 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 90 |
+| **Speed:** | 50 |
