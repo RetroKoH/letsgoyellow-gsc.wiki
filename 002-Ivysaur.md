@@ -11,14 +11,14 @@ It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves int
 * [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
-| **HP:** | 60 |
+| **BST:** | 405 |
 | :--- | :---: |
+| **HP:** | 60 |
 | **Attack:** | 62 |
 | **Defense:** | 63 |
 | **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 60 |
-| **BST:** | 405 |
 
 # Type Matchups
 ### Weaknesses
