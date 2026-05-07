@@ -5,8 +5,18 @@ It evolves into [Ninetales](041-Ninetales) when exposed to a Fire Stone.
 It has an Ice-type variant: [Alolan Vulpix](040-Vulpix-(Alolan)).
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Flash Fire](Flash-Fire)
 * [Drought](Drought) (_Hidden_)
+
+# Base Stats
+| BST: | 299 |
+| :--- | :---: |
+| **HP:** | 38 |
+| **Attack:** | 41 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 65 |
