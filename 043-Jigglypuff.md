@@ -9,3 +9,13 @@ N/A
 * [Cute Charm](Cute-Charm)
 * [Competitive](Competitive)
 * [Friend Guard](Friend-Guard) (_Hidden_)
+
+# Base Stats
+| BST: | 270 |
+| :--- | :---: |
+| **HP:** | 115 |
+| **Attack:** | 45 |
+| **Defense:** | 20 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 25 |
+| **Speed:** | 20 |
