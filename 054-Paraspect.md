@@ -9,3 +9,13 @@ N/A
 * [Cursed Spore](Cursed-Spore)
 * [Dry Skin](Dry-Skin)
 * [Damp](Damp) (_Hidden_)
+
+# Base Stats
+| BST: | 405 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 105 |
+| **Defense:** | 120 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 110 |
+| **Speed:** | 40 |
