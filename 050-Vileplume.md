@@ -3,7 +3,7 @@
 It evolves from [Gloom](049-Gloom) when exposed to a Leaf Stone. It is one of [Oddish](048-Oddish)'s final forms, the other being [Bellossom](051-Bellossom).
 
 # Changes
-🟢 Vikeplume replaces [Chlorophyll](Chlorophyll) with the new Heavy Petals Ability.  
+🟢 Vileplume replaces [Chlorophyll](Chlorophyll) with the new Heavy Petals Ability.  
 🔵 Vileplume's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Grass-type moves receive a reduced STAB boost.  
 
 # Abilities
