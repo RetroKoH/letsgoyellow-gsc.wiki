@@ -1,0 +1,7 @@
+**Weavile** is a dual-type Dark/Ice [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves from [Sneasel](235-Sneasel) when leveled up while holding a Razor Claw during the night.
+
+# Abilities
+* Pressure
+* Pickpocket (_Hidden_)
