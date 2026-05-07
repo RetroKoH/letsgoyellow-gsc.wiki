@@ -10,3 +10,13 @@ It evolves from [Squirtle](007-Wartortle) starting at level 16 and evolves into 
 * [Torrent](Torrent)
 * [Shell Armor](Shell-Armor)
 * [Mega Launcher](Mega-Launcher) (_Hidden_)
+
+# Base Stats
+| **HP:** | 59 |
+| :--- | :---: |
+| **Attack:** | 63 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 58 |
+| **BST:** | 405 |
