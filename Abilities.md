@@ -14,6 +14,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Cute Charm](Cute-Charm)
 * [Defiant](Defiant)
 * [Download](Download)
+* [Drizzle](Drizzle)
 * [Drought](Drought)
 * [Effect Spore](Effect-Spore)
 * [Flash Fire](Flash-Fire)
