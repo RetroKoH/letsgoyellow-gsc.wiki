@@ -3,7 +3,7 @@
 It evolves from [Hoothoot](196-Hoothoot) starting at level 20.
 
 # Changes
-- Noctowl is now a pure Flying-type Pokémon
+- Noctowl is now a pure Flying-type Pokémon.
 - The new Ability Night Vision replaces Tinted Lens.
 
 # Abilities
