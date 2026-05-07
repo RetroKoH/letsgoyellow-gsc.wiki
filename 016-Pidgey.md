@@ -14,7 +14,7 @@ It evolves into [Pidgeotto](017-Pidgeotto) starting at level 18, which evolves i
 
 # Base Stats
 | BST: | 251 |
-|---|---|
+| :--- | :---: |
 | **HP:** | 40 |
 | **Attack:** | 45 |
 | **Defense:** | 40 |
