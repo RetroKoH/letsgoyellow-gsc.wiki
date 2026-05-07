@@ -9,3 +9,13 @@ It evolves from [Charmander](004-Charmander) starting at level 16 and evolves in
 * [Blaze](Blaze)
 * [Tough Claws](Tough-Claws)
 * [Solar Power](Solar-Power) (_Hidden_)
+
+# Base Stats
+| **HP:** | 58 |
+| :--- | :---: |
+| **Attack:** | 64 |
+| **Defense:** | 58 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 80 |
+| **BST:** | 405 |
