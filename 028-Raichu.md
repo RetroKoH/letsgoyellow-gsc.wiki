@@ -5,8 +5,18 @@ It evolves from [Pikachu](027-Pikachu) when exposed to a Thunder Stone. It is th
 It has a dual-type Electric/Psychic variant: [Alolan Raichu](028-Raichu-(Alolan)).
 
 # Changes
-N/A  
+None
 
 # Abilities
 * [Static](Static)
 * [Lightning Rod](Lightning-Rod) (_Hidden_)
+
+# Base Stats
+| BST: | 485 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 90 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 90 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 110 |
