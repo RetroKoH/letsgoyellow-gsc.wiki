@@ -5,8 +5,18 @@ It evolves into [Alolan Ninetales](041-Ninetales-(Alolan)) when exposed to an Ic
 It is a variant of [Vulpix](040-Vulpix).
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Snow Cloak](Snow-Cloak)
 * [Snow Warning](Snow-Warning) (_Hidden_)
+
+# Base Stats
+| BST: | 299 |
+| :--- | :---: |
+| **HP:** | 38 |
+| **Attack:** | 41 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 65 |
