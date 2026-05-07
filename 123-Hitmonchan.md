@@ -6,8 +6,8 @@ It evolves from Tyrogue starting at level 20 when Tyrogue's Defense is higher th
 N/A
 
 # Abilities
-* Keen Eye
-* Iron Fist
-* Inner Focus (_Hidden_)
+* [Keen Eye](Keen-Eye)
+* [Iron Fist](Iron-Fist)
+* [Inner Focus](Inner-Focus) (_Hidden_)
 
 Consider Scrappy as a unified Hidden Ability across all 4 forms.
