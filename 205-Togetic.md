@@ -1,0 +1,11 @@
+**Togetic** is a dual-type Fairy/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves from [Togepi](204-Togepi) when leveled up with high friendship and evolves into [Togekiss](206-Togekiss) when exposed to a Shiny Stone.
+
+# Abilities
+* [Hustle](Hustle)
+* [Serene Grace](Serene-Grace)
+* [Super Luck](Super-Luck) (_Hidden_)
+
+# How to Obtain
+Togetic can be found in the Safari Zone during the post-game.
