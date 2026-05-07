@@ -9,3 +9,13 @@ N/A
 * [Cute Charm](Cute-Charm)
 * [Competitive](Competitive)
 * [Frisk](Frisk) (_Hidden_)
+
+# Base Stats
+| BST: | 435 |
+| :--- | :---: |
+| **HP:** | 140 |
+| **Attack:** | 70 |
+| **Defense:** | 45 |
+| **Sp. ATK:** | 85 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 45 |
