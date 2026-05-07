@@ -8,6 +8,6 @@ It is a variant of [Diglett](057-Diglett).
 None
 
 # Abilities
-* Sand Veil
-* Tangling Hair
-* Sand Force (_Hidden_)
+* [Sand Veil](Sand-Veil)
+* [Tangling Hair](Tangling-Hair)
+* [Sand Force](Sand-Force) (_Hidden_)
