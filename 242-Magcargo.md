@@ -1,4 +1,4 @@
-**Magcargo** is a Fire-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Magcargo** is a dual-type Fire/Rock [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into [Slugma](241-Slugma) starting at level 25.
 
