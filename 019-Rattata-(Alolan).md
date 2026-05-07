@@ -5,7 +5,7 @@ It evolves into [Alolan Raticate](020-Raticate-(Alolan)) when leveled up at nigh
 It is a variant of [Rattata](019-Rattata).
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Gluttony](Gluttony)
