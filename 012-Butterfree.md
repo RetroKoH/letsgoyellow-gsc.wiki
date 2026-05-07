@@ -4,7 +4,7 @@ It evolves from [Metapod](011-Metapod) starting at level 10. It is the final for
 
 # Changes
 🟢 Butterfree gains the reworked Ability Honey Gather.  
-🟢 5 base points added to HP; 10 points added to Speed.
+🟢 5 base points added to HP; 10 points added to Speed.  
 🟡 10 base stat points moved from Attack to Sp. Attack.
 
 # Abilities
