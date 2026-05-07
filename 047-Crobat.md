@@ -9,9 +9,9 @@ None
 * [Inner Focus](Inner-Focus)
 * [Infiltrator](Infiltrator) (_Hidden_)
 
-# Crobat
+# Base Stats
 | BST: | 535 |
-|---|---|
+| :--- | :---: |
 | **HP:** | 85 |
 | **Attack:** | 90 |
 | **Defense:** | 80 |
