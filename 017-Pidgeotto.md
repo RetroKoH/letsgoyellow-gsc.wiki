@@ -12,7 +12,7 @@ It evolves from [Pidgey](016-Pidgey) starting at level 18 and evolves into [Pidg
 * [Bug Pecks](Big-Pecks)
 * [No Guard](No-Guard) (_Hidden_)
 
-# Pidgeotto
+# Base Stats
 | BST: | 349 |
 | :--- | :---: |
 | **HP:** | 63 |
