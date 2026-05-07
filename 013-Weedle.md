@@ -10,3 +10,13 @@ It evolves into [Kakuna](014-Kakuna) starting at level 7, which evolves into [Be
 * [Shield Dust](Shield-Dust)
 * [Poison Point](Poison-Point)
 * [Run Away](Run-Away) (_Hidden_)
+
+# Base Stats
+| BST: | 195 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 35 |
+| **Defense:** | 30 |
+| **Sp. ATK:** | 20 |
+| **Sp. DEF:** | 20 |
+| **Speed:** | 50 |
