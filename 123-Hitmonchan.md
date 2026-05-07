@@ -3,10 +3,10 @@
 It evolves from Tyrogue starting at level 20 when Tyrogue's Defense is higher than its Attack. It is one of Tyrogue's final forms, the others being [Hitmonlee](122-Hitmonlee) and [Hitmontop](124-Hitmontop).
 
 # Changes
-N/A
+- Replaced [Keen Eye](Keen-Eye) with Stamina.
 
 # Abilities
-* [Keen Eye](Keen-Eye)
+* [Stamina](Stamina)
 * [Iron Fist](Iron-Fist)
 * [Inner Focus](Inner-Focus) (_Hidden_)
 
