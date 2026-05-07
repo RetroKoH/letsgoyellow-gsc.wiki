@@ -12,11 +12,11 @@ It evolves from [Charmeleon](005-Charmeleon) starting at level 36. It is the fin
 * [Solar Power](Solar-Power) (_Hidden_)
 
 # Base Stats
-| **HP:** | 78 |
+| BST: | 544 |
 | :--- | :---: |
+| **HP:** | 78 |
 | **Attack:** | 94 |
 | **Defense:** | 78 |
 | **Sp. ATK:** | 109 |
 | **Sp. DEF:** | 85 |
 | **Speed:** | 100 |
-| **BST:** | 544 |
