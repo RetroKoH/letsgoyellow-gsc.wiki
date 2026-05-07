@@ -5,20 +5,21 @@ It evolves from [Ivysaur](002-Ivysaur) starting at level 32. It is the final for
 # Changes
 🟢 Venusaur gains the Ability Thick Fat.  
 
+
 # Abilities
 * [Overgrow](Overgrow)
 * [Thick Fat](Thick-Fat)
 * [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
-| BST: | 525 |
+| BST: | 540 |
 | :--- | :---: |
 | **HP:** | 80 |
-| **Attack:** | 82 |
-| **Defense:** | 83 |
-| **Sp. ATK:** | 100 |
+| **Attack:** | 80 |
+| **Defense:** | 85 |
+| **Sp. ATK:** | 105 |
 | **Sp. DEF:** | 100 |
-| **Speed:** | 80 |
+| **Speed:** | 90 |
 
 # Type Matchups
 ### Weaknesses
