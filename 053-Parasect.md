@@ -3,7 +3,7 @@
 It evolves from Paras starting at level 24 and evolves into a Paraspect when leveled up holding a special item.
 
 # Changes
-N/A
+🟢 Parasect gains a new final form in Paraspect. This allows Parasect to use Eviolite.
 
 # Abilities
 * [Effect Spore](Effect-Spore)
