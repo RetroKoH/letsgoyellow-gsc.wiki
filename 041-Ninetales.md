@@ -10,3 +10,13 @@ It has a dual-type Ice/Fairy variant: [Alolan Ninetales](041-Ninetales-(Alolan))
 # Abilities
 * [Flash Fire](Flash-Fire)
 * [Drought](Drought) (_Hidden_)
+
+# Base Stats
+| BST: | 505 |
+| :--- | :---: |
+| **HP:** | 73 |
+| **Attack:** | 76 |
+| **Defense:** | 75 |
+| **Sp. ATK:** | 81 |
+| **Sp. DEF:** | 100 |
+| **Speed:** | 100 |
