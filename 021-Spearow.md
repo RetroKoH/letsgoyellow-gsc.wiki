@@ -9,3 +9,13 @@ It evolves into [Fearow](022-Fearow) starting at level 20.
 * [Keen Eye](Keen-Eye)
 * [Technician](Technician)
 * [Sniper](Sniper) (_Hidden_)
+
+# Base Stats
+| BST: | 262 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 60 |
+| **Defense:** | 30 |
+| **Sp. ATK:** | 31 |
+| **Sp. DEF:** | 31 |
+| **Speed:** | 70 |
