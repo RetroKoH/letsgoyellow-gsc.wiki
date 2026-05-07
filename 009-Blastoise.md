@@ -14,11 +14,11 @@ It evolves from [Wartortle](008-Wartortle) starting at level 36. It is the final
 * [Mega Launcher](Mega-Launcher) (_Hidden_)
 
 # Base Stats
-| **HP:** | 79 |
+| BST: | 405 |
 | :--- | :---: |
+| **HP:** | 79 |
 | **Attack:** | 83 |
 | **Defense:** | 105 |
 | **Sp. ATK:** | 95 |
 | **Sp. DEF:** | 105 |
 | **Speed:** | 78 |
-| **BST:** | 405 |
