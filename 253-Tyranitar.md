@@ -6,5 +6,5 @@ It evolves from Pupitar starting at level 55. It is the final form of Larvitar.
 N/A
 
 # Abilities
-* Sand Stream
-* Unnerve (_Hidden_)
+* [Sand Stream](Sand-Stream)
+* [Unnerve](Unnerve) (_Hidden_)
