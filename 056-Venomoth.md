@@ -9,3 +9,13 @@ It evolves from [Venonat](055-Venonat) starting at level 31.
 * [Shield Dust](Shield-Dust)
 * [Tinted Lens](Tinted-Lens)
 * [Wonder Skin](Wonder-Skin) (_Hidden_)
+
+# Base Stats
+| BST: | 450 |
+| :--- | :---: |
+| **HP:** | 70 |
+| **Attack:** | 65 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 90 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 90 |
