@@ -3,7 +3,7 @@
 It evolves from Venonat starting at level 31.
 
 # Changes
-N/A
+🔵 Venomoth's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Bug-type moves receive a reduced STAB boost.  
 
 # Abilities
 * [Shield Dust](Shield-Dust)
