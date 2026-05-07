@@ -9,3 +9,13 @@ It evolves from [Ekans](023-Ekans) starting at level 22 and evolves into [Adnoka
 * [Intimidate](Intimidate)
 * [Shed Skin](Shed-Skin)
 * [Unnerve](Unnerve) (_Hidden_)
+
+# Base Stats
+| BST: | 448 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 95 |
+| **Defense:** | 69 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 79 |
+| **Speed:** | 80 |
