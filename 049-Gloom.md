@@ -6,5 +6,15 @@ It evolves from Oddish at level 21 and evolves into either Vileplume when expose
 N/A
 
 # Abilities
-* Chlorophyll
-* Stench (_Hidden_)
+* [Chlorophyll](Chlorophyll)
+* [Stench](Stench) (_Hidden_)
+
+# Base Stats
+| BST: | 395 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 65 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 85 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 40 |
