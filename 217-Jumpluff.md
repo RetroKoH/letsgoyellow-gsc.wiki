@@ -2,7 +2,10 @@
 
 It evolves from Skiploom starting at level 27. It is the final form of Hoppip.
 
+# Changes
+- Leaf Guard is replaced with Wind Rider.
+
 # Abilities
 * [Chlorophyll](Chlorophyll)
-* [Leaf Guard](Leaf-Guard)
+* [Wind Rider](Wind-Rider)
 * [Infiltrator](Infiltrator) (_Hidden_)
