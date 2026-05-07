@@ -9,3 +9,13 @@ It evolves into [Arbok](024-Arbok) starting at level 22, which evolves into [Adn
 * [Intimidate](Intimidate)
 * [Shed Skin](Shed-Skin)
 * [Unnerve](Unnerve) (_Hidden_)
+
+# Base Stats
+| BST: | 288 |
+| :--- | :---: |
+| **HP:** | 35 |
+| **Attack:** | 60 |
+| **Defense:** | 44 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 54 |
+| **Speed:** | 55 |
