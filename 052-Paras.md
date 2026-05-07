@@ -9,3 +9,13 @@ It evolves into [Parasect](053-Parasect) starting at level 24, which evolves int
 * [Effect Spore](Effect-Spore)
 * [Dry Skin](Dry-Skin)
 * [Damp](Damp) (_Hidden_)
+
+# Base Stats
+| BST: | 285 |
+| :--- | :---: |
+| **HP:** | 35 |
+| **Attack:** | 70 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 25 |
