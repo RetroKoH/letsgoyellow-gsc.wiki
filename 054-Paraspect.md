@@ -1,6 +1,6 @@
 **Paraspect** is a dual-type Ghost/Grass [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Parasect when leveled up holding a special item. It is the final form of Paras.
+It evolves from [Parasect](053-Parasect) when leveled up holding a special item. It is the final form of [Paras](052-Paras).
 
 # Changes
 N/A
