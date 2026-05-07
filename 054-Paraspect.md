@@ -11,7 +11,7 @@ N/A
 * [Damp](Damp) (_Hidden_)
 
 # Base Stats
-| BST: | 405 |
+| BST: | 510 |
 | :--- | :---: |
 | **HP:** | 75 |
 | **Attack:** | 105 |
