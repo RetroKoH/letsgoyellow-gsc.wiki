@@ -1,0 +1,13 @@
+**Wooper** is a dual-type Water/Ground [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into Quagsire starting at level 20.
+
+It has a dual-type Ground/Poison variant: [Paldean Wooper](220-Wooper-(Paldean)).
+
+# Changes
+N/A
+
+# Abilities
+* Damp
+* Water Absorb
+* Unaware (_Hidden_)
