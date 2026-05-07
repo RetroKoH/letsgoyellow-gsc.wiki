@@ -4,7 +4,6 @@ It evolves from [Charmeleon](005-Charmeleon) starting at level 36. It is the fin
 
 # Changes
 🟢 Charizard gains the Ability Tough Claws.  
-🟢 Charizard gains +10 in Attack.  
 
 # Abilities
 * [Blaze](Blaze)
@@ -12,10 +11,10 @@ It evolves from [Charmeleon](005-Charmeleon) starting at level 36. It is the fin
 * [Solar Power](Solar-Power) (_Hidden_)
 
 # Base Stats
-| BST: | 544 |
+| BST: | 534 |
 | :--- | :---: |
 | **HP:** | 78 |
-| **Attack:** | 94 |
+| **Attack:** | 84 |
 | **Defense:** | 78 |
 | **Sp. ATK:** | 109 |
 | **Sp. DEF:** | 85 |
