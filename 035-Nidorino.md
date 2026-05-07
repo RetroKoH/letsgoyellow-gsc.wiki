@@ -3,7 +3,7 @@
 It evolves from [Nidoran♂](034-Nidoran♂) starting at level 16 and evolves into [Nidoking](036-Nidoking) when exposed to a Moon Stone.
 
 # Changes
-N/A  
+None
 
 # Abilities
 * [Poison Point](Poison-Point)
