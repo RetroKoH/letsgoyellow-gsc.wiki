@@ -10,3 +10,13 @@ It evolves into [Wartortle](008-Wartortle) starting at level 16, which evolves i
 * [Torrent](Torrent)
 * [Shell Armor](Shell-Armor)
 * [Mega Launcher](Mega-Launcher) (_Hidden_)
+
+# Base Stats
+| **HP:** | 44 |
+| :--- | :---: |
+| **Attack:** | 48 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 64 |
+| **Speed:** | 43 |
+| **BST:** | 314 |
