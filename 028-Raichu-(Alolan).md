@@ -1,6 +1,6 @@
 **Alolan Raichu** is a dual-type Electric/Psychic [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-Despite being an evolution of Pikachu, it cannot be obtained by evolving Pikachu. It is obtained either by trading Raichu to a specific NPC, or by catching it in the Safari Zone.
+Despite being an evolution of [Pikachu](027-Pikachu), it cannot be obtained by evolving Pikachu. It is obtained either by trading Raichu to a specific NPC, or by catching it in the Safari Zone.
 
 It is a variant of [Raichu](028-Raichu).
 
