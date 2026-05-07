@@ -1,0 +1,8 @@
+**Swinub** is a dual-type Ice/Ground [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+
+It evolves into [Piloswine](244-Piloswine) starting at level 33, which evolves into [Mamoswine](245-Mamoswine) when leveled up while knowing Ancient Power.
+
+# Abilities
+* Oblivious
+* Snow Cloak
+* Thick Fat (_Hidden_)
