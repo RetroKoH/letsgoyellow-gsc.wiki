@@ -8,3 +8,13 @@ None
 # Abilities
 * [Chlorophyll](Chlorophyll)
 * [Dancer](Dancer) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 80 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 90 |
+| **Sp. DEF:** | 100 |
+| **Speed:** | 50 |
