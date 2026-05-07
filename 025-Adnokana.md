@@ -9,3 +9,13 @@ Adnokana is a new Pokémon designed exclusively for Let's Go Yellow.
 * [Intimidate](Intimidate)
 * [Shed Skin](Shed-Skin)
 * [Merciless](Merciless) (_Hidden_)
+
+# Base Stats
+| BST: | 448 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 105 |
+| **Defense:** | 89 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 89 |
+| **Speed:** | 80 |
