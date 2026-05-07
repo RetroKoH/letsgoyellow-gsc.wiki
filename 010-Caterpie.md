@@ -10,3 +10,13 @@ It evolves into [Metapod](011-Metapod) starting at level 7, which evolves into [
 * [Shield Dust](Shield-Dust)
 * [Stench](Stench)
 * [Run Away](Run-Away) (_Hidden_)
+
+# Base Stats
+| BST: | 195 |
+| :--- | :---: |
+| **HP:** | 45 |
+| **Attack:** | 30 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 20 |
+| **Sp. DEF:** | 20 |
+| **Speed:** | 45 |
