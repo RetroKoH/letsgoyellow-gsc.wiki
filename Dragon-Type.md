@@ -35,6 +35,7 @@ These Pokémon have two types, with Dragon as the primary type. If "Secondary ST
 
 ## Dual-type Secondary Dragon Pokémon
 These Pokémon have two types, with Dragon as the secondary type. If "Secondary STAB" is enabled, the Dragon type will receive a reduced 1.25x STAB modifier.
+* Adnokana
 * Kingdra
 * Ampharos
 * Alolan Exeggutor
