@@ -9,3 +9,13 @@ It is a variant of [Raichu](028-Raichu).
 
 # Abilities
 * [Tail Surf](Tail-Surf)
+
+# Base Stats
+| BST: | 485 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 85 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 95 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 110 |
