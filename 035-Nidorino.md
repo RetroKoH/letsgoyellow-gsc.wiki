@@ -9,3 +9,13 @@ N/A
 * [Poison Point](Poison-Point)
 * [Rivalry](Rivalry)
 * [Hustle](Hustle) (_Hidden_)
+
+# Base Stats
+| BST: | 365 |
+| :--- | :---: |
+| **HP:** | 61 |
+| **Attack:** | 72 |
+| **Defense:** | 57 |
+| **Sp. ATK:** | 55 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 65 |
