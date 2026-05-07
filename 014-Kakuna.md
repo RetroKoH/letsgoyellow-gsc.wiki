@@ -7,3 +7,13 @@ It evolves from [Weedle](013-Weedle) starting at level 7 and evolves into [Beedr
 
 # Abilities
 * [Shed Skin](Shed-Skin)
+
+# Base Stats
+| BST: | 205 |
+| :--- | :---: |
+| **HP:** | 45 |
+| **Attack:** | 25 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 25 |
+| **Sp. DEF:** | 25 |
+| **Speed:** | 35 |
