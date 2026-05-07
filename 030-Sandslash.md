@@ -10,3 +10,13 @@ N/A
 # Abilities
 * [Sand Veil](Sand-Veil)
 * [Sand Rush](Sand-Rush) (_Hidden_)
+
+# Base Stats
+| BST: | 450 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 100 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 65 |
