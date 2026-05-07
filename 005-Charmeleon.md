@@ -4,7 +4,6 @@ It evolves from [Charmander](004-Charmander) starting at level 16 and evolves in
 
 # Changes
 🟢 Charmeleon gains the Ability Tough Claws.  
-🟢 Charmeleon gains +5 in Attack.  
 
 # Abilities
 * [Blaze](Blaze)
@@ -12,10 +11,10 @@ It evolves from [Charmander](004-Charmander) starting at level 16 and evolves in
 * [Solar Power](Solar-Power) (_Hidden_)
 
 # Base Stats
-| BST: | 410 |
+| BST: | 405 |
 | :--- | :---: |
 | **HP:** | 58 |
-| **Attack:** | 69 |
+| **Attack:** | 64 |
 | **Defense:** | 58 |
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 65 |
