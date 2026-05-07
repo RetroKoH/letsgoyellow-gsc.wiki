@@ -44,7 +44,6 @@ These Pokémon have two types, with Dark as the primary type. If "Secondary STAB
 
 ## Dual-type Secondary Dark Pokémon
 These Pokémon have two types, with Dark as the secondary type. If "Secondary STAB" is enabled, the Dark type will receive a reduced 1.25x STAB modifier.
-* Adnokana
 * Alolan Grimer
 * Alolan Muk
 * Hypno
