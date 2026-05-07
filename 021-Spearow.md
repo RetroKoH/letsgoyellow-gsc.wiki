@@ -3,7 +3,8 @@
 It evolves into [Fearow](022-Fearow) starting at level 20.
 
 # Changes
-🟢 Spearow gains the Ability Technician.    
+🟢 Spearow gains the Ability Technician.  
+🔵 Spearow's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Normal-type moves receive a reduced STAB boost.   
 
 # Abilities
 * [Keen Eye](Keen-Eye)
