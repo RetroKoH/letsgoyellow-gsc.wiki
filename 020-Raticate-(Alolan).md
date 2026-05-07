@@ -5,9 +5,19 @@ It evolves from [Alolan Rattata](019-Rattata-(Alolan)) when leveled up at night,
 It is a variant of [Raticate](020-Raticate).
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Gluttony](Gluttony)
 * [Hustle](Hustle)
 * [Thick Fat](Thick-Fat) (_Hidden_)
+
+# Base Stats
+| BST: | 413 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 71 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 77 |
