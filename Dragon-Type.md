@@ -22,7 +22,7 @@ Dragon-type Pokémon have the following interaction properties with these move t
 N/A
 
 # Pokémon
-There are 6 Dragon-type Pokémon in Let's Go: Yellow.
+There are 7 Dragon-type Pokémon in Let's Go: Yellow.
 
 ## Pure Dragon-type Pokémon
 These Pokémon have no secondary typing.
