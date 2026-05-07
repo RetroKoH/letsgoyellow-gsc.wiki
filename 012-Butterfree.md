@@ -4,6 +4,8 @@ It evolves from [Metapod](011-Metapod) starting at level 10. It is the final for
 
 # Changes
 🟢 Butterfree gains the reworked Ability Honey Gather.  
+🟢 5 base points added to HP; 10 points added to Speed.
+🟡 10 base stat points moved from Attack to Sp. Attack.
 
 # Abilities
 * [Compound Eyes](Compound-Eyes)
@@ -11,11 +13,11 @@ It evolves from [Metapod](011-Metapod) starting at level 10. It is the final for
 * [Tinted Lens](Tinted-Lens) (_Hidden_)
 
 # Base Stats
-| BST: | 395 |
+| BST: | 410 |
 | :--- | :---: |
-| **HP:** | 60 |
-| **Attack:** | 45 |
+| **HP:** | 65 |
+| **Attack:** | 35 |
 | **Defense:** | 50 |
-| **Sp. ATK:** | 90 |
+| **Sp. ATK:** | 100 |
 | **Sp. DEF:** | 80 |
-| **Speed:** | 70 |
+| **Speed:** | 80 |
