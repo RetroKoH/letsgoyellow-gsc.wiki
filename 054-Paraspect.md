@@ -3,7 +3,7 @@
 It evolves from [Parasect](053-Parasect) when leveled up holding a special item. It is the final form of [Paras](052-Paras).
 
 # Changes
-N/A
+Paraspect is a new Pokémon designed exclusively for Let's Go Yellow.
 
 # Abilities
 * [Cursed Spore](Cursed-Spore)
