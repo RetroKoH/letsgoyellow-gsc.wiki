@@ -11,14 +11,14 @@ It evolves from [Ivysaur](002-Ivysaur) starting at level 32. It is the final for
 * [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
-| **HP:** | 80 |
+| BST: | 525 |
 | :--- | :---: |
+| **HP:** | 80 |
 | **Attack:** | 82 |
 | **Defense:** | 83 |
 | **Sp. ATK:** | 100 |
 | **Sp. DEF:** | 100 |
 | **Speed:** | 80 |
-| **BST:** | 525 |
 
 # Type Matchups
 ### Weaknesses
