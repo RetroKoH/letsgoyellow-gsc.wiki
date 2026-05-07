@@ -1,6 +1,6 @@
 **Parasect** is a dual-type Bug/Grass [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Paras starting at level 24 and evolves into a Paraspect when leveled up holding a special item.
+It evolves from [Paras](052-Paras) starting at level 24 and evolves into a [Paraspect](054-Paraspect) when leveled up holding a special item.
 
 # Changes
 🟢 Parasect gains a new final form in Paraspect. This allows Parasect to use Eviolite.
