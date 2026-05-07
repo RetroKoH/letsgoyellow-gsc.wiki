@@ -9,3 +9,13 @@ It evolves into [Charmeleon](005-Charmeleon) starting at level 16, which evolves
 * [Blaze](Blaze)
 * [Tough Claws](Tough-Claws)
 * [Solar Power](Solar-Power) (_Hidden_)
+
+# Base Stats
+| **HP:** | 39 |
+| :--- | :---: |
+| **Attack:** | 52 |
+| **Defense:** | 43 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 65 |
+| **BST:** | 309 |
