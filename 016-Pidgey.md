@@ -11,3 +11,13 @@ It evolves into [Pidgeotto](017-Pidgeotto) starting at level 18, which evolves i
 * [Keen Eye](Keen-Eye)
 * [Bug Pecks](Big-Pecks)
 * [No Guard](No-Guard) (_Hidden_)
+
+# Base Stats
+| BST: | 251 |
+|---|---|
+| **HP:** | 40 |
+| **Attack:** | 45 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 35 |
+| **Speed:** | 56 |
