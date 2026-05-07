@@ -5,9 +5,9 @@ It evolves from [Diglett](057-Diglett) starting at level 26.
 It has a dual-type Ground/Steel variant: [Alolan Dugtrio](058-Dugtrio-(Alolan)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Sand Veil
-* Arena Trap
-* Sand Force (_Hidden_)
+* [Sand Veil](Sand-Veil)
+* [Arena Trap](Arena-Trap)
+* [Sand Force](Sand-Force) (_Hidden_)
