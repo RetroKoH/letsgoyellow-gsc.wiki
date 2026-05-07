@@ -2,7 +2,10 @@
 
 It evolves from Hoppip starting at level 18 and evolves into Jumpluff starting at level 27.
 
+# Changes
+- Leaf Guard is replaced with Wind Rider.
+
 # Abilities
 * [Chlorophyll](Chlorophyll)
-* [Leaf Guard](Leaf-Guard)
+* [Wind Rider](Wind-Rider)
 * [Infiltrator](Infiltrator) (_Hidden_)
