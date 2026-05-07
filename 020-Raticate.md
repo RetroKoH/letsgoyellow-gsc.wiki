@@ -11,3 +11,13 @@ It has a dual-type Dark/Normal variant: [Alolan Raticate](020-Raticate-(Alolan))
 * [Run Away](Run-Away)
 * [Guts](Guts)
 * [Strong Jaw](Strong-Jaw) (_Hidden_)
+
+# Base Stats
+| BST: | 413 |
+| :--- | :---: |
+| **HP:** | 55 |
+| **Attack:** | 81 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 97 |
