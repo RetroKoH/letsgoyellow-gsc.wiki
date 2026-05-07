@@ -7,6 +7,7 @@ It evolves from [Wartortle](008-Wartortle) starting at level 36. It is the final
 🟢 Blastoise gains the Ability Shell Armor.  
 🟢 Blastoise replaces [Rain Dish](Rain-Dish) with Mega Launcher as its Hidden Ability.  
 🟢 Blastoise gains +5 Defense and +10 Special Attack.  
+🟡 8 base stat points moved from Speed to HP.  
 
 # Abilities
 * [Torrent](Torrent)
@@ -14,11 +15,11 @@ It evolves from [Wartortle](008-Wartortle) starting at level 36. It is the final
 * [Mega Launcher](Mega-Launcher) (_Hidden_)
 
 # Base Stats
-| BST: | 405 |
+| BST: | 545 |
 | :--- | :---: |
-| **HP:** | 79 |
+| **HP:** | 87 |
 | **Attack:** | 83 |
 | **Defense:** | 105 |
 | **Sp. ATK:** | 95 |
 | **Sp. DEF:** | 105 |
-| **Speed:** | 78 |
+| **Speed:** | 70 |
