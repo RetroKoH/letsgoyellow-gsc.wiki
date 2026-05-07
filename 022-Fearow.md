@@ -3,7 +3,8 @@
 It evolves from [Spearow](021-Spearow) starting at level 20.
 
 # Changes
-🟢 Fearow gains the Ability Technician.    
+🟢 Fearow gains the Ability Technician.  
+🔵 Fearow's types have been inverted. This has no effect unless the Secondary STAB setting is on, in which case Normal-type moves receive a reduced STAB boost.  
 
 # Abilities
 * [Keen Eye](Keen-Eye)
