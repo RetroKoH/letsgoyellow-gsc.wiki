@@ -113,7 +113,6 @@ There are 52 Normal-type Moves in Let's Go: Yellow. If the Physical/Special spli
 ## Status
 * [Belly Drum](Belly-Drum)
 * [Brace](Brace)
-* [Conversion](Conversion)
 * [Disable](Disable)
 * [Double Team](Double-Team)
 * [Encore](Encore)
@@ -123,6 +122,7 @@ There are 52 Normal-type Moves in Let's Go: Yellow. If the Physical/Special spli
 * [Helping Hand](Helping-Hand)
 * [Leer](Leer)
 * [Metronome](Metronome)
+* [Mimic](Mimic)
 * [Protect](Protect)
 * [Recover](Recover)
 * [Recycle](Recycle)
