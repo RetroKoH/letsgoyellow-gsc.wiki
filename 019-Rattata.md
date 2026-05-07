@@ -4,10 +4,17 @@ It evolves into [Raticate](020-Raticate) starting at level 20.
 
 It has a dual-type Dark/Normal variant: [Alolan Rattata](019-Rattata-(Alolan)).
 
-# Changes
-N/A
-
 # Abilities
 * [Run Away](Run-Away)
 * [Guts](Guts)
 * [Hustle](Hustle) (_Hidden_)
+
+# Base Stats
+| BST: | 253 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 56 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 25 |
+| **Sp. DEF:** | 35 |
+| **Speed:** | 72 |
