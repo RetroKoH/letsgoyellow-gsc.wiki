@@ -4,7 +4,8 @@ It evolves from [Ivysaur](002-Ivysaur) starting at level 32. It is the final for
 
 # Changes
 🟢 Venusaur gains the Ability Thick Fat.  
-
+🟡 2 base stat points moved from Attack to Defense.
+🟢 5 base stat points added to Special Attack and 10 points added to Speed.  
 
 # Abilities
 * [Overgrow](Overgrow)
