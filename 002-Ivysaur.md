@@ -4,8 +4,6 @@ It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves int
 
 # Changes
 🟢 Ivysaur gains the Ability Thick Fat.  
-🟡 2 base stat points moved from Attack to Defense.
-🟢 5 base stat points added to Special Attack and Speed.  
 
 # Abilities
 * [Overgrow](Overgrow)
@@ -13,14 +11,14 @@ It evolves from [Bulbasaur](001-Bulbasaur) starting at level 16, and evolves int
 * [Chlorophyll](Chlorophyll) (_Hidden_)
 
 # Base Stats
-| BST: | 415 |
+| BST: | 405 |
 | :--- | :---: |
 | **HP:** | 60 |
-| **Attack:** | 60 |
-| **Defense:** | 65 |
-| **Sp. ATK:** | 85 |
+| **Attack:** | 62 |
+| **Defense:** | 63 |
+| **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 80 |
-| **Speed:** | 65 |
+| **Speed:** | 60 |
 
 # Type Matchups
 ### Weaknesses
