@@ -28,6 +28,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Infiltrator](Infiltrator)
 * [Inner Focus](Inner-Focus)
 * [Intimidate](Intimidate)
+* [Iron Fist](Iron-Fist)
 * [Keen Eye](Keen-Eye)
 * [Levitate](Levitate)
 * [Lightning Rod](Lightning-Rod)
