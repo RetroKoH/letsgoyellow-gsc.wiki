@@ -7,3 +7,13 @@ It evolves from [Caterpie](010-Caterpie) starting at level 7 and evolves into [B
 
 # Abilities
 * [Shed Skin](Shed-Skin)
+
+# Base Stats
+| BST: | 205 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 20 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 25 |
+| **Sp. DEF:** | 25 |
+| **Speed:** | 30 |
