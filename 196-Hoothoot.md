@@ -3,7 +3,7 @@
 It evolves into [Noctowl](196-Noctowl) starting at level 20.
 
 # Changes
-N/A
+- Hoothoot is now a pure Flying-type Pokémon.
 
 # Abilities
 * [Insomnia](Insomnia)
