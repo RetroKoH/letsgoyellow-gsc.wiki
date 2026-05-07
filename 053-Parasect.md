@@ -9,3 +9,13 @@ It evolves from [Paras](052-Paras) starting at level 24 and evolves into a [Para
 * [Effect Spore](Effect-Spore)
 * [Dry Skin](Dry-Skin)
 * [Damp](Damp) (_Hidden_)
+
+# Base Stats
+| BST: | 405 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 95 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 30 |
