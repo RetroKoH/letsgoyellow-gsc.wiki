@@ -1,6 +1,6 @@
 **Hoothoot** is a Flying-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into [Noctowl](196-Noctowl) starting at level 20.
+It evolves into [Noctowl](197-Noctowl) starting at level 20.
 
 # Changes
 - Hoothoot is now a pure Flying-type Pokémon.
