@@ -11,3 +11,13 @@ N/A
 * [Gluttony](Gluttony)
 * [Hustle](Hustle)
 * [Thick Fat](Thick-Fat) (_Hidden_)
+
+# Base Stats
+| BST: | 253 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 56 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 25 |
+| **Sp. DEF:** | 35 |
+| **Speed:** | 72 |
