@@ -24,7 +24,7 @@ If the user has the Ability Night Vision, their Psychic-type moves will deal ×1
 Dark-type Pokémon are immune to opposing Pokémon's moves that gain priority due to the Ability Prankster.
 
 # Pokémon
-There are 18 Dark-type Pokémon in Let's Go: Yellow.
+There are 17 Dark-type Pokémon in Let's Go: Yellow.
 
 ## Pure Dark-type Pokémon
 These Pokémon have no secondary typing.
