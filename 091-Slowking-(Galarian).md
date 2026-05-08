@@ -9,5 +9,5 @@ None
 
 # Abilities
 * [Curious Medicine](Curious-Medicine)
-* Own Tempo
-* Regenerator (_Hidden_)
+* [Own Tempo](Own-Tempo)
+* [Regenerator](Regenerator) (_Hidden_)
