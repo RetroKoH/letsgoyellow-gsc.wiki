@@ -8,3 +8,13 @@ None
 # Abilities
 * [Cute Charm](Cute-Charm)
 * [Pixilate](Pixilate) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 65 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 130 |
+| **Speed:** | 60 |
