@@ -6,5 +6,5 @@ It evolves from Eevee when exposed to a Water Stone. It is one of Eevee's final 
 None
 
 # Abilities
-* Water Absorb
-* Hydration (_Hidden_)
+* [Water Absorb](Water-Absorb)
+* [Hydration](Hydration) (_Hidden_)
