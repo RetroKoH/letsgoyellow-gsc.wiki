@@ -12,11 +12,11 @@ It evolves into [Steelix](110-Steelix) when leveled up while holding a Metal Coa
 * [Weak Armor](Weak-Armor) (_Hidden_)
 
 # Base Stats
-| BST: | 420 (+35) |
-| :--- | :---: |
-| **HP:** | 55 (+20) |
-| **Attack:** | 80 (+35) |
-| **Defense:** | 120 (-40) |
-| **Sp. ATK:** | 30 |
-| **Sp. DEF:** | 45 |
-| **Speed:** | 90 (+20) |
+| BST: | 420 | (+35) |
+| :--- | :---: | :---: |
+| **HP:** | 55 | (+20) |
+| **Attack:** | 80 | (+35) |
+| **Defense:** | 120 | (-40) |
+| **Sp. ATK:** | 30 | |
+| **Sp. DEF:** | 45 | |
+| **Speed:** | 90 | (+20) |
