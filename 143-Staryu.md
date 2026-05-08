@@ -1,11 +1,21 @@
 **Staryu** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Starmie when exposed to a Water Stone.
+It evolves into [Starmie](144-Starmie) when exposed to a Water Stone.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Illuminate
-* Natural Cure
-* Analytic (_Hidden_)
+* [Illuminate](Illuminate)
+* [Natural Cure](Natural-Cure)
+* [Analytic](Analytic) (_Hidden_)
+
+# Base Stats
+| BST: | 340 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 45 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 70 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 85 |
