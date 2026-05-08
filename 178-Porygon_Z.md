@@ -6,6 +6,16 @@ It evolves from Porygon2 when exposed to a Dubious Disc. It is the final form of
 Removed trade requirement for evolutions.
 
 # Abilities
-* Adaptability
-* Download
-* Glitch (_Hidden_)
+* [Adaptability](Adaptability)
+* [Download](Download)
+* [Glitch](Glitch) (_Hidden_)
+
+# Base Stats
+| BST: | 535 |
+| :--- | :---: |
+| **HP:** | 85 |
+| **Attack:** | 80 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 135 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 90 |
