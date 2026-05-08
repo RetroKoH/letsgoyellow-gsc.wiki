@@ -5,7 +5,17 @@ It doesn't evolve into, or from, any known Pokémon.
 It is a variant of [Kangaskhan](137-Kangaskhan).
 
 # Changes
-N/A
+- Consider a slight stat buff based on its Mega form.
 
 # Abilities
-* Parental Bond
+* [Parental Bond](Parental-Bond)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 105 |
+| **Attack:** | 95 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 90 |
