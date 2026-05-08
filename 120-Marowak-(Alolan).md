@@ -1,6 +1,6 @@
 **Marowak** is a dual-type Fire/Ghost [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-Despite being an evolution of Cubone, it cannot be obtained by evolving Cubone. It is obtained either by trading Marowak to a specific NPC, or by catching it in the Safari Zone.
+Despite being an evolution of [Cubone](119-Cubone), it cannot be obtained by evolving Cubone. It is obtained either by trading Marowak to a specific NPC, or by catching it in the Safari Zone.
 
 It is a variant of [Marowak](120-Marowak).
 
@@ -8,6 +8,16 @@ It is a variant of [Marowak](120-Marowak).
 - Swapped Rock Head and Cursed Body for the sake of consistency.
 
 # Abilities
-* Rock Head
-* Lightning Rod
-* Cursed Body (_Hidden_)
+* [Rock Head](Rock-Head)
+* [Lightning Rod](Lightning-Rod)
+* [Cursed Body](Cursed-Body) (_Hidden_)
+
+# Base Stats
+| BST: | 425 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 80 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 45 |
