@@ -1,9 +1,9 @@
 **Primeape** is a Fighting-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Mankey starting at level 28 and evolves into Annihilape when leveled up while knowing Rage Fist.
+It evolves from [Mankey](064-Mankey) starting at level 28 and evolves into [Annihilape](066-Annihilape) when leveled up while knowing [Rage Fist](Rage-Fist).
 
 # Changes
-N/A  
+None
 
 # Abilities
 * [Vital Spirit](Vital-Spirit)
