@@ -1,11 +1,21 @@
 **Munchlax** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Snorlax when leveled up with high friendship.
+It evolves into [Snorlax](185-Snorlax) when leveled up with high friendship.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Pickup
-* Thick Fat
-* Gluttony (_Hidden_)
+* [Pickup](Pickup)
+* [Thick Fat](Thick-Fat)
+* [Gluttony](Gluttony) (_Hidden_)
+
+# Base Stats
+| BST: | 390 |
+| :--- | :---: |
+| **HP:** | 135 |
+| **Attack:** | 85 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 5 |
