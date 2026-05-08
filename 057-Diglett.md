@@ -11,3 +11,13 @@ None
 * [Sand Veil](Sand-Veil)
 * [Arena Trap](Arena-Trap)
 * [Sand Force](Sand-Force) (_Hidden_)
+
+# Base Stats
+| BST: | 265 |
+| :--- | :---: |
+| **HP:** | 10 |
+| **Attack:** | 55 |
+| **Defense:** | 25 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 45 |
+| **Speed:** | 95 |
