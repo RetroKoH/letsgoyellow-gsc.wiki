@@ -9,6 +9,16 @@ It also has a Steel-type variant: [Galarian Meowth](059-Meowth-(Galarian)).
 - Meowth now has Super Luck as a Hidden Ability, replacing Unnerve.
 
 # Abilities
-* Pickup
-* Technician
-* Super Luck (_Hidden_)
+* [Pickup](Pickup)
+* [Technician](Technician)
+* [Super Luck](Super-Luck) (_Hidden_)
+
+# Base Stats
+| BST: | 290 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 45 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 90 |
