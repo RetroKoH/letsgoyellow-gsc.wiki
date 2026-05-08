@@ -1,6 +1,6 @@
 **Persian** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Meowth starting at level 28.
+It evolves from [Meowth](059-Meowth) starting at level 28.
 
 It has a Dark-type variant: [Alolan Persian](060-Persian-(Alolan)).
 
@@ -11,3 +11,13 @@ It has a Dark-type variant: [Alolan Persian](060-Persian-(Alolan)).
 * Limber
 * Technician
 * Super Luck (_Hidden_)
+
+# Base Stats
+| BST: | 440 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 70 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 115 |
