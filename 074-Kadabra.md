@@ -3,7 +3,7 @@
 It evolves from [Abra](073-Abra) starting at level 16 and evolves into [Alakazam](075-Alakazam) when traded or when leveled up while holding a Linking Cord.
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Synchronize](Synchronize)
