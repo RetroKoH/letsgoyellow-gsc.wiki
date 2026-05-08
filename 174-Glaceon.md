@@ -6,5 +6,5 @@ It evolves from Eevee when exposed to an Ice Stone. It is one of Eevee's final f
 None
 
 # Abilities
-* Snow Cloak
-* Ice Body (_Hidden_)
+* [Snow Cloak](Snow-Cloak)
+* [Ice Body](Ice-Body) (_Hidden_)
