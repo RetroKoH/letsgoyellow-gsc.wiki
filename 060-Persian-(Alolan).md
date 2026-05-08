@@ -8,6 +8,6 @@ It is a variant of [Persian](060-Persian).
 - Alolan Persian's evolution method has been changed, for the sake of consistency.
 
 # Abilities
-* Fur Coat
-* Technician
-* Rattled (_Hidden_)
+* [Fur Coat](Fur-Coat)
+* [Technician](Technician)
+* [Rattled](Rattled) (_Hidden_)
