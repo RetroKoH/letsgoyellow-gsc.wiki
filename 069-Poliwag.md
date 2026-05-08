@@ -3,9 +3,9 @@
 It evolves into Poliwhirl starting at level 25, which evolves into Poliwrath when exposed to a Water Stone or Politoed when leveled up while holding a King's Rock.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Water Absorb
-* Damp
-* Swift Swim (_Hidden_)
+* [Water Absorb](Water-Absorb)
+* [Damp](Damp)
+* [Swift Swim](Swift-Swim) (_Hidden_)
