@@ -8,7 +8,7 @@ It evolves from Smoochum starting at level 30 and evolves into Hijynx when level
 # Abilities
 * [Oblivious](Oblivious)
 * [Forewarn](Forewarn)
-* Dry Skin (_Hidden_)
+* [Dry Skin](Dry-Skin) (_Hidden_)
 
 # Base Stats
 | BST: | 455 |
