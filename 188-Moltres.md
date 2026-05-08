@@ -11,5 +11,15 @@ It has a dual-type Dark/Flying variant: [Galarian Moltres](188-Moltres-(Galarian
 * [Pressure](Pressure)
 * [Flame Body](Flame-Body) (_Hidden_)
 
+# Base Stats
+| BST: | 580 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 100 |
+| **Defense:** | 90 |
+| **Sp. ATK:** | 125 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 90 |
+
 # How to Obtain
 Moltres is found in the Cinnabar Volcano after the player has defeated Thu-Fi-Zer in the Silph Co. building.
