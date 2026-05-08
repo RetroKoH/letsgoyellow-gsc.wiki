@@ -1,4 +1,4 @@
-**Hoppip** is an dual-type Grass/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Hoppip** is a dual-type Grass/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into [Skiploom](216-Skiploom) starting at level 18, which evolves into [Jumpluff](217-Jumpluff) starting at level 27.
 
