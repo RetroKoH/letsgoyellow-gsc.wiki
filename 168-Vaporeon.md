@@ -8,3 +8,13 @@ None
 # Abilities
 * [Water Absorb](Water-Absorb)
 * [Hydration](Hydration) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 130 |
+| **Attack:** | 65 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 65 |
