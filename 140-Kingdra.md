@@ -3,12 +3,12 @@
 It evolves from [Seadra](139-Seadra) when leveled up while holding a Dragon Scale. It is the final form of [Horsea](138-Horsea).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Swift Swim
-* Sniper
-* Damp (_Hidden_)
+* [Swift Swim](Swift-Swim)
+* [Sniper](Sniper)
+* [Damp](Damp) (_Hidden_)
 
 # Base Stats
 | BST: | 540 |
