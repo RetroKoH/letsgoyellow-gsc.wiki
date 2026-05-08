@@ -10,3 +10,13 @@ It evolves from [Hoothoot](196-Hoothoot) starting at level 20.
 * [Insomnia](Insomnia)
 * [Keen Eye](Keen-Eye)
 * [Night Vision](Night-Vision) (_Hidden_)
+
+# Base Stats
+| BST: | 452 |
+| :--- | :---: |
+| **HP:** | 100 |
+| **Attack:** | 50 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 86 |
+| **Sp. DEF:** | 96 |
+| **Speed:** | 70 |
