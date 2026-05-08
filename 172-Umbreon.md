@@ -6,5 +6,5 @@ It evolves from Eevee when leveled up with high friendship during the night. It 
 None
 
 # Abilities
-* Synchronize
-* Inner Focus (_Hidden_)
+* [Synchronize](Synchronize)
+* [Inner Focus](Inner-Focus) (_Hidden_)
