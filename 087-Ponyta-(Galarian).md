@@ -11,3 +11,13 @@ It is a variant of [Ponyta](087-Ponyta).
 * [Run Away](Run-Away)
 * [Pastel Veil](Pastel-Veil)
 * [Anticipation](Anticipation) (_Hidden_)
+
+# Base Stats
+| BST: | 410 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 85 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 90 |
