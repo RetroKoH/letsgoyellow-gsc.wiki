@@ -1,6 +1,6 @@
 **Psyduck** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Golduck starting at level 33.
+It evolves into [Golduck](063-Golduck) starting at level 33.
 
 # Changes
 None
