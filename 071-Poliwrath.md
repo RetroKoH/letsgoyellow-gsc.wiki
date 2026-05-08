@@ -3,9 +3,9 @@
 It evolves from Poliwhirl when exposed to a Water Stone. It is one of Poliwag's final forms, the other being Politoed.
 
 # Changes
-N/A.
+None
 
 # Abilities
-* Water Absorb
-* Damp
-* Swift Swim (_Hidden_)
+* [Water Absorb](Water-Absorb)
+* [Damp](Damp)
+* [Swift Swim](Swift-Swim) (_Hidden_)
