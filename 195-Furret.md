@@ -10,5 +10,15 @@ It evolves from [Sentret](194-Sentret) starting at level 15.
 * [Keen Eye](Keen-Eye)
 * [Tidy Up](Tidy-Up) (_Hidden_)
 
+# Base Stats
+| BST: | 415 |
+| :--- | :---: |
+| **HP:** | 85 |
+| **Attack:** | 76 |
+| **Defense:** | 64 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 90 |
+
 # How to Obtain
 Furret's pre-evolution, Sentret, is a rare encounter on Routes 1 and 2 in the morning. They start to appear after the player defeats the Elite Four and becomes Champion.
