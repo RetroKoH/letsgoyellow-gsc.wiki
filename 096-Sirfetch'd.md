@@ -3,8 +3,18 @@
 It evolves from Galarian Farfetch'd after landing three critical hits in a single battle (without escaping or losing).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Steadfast
-* Scrappy (_Hidden_)
+* [Steadfast](Steadfast)
+* [Scrappy](Scrappy) (_Hidden_)
+
+# Base Stats
+| BST: | 482 |
+| :--- | :---: |
+| **HP:** | 62 |
+| **Attack:** | 135 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 68 |
+| **Sp. DEF:** | 82 |
+| **Speed:** | 65 |
