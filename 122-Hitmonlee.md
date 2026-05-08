@@ -1,6 +1,6 @@
 **Hitmonlee** is a Fighting-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Tyrogue starting at level 20 when Tyrogue's Attack is higher than its Defense. It is one of Tyrogue's final forms, the others being [Hitmonchan](123-Hitmonchan) and [Hitmontop](124-Hitmontop).
+It evolves from [Tyrogue](121-Tyrogue) starting at level 20 when Tyrogue's Attack is higher than its Defense. It is one of Tyrogue's final forms, the others being [Hitmonchan](123-Hitmonchan) and [Hitmontop](124-Hitmontop).
 
 # Changes
 - A stat rework is in the works
