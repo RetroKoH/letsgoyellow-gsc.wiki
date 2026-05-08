@@ -11,3 +11,13 @@ It has a dual-type Fire/Rock variant: [Hisuian Arcanine](068-Arcanine-(Hisuian))
 * [Intimidate](Intimidate)
 * [Flash Fire](Flash-Fire)
 * [Guard Dog](Guard-Dog) (_Hidden_)
+
+# Base Stats
+| BST: | 555 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 110 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 95 |
