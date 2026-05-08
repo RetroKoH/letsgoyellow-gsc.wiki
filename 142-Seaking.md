@@ -1,11 +1,21 @@
 **Seaking** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Goldeen starting at level 33.
+It evolves from [Goldeen](141-Goldeen) starting at level 33.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Swift Swim
-* Water Veil
-* Lightning Rod (_Hidden_)
+* [Swift Swim](Swift-Swim)
+* [Water Veil](Water-Veil)
+* [Lightning Rod](Lightning-Rod) (_Hidden_)
+
+# Base Stats
+| BST: | 450 |
+| :--- | :---: |
+| **HP:** | 80 |
+| **Attack:** | 92 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 68 |
