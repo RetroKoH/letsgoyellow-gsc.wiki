@@ -1,11 +1,21 @@
 **Kabuto** is a dual-type Rock/Water [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Kabutops starting at level 40.
+It evolves into [Kabutops](182-Kabutops) starting at level 40.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Swift Swim
-* Battle Armor
-* Weak Armor (_Hidden_)
+* [Swift Swim](Swift-Swim)
+* [Battle Armor](Battle-Armor)
+* [Weak Armor](Weak-Armor) (_Hidden_)
+
+# Base Stats
+| BST: | 355 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 80 |
+| **Defense:** | 90 |
+| **Sp. ATK:** | 55 |
+| **Sp. DEF:** | 45 |
+| **Speed:** | 55 |
