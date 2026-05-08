@@ -1,10 +1,20 @@
 **Bellsprout** is a dual-type Grass/Poison [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Weepinbell starting at level 21, which evolves into Victreebel when exposed to a Leaf Stone.
+It evolves into [Weepinbell](080-Weepinbell) starting at level 21, which evolves into [Victreebel](081-Victreebel) when exposed to a Leaf Stone.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Chlorophyll
-* Gluttony (_Hidden_)
+* [Chlorophyll](Chlorophyll)
+* [Gluttony](Gluttony) (_Hidden_)
+
+# Base Stats
+| BST: | 300 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 75 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 70 |
+| **Sp. DEF:** | 30 |
+| **Speed:** | 40 |
