@@ -3,9 +3,19 @@
 It evolves from Machoke when traded or when leveled up while holding a Linking Cord. It is the final form of Machop.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Guts
-* No Guard
-* Steadfast (_Hidden_)
+* [Guts](Guts)
+* [No Guard](No-Guard)
+* [Steadfast](Steadfast) (_Hidden_)
+
+# Base Stats
+| BST: | 505 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 130 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 55 |
