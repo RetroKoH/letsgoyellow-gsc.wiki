@@ -1,11 +1,21 @@
 **Krabby** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Kingler starting at level 28.
+It evolves into [Kingler](114-Kingler) starting at level 28.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Hyper Cutter
-* Shell Armor
-* Sheer Force (_Hidden_)
+* [Hyper Cutter](Hyper-Cutter)
+* [Shell Armor](Shell-Armor)
+* [Sheer Force](Sheer-Force) (_Hidden_)
+
+# Base Stats
+| BST: | 325 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 105 |
+| **Defense:** | 90 |
+| **Sp. ATK:** | 25 |
+| **Sp. DEF:** | 25 |
+| **Speed:** | 50 |
