@@ -6,5 +6,5 @@ It evolves from Eevee when leveled up with high friendship during the day. It is
 None
 
 # Abilities
-* Synchronize
-* Magic Bounce (_Hidden_)
+* [Synchronize](Synchronize)
+* [Magic Bounce](Magic-Bounce) (_Hidden_)
