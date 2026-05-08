@@ -8,3 +8,13 @@ None
 # Abilities
 * [Flash Fire](Flash-Fire)
 * [Guts](Guts) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 130 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 95 |
+| **Sp. DEF:** | 110 |
+| **Speed:** | 65 |
