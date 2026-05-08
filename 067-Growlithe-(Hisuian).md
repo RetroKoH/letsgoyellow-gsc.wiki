@@ -8,9 +8,9 @@ It is a variant of [Growlithe](067-Growlithe).
 None
 
 # Abilities
-* Intimidate
-* Flash Fire
-* Rock Head (_Hidden_)
+* [Intimidate](Intimidate)
+* [Flash Fire](Flash-Fire)
+* [Rock Head](Rock-Head) (_Hidden_)
 
 # Base Stats
 | BST: | 350 |
