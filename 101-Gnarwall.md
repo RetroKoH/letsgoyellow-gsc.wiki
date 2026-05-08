@@ -3,8 +3,7 @@
 It evolves from [Dewgong](100-Dewgong) when leveled up holding a special item. It is the final form of [Seel](099-Seel).
 
 # Changes
-- Snow Cloak replaces Thick Fat
-- New Ability Blubber replaces Ice Body
+Gnarwall is a new Pokémon designed exclusively for Let's Go Yellow.
 
 # Abilities
 * [Snow Cloak](Snow-Cloak)
