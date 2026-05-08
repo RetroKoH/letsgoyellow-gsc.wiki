@@ -3,9 +3,19 @@
 It evolves into [Cloyster](105-Cloyster) when exposed to a Water Stone.
 
 # Changes
-N/A.
+None
 
 # Abilities
-* Shell Armor
-* Skill Link
-* Overcoat (_Hidden_)
+* [Shell Armor](Shell-Armor)
+* [Skill Link](Skill-Link)
+* [Overcoat](Overcoat) (_Hidden_)
+
+# Base Stats
+| BST: | 305 |
+| :--- | :---: |
+| **HP:** | 30 |
+| **Attack:** | 65 |
+| **Defense:** | 100 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 25 |
+| **Speed:** | 40 |
