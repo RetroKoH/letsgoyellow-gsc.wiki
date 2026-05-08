@@ -1,6 +1,6 @@
 **Rapidash** is a dual-type Fire/Fairy [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Ponyta starting at level 36.
+It evolves from [Ponyta](087-Ponyta) starting at level 36.
 
 It has a Psychic-type variant: [Galarian Rapidash](088-Rapidash-(Galarian)).
 
