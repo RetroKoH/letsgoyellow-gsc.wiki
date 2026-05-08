@@ -11,3 +11,13 @@ None
 * [Quick Draw](Quick-Draw)
 * [Own Tempo](Own-Tempo)
 * [Regenerator](Regenerator) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 95 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 30 |
