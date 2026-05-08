@@ -8,3 +8,13 @@ None
 # Abilities
 * [Synchronize](Synchronize)
 * [Magic Bounce](Magic-Bounce) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 65 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 130 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 110 |
