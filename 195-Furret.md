@@ -3,7 +3,7 @@
 It evolves from [Sentret](194-Sentret) starting at level 15.
 
 # Changes
-🟢 Furret gains the Ability Tidy Up, replacing Frisk as its new Hidden Ability.
+🟢 Furret gains the Ability Tidy Up, replacing [Frisk](Frisk) as its new Hidden Ability.
 
 # Abilities
 * [Run Away](Run-Away)
