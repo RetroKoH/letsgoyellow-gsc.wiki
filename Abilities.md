@@ -78,6 +78,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Natural Cure](Natural-Cure)
 * [Neuroforce](Neuroforce)
 * [Neutralizing Gas](Neutralizing-Gas)
+* [Night Vision](Night-Vision)
 * [No Guard](No-Guard)
 * [Oblivious](Oblivious)
 * [Overcoat](Overcoat)
