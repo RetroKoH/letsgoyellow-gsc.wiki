@@ -9,3 +9,13 @@ It evolves from [Spinarak](200-Spinarak) starting at level 22.
 * [Swarm](Swarm)
 * [Insomnia](Insomnia)
 * [Sniper](Sniper) (_Hidden_)
+
+# Base Stats
+| BST: | 400 |
+| :--- | :---: |
+| **HP:** | 70 |
+| **Attack:** | 90 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 40 |
