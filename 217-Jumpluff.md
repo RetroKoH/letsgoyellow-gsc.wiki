@@ -1,9 +1,9 @@
-**Jumpluff** is an dual-type Grass/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Jumpluff** is a dual-type Grass/Flying [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Skiploom starting at level 27. It is the final form of Hoppip.
+It evolves from [Skiploom](216-Skiploom) starting at level 27. It is the final form of [Hoppip](215-Hoppip).
 
 # Changes
-- Leaf Guard is replaced with Wind Rider.
+- [Leaf Guard](Leaf-Guard) is replaced with Wind Rider.
 
 # Abilities
 * [Chlorophyll](Chlorophyll)
