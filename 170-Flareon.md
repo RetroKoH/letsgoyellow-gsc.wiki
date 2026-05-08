@@ -6,5 +6,5 @@ It evolves from Eevee when exposed to a Fire Stone. It is one of Eevee's final f
 None
 
 # Abilities
-* Flash Fire
-* Guts (_Hidden_)
+* [Flash Fire](Flash-Fire)
+* [Guts](Guts) (_Hidden_)
