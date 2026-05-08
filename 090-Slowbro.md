@@ -5,9 +5,9 @@ It evolves from Slowpoke starting at level 37. It is one of Slowpoke's final for
 It has a dual-type Poison/Psychic variant: [Galarian Slowbro](090-Slowbro-(Galarian)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Oblivious
-* Own Tempo
-* Regenerator (_Hidden_)
+* [Oblivious](Oblivious)
+* [Own Tempo](Own-Tempo)
+* [Regenerator](Regenerator) (_Hidden_)
