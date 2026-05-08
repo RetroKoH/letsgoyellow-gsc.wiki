@@ -1,11 +1,21 @@
 **Blissey** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Chansey when leveled up with high friendship. It is the final form of Happiny.
+It evolves from [Chansey](133-Chansey) when leveled up with high friendship. It is the final form of [Happiny](132-Happiny).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Natural Cure
-* Serene Grace
-* Healer (_Hidden_)
+* [Natural Cure](Natural-Cure)
+* [Serene Grace](Serene-Grace)
+* [Healer](Healer) (_Hidden_)
+
+# Base Stats
+| BST: | 540 |
+| :--- | :---: |
+| **HP:** | 255 |
+| **Attack:** | 10 |
+| **Defense:** | 10 |
+| **Sp. ATK:** | 75 |
+| **Sp. DEF:** | 135 |
+| **Speed:** | 55 |
