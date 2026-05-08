@@ -138,6 +138,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Tangled Feet](Tangled-Feet)
 * [Technician](Technician)
 * [Thick Fat](Thick-Fat)
+* [Tidy Up](Tidy-Up)
 * [Tinted Lens](Tinted-Lens)
 * [Tough Claws](Tough-Claws)
 * [Torrent](Torrent)
