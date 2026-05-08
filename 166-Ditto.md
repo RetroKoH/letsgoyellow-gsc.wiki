@@ -3,9 +3,19 @@
 It doesn't evolve into, or from, any known Pokémon.
 
 # Changes
-- It gains the Gooey Ability in place of Limber.
+- It gains the Gooey Ability in place of [Limber](Limber).
 - Ditto's exclusive items now take effect both before and after transforming.
 
 # Abilities
-* Gooey
-* Imposter (_Hidden_)
+* [Gooey](Gooey)
+* [Imposter](Imposter) (_Hidden_)
+
+# Base Stats
+| BST: | 288 |
+| :--- | :---: |
+| **HP:** | 48 |
+| **Attack:** | 48 |
+| **Defense:** | 48 |
+| **Sp. ATK:** | 48 |
+| **Sp. DEF:** | 48 |
+| **Speed:** | 48 |
