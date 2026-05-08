@@ -8,6 +8,6 @@ It is a variant of [Slowbro](090-Slowbro).
 None
 
 # Abilities
-* Quick Draw
-* Own Tempo
-* Regenerator (_Hidden_)
+* [Quick Draw](Quick-Draw)
+* [Own Tempo](Own-Tempo)
+* [Regenerator](Regenerator) (_Hidden_)
