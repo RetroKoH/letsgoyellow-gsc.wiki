@@ -8,6 +8,6 @@ It is a variant of [Muk](103-Muk).
 N/A
 
 # Abilities
-* Poison Touch
-* Gluttony
-* Power of Alchemy (_Hidden_)
+* [Poison Touch](Poison-Touch)
+* [Gluttony](Gluttony)
+* [Power of Alchemy](Power-of-Alchemy) (_Hidden_)
