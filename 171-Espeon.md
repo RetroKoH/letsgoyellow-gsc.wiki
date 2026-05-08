@@ -1,6 +1,9 @@
 **Espeon** is a Psychic-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Eevee when leveled up with high friendship during the day. It is one of Eevee's final forms, the others being Vaporeon, Jolteon, Flareon, Umbreon, Leafeon, Glaceon, and Sylveon.
+It evolves from Eevee when leveled up with high friendship during the day. It is one of Eevee's final forms, the others being [Vaporeon](168-Vaporeon), [Jolteon](169-Jolteon), [Flareon](170-Flareon), [Umbreon](172-Umbreon), [Leafeon](173-Leafeon), [Glaceon](174-Glaceon), and [Sylveon](175-Sylveon).
+
+# Changes
+None
 
 # Abilities
 * Synchronize
