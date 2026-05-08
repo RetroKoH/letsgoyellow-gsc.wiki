@@ -8,9 +8,9 @@ It is a variant of [Graveler](085-Graveler).
 None
 
 # Abilities
-* Magnet Pull
-* Sturdy
-* Galvanize (_Hidden_)
+* [Magnet Pull](Magnet-Pull)
+* [Sturdy](Sturdy)
+* [Galvanize](Galvanize) (_Hidden_)
 
 # Base Stats
 | BST: | 390 |
