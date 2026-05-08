@@ -5,12 +5,12 @@ It evolves from [Meowth](059-Meowth) starting at level 28.
 It has a Dark-type variant: [Alolan Persian](060-Persian-(Alolan)).
 
 # Changes
-- Persian now has Super Luck as a Hidden Ability, replacing Unnerve.
+- Persian now has Super Luck as a Hidden Ability, replacing [Unnerve](Unnerve).
 
 # Abilities
-* Limber
-* Technician
-* Super Luck (_Hidden_)
+* [Limber](Limber)
+* [Technician](Technician)
+* [Super Luck](Super-Luck) (_Hidden_)
 
 # Base Stats
 | BST: | 440 |
