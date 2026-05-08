@@ -1,11 +1,21 @@
 **Porygon2** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Porygon when exposed to an Upgrade and evolves into Porygon-Z when exposed to a Dubious Disc.
+It evolves from [Porygon](176-Porygon) when exposed to an Upgrade and evolves into [Porygon-Z](178-Porygon_Z) when exposed to a Dubious Disc.
 
 # Changes
 Removed trade requirement for evolutions.
 
 # Abilities
-* Trace
-* Download
-* Analytic (_Hidden_)
+* [Trace](Trace)
+* [Download](Download)
+* [Analytic](Analytic) (_Hidden_)
+
+# Base Stats
+| BST: | 515 |
+| :--- | :---: |
+| **HP:** | 85 |
+| **Attack:** | 80 |
+| **Defense:** | 90 |
+| **Sp. ATK:** | 105 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 60 |
