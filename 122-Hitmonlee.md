@@ -3,11 +3,20 @@
 It evolves from Tyrogue starting at level 20 when Tyrogue's Attack is higher than its Defense. It is one of Tyrogue's final forms, the others being [Hitmonchan](123-Hitmonchan) and [Hitmontop](124-Hitmontop).
 
 # Changes
-N/A
+- A stat rework is in the works
+- Consider Scrappy as a unified Hidden Ability across all 4 forms.
 
 # Abilities
-* Limber
-* Reckless
-* Unburden (_Hidden_)
+* [Limber](Limber)
+* [Reckless](Reckless)
+* [Unburden](Unburden) (_Hidden_)
 
-Consider Scrappy as a unified Hidden Ability across all 4 forms.
+# Base Stats
+| BST: | 455 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 120 |
+| **Defense:** | 53 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 110 |
+| **Speed:** | 87 |
