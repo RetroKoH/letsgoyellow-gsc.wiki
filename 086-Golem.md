@@ -1,6 +1,6 @@
 **Golem** is a dual-type Rock/Ground [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Graveler when traded or when leveled up while holding a Linking Cord. It is the final form of Geodude.
+It evolves from [Graveler](085-Graveler) when traded or when leveled up while holding a Linking Cord. It is the final form of [Geodude](084-Geodude).
 
 It has a dual-type Rock/Electric variant: [Alolan Golem](086-Golem-(Alolan)).
 
