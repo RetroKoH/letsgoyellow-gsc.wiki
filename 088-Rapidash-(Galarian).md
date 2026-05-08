@@ -8,6 +8,6 @@ It is a variant of [Rapidash](088-Rapidash).
 - Evolution level bumped down to 36.
 
 # Abilities
-* Run Away
-* Pastel Veil
-* Anticipation (_Hidden_)
+* [Run Away](Run-Away)
+* [Pastel Veil](Pastel-Veil)
+* [Anticipation](Anticipation) (_Hidden_)
