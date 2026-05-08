@@ -5,9 +5,19 @@ It doesn't evolve into, or from, any known Pokémon.
 It has a Fighting-type variant: [Galarian Farfetch'd](095-Farfetch'd-(Galarian)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Keen Eye
-* Inner Focus
-* Defiant (_Hidden_)
+* [Keen Eye](Keen-Eye)
+* [Inner Focus](Inner-Focus)
+* [Defiant](Defiant) (_Hidden_)
+
+# Base Stats
+| BST: | 377 |
+| :--- | :---: |
+| **HP:** | 52 |
+| **Attack:** | 90 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 58 |
+| **Sp. DEF:** | 62 |
+| **Speed:** | 60 |
