@@ -5,9 +5,19 @@ It evolves from Graveler when traded or when leveled up while holding a Linking 
 It has a dual-type Rock/Electric variant: [Alolan Golem](086-Golem-(Alolan)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Rock Head
-* Sturdy
-* Sand Veil (_Hidden_)
+* [Rock Head](Rock-Head)
+* [Sturdy](Sturdy)
+* [Sand Veil](Sand-Veil) (_Hidden_)
+
+# Base Stats
+| BST: | 495 |
+| :--- | :---: |
+| **HP:** | 80 |
+| **Attack:** | 120 |
+| **Defense:** | 130 |
+| **Sp. ATK:** | 55 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 45 |
