@@ -1,11 +1,21 @@
 **Tangrowth** is a Grass-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Tangela when leveled up while knowing Ancient Power.
+It evolves from [Tangela](135-Tangela) when leveled up while knowing [Ancient Power](Ancient-Power).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Chlorophyll
-* Leaf Guard
-* Regenerator (_Hidden_)
+* [Chlorophyll](Chlorophyll)
+* [Leaf Guard](Leaf-Guard)
+* [Regenerator](Regenerator) (_Hidden_)
+
+# Base Stats
+| BST: | 535 |
+| :--- | :---: |
+| **HP:** | 100 |
+| **Attack:** | 100 |
+| **Defense:** | 125 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 50 |
