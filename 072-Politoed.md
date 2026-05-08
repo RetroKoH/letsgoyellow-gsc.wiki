@@ -3,9 +3,9 @@
 It evolves from Poliwhirl when leveled up while holding a King's Rock. It is one of Poliwag's final forms, the other being Poliwrath.
 
 # Changes
-N/A.
+None
 
 # Abilities
-* Water Absorb
-* Damp
-* Drizzle (_Hidden_)
+* [Water Absorb](Water-Absorb)
+* [Damp](Damp)
+* [Drizzle](Drizzle) (_Hidden_)
