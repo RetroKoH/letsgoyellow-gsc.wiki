@@ -11,3 +11,13 @@ None
 * [Sand Veil](Sand-Veil)
 * [Tangling Hair](Tangling-Hair)
 * [Sand Force](Sand-Force) (_Hidden_)
+
+# Base Stats
+| BST: | 265 |
+| :--- | :---: |
+| **HP:** | 10 |
+| **Attack:** | 55 |
+| **Defense:** | 30 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 45 |
+| **Speed:** | 90 |
