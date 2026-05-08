@@ -6,6 +6,16 @@ It evolves from Mankey starting at level 28 and evolves into Annihilape when lev
 N/A  
 
 # Abilities
-* Vital Spirit
-* Anger Point
-* Defiant (_Hidden_)
+* [Vital Spirit](Vital-Spirit)
+* [Anger Point](Anger-Point)
+* [Defiant](Defiant) (_Hidden_)
+
+# Base Stats
+| BST: | 455 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 105 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 95 |
