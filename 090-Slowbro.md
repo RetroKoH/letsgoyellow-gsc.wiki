@@ -11,3 +11,13 @@ None
 * [Oblivious](Oblivious)
 * [Own Tempo](Own-Tempo)
 * [Regenerator](Regenerator) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 75 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 30 |
