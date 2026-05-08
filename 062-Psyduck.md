@@ -3,9 +3,19 @@
 It evolves into Golduck starting at level 33.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Damp
-* Cloud Nine
-* Swift Swim
+* [Damp](Damp)
+* [Cloud Nine](Cloud-Nine)
+* [Swift Swim](Swift-Swim)
+
+# Base Stats
+| BST: | 320 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 52 |
+| **Defense:** | 48 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 55 |
