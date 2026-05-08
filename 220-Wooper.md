@@ -5,9 +5,9 @@ It evolves into [Quagsire](221-Quagsire) starting at level 20.
 It has a dual-type Ground/Poison variant: [Paldean Wooper](220-Wooper-(Paldean)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Damp
-* Water Absorb
-* Unaware (_Hidden_)
+* [Damp](Damp)
+* [Water Absorb](Water-Absorb)
+* [Unaware](Unaware) (_Hidden_)
