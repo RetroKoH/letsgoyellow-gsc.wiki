@@ -136,7 +136,7 @@ Here is a list of all 255 Pokemon included in Let's Go Yellow, sorted in Expande
 1. [Blissey](134-Blissey)
 1. [Tangela](135-Tangela)
 1. [Tangrowth](136-Tangrowth)
-1. [Kangaskhan](137-Kangaskhan) ([Strong Bond](137-Kangaskhan-Bonded))
+1. [Kangaskhan](137-Kangaskhan) ([Strong Bond](137-Kangaskhan-(Bonded)))
 1. [Horsea](138-Horsea)
 1. [Seadra](139-Seadra)
 1. [Kingdra](140-Kingdra)
