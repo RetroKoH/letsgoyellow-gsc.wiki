@@ -10,5 +10,15 @@ N/A.
 # Abilities
 * [Competitive](Competitive)
 
+# Base Stats
+| BST: | 580 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 85 |
+| **Defense:** | 85 |
+| **Sp. ATK:** | 125 |
+| **Sp. DEF:** | 100 |
+| **Speed:** | 95 |
+
 # How to Obtain
 Galarian Articuno is found roaming after you show Articuno to Bill during the post-game.
