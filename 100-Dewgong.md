@@ -4,10 +4,10 @@ It evolves into [Seel](099-Seel) starting at level 34 and evolves into Gnarwall 
 
 # Changes
 🟢 Dewgong gains a new final form in Gnarwall. This allows Dewgong to use Eviolite.  
-🟢 Snow Cloak replaces Thick Fat.  
-🟢 New Ability Blubber replaces Ice Body.  
+🟢 Snow Cloak replaces [Thick Fat](Thick-Fat).  
+🟢 New Ability Blubber replaces [Ice Body](Ice-Body).  
 
 # Abilities
-* Snow Cloak
-* Hydration
-* Blubber (_Hidden_)
+* [Snow Cloak](Snow-Cloak)
+* [Hydration](Hydration)
+* [Blubber](Blubber) (_Hidden_)
