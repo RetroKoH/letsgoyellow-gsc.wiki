@@ -1,6 +1,6 @@
 **Hitmonchan** is a Fighting-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Tyrogue starting at level 20 when Tyrogue's Defense is higher than its Attack. It is one of Tyrogue's final forms, the others being [Hitmonlee](122-Hitmonlee) and [Hitmontop](124-Hitmontop).
+It evolves from [Tyrogue](121-Tyrogue) starting at level 20 when Tyrogue's Defense is higher than its Attack. It is one of Tyrogue's final forms, the others being [Hitmonlee](122-Hitmonlee) and [Hitmontop](124-Hitmontop).
 
 # Changes
 - A stat rework is in the works
