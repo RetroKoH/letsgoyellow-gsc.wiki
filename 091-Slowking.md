@@ -5,9 +5,9 @@ It evolves from Slowpoke when leveled up while holding a King's Rock. It is one 
 It has a dual-type Poison/Psychic variant: [Galarian Slowking](091-Slowking-(Galarian)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Oblivious
-* Own Tempo
-* Regenerator (_Hidden_)
+* [Oblivious](Oblivious)
+* [Own Tempo](Own-Tempo)
+* [Regenerator](Regenerator) (_Hidden_)
