@@ -8,3 +8,13 @@ None
 # Abilities
 * [Leaf Guard](Leaf-Guard)
 * [Chlorophyll](Chlorophyll) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 110 |
+| **Defense:** | 130 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 95 |
