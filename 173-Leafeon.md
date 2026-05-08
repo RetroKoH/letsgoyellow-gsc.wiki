@@ -6,5 +6,5 @@ It evolves from Eevee when exposed to a Leaf Stone. It is one of Eevee's final f
 None
 
 # Abilities
-* Leaf Guard
-* Chlorophyll (_Hidden_)
+* [Leaf Guard](Leaf-Guard)
+* [Chlorophyll](Chlorophyll) (_Hidden_)
