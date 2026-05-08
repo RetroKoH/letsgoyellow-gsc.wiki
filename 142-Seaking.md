@@ -1,4 +1,4 @@
-**Seaking** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Seaking** is a dual-type Water/Normal [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves from [Goldeen](141-Goldeen) starting at level 33.
 
