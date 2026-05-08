@@ -3,8 +3,18 @@
 It evolves from [Dragonair](190-Dragonair) starting at level 55. It is the final form of [Dratini](189-Dratini).
 
 # Changes
-N/A
+None
 
 # Abilities
 * [Inner Focus](Inner-Focus)
 * [Multiscale](Multiscale) (_Hidden_)
+
+# Base Stats
+| BST: | 600 |
+| :--- | :---: |
+| **HP:** | 91 |
+| **Attack:** | 134 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 100 |
+| **Speed:** | 80 |
