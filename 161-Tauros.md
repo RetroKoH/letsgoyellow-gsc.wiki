@@ -5,7 +5,7 @@ It doesn't evolve into, or from, any known Pokémon.
 It has three Fighting-type variants: [Paldean Tauros](161-Tauros-(Paldean)).
 
 # Changes
-- Tauros has a new exclusive move: Stampede.
+- Tauros has a new exclusive move: [Stampede](Stampede).
 
 # Abilities
 * [Intimidate](Intimidate)
