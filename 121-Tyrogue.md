@@ -6,11 +6,19 @@ It evolves into one of three different Pokémon starting at level 20:
 * **[Hitmontop](124-Hitmontop)**: if its Attack and Defense stats are equal.
 
 # Changes
-N/A
+- Consider Scrappy as a shared Hidden Ability across all forms.
 
 # Abilities
-* Guts
-* Steadfast
-* Vital Spirit (_Hidden_)
+* [Guts](Guts)
+* [Steadfast](Steadfast)
+* [Vital Spirit](Vital-Spirit) (_Hidden_)
 
-Consider Scrappy as a unified Hidden Ability across all 4 forms.
+# Base Stats
+| BST: | 210 |
+| :--- | :---: |
+| **HP:** | 35 |
+| **Attack:** | 35 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 35 |
+| **Speed:** | 35 |
