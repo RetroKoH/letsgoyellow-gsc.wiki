@@ -1,6 +1,9 @@
 **Sylveon** is a Fairy-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Eevee when leveled up while knowing a Fairy-type move and holding a Pink Bow. It is one of Eevee's final forms, the others being Vaporeon, Jolteon, Flareon, Espeon, Umbreon, Leafeon, and Glaceon.
+It evolves from Eevee when leveled up while knowing a Fairy-type move and holding a Pink Bow. It is one of Eevee's final forms, the others being [Vaporeon](168-Vaporeon), [Jolteon](169-Jolteon), [Flareon](170-Flareon), [Espeon](171-Espeon), [Umbreon](172-Umbreon), [Leafeon](173-Leafeon), and [Glaceon](174-Glaceon).
+
+# Changes
+None
 
 # Abilities
 * Cute Charm
