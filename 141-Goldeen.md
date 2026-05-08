@@ -1,4 +1,4 @@
-**Goldeen** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Goldeen** is a dual-type Water/Normal [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into [Seaking](142-Seaking) starting at level 33.
 
