@@ -11,3 +11,13 @@ It evolves from [Seel](099-Seel) starting at level 34 and evolves into [Gnarwall
 * [Snow Cloak](Snow-Cloak)
 * [Hydration](Hydration)
 * [Blubber](Blubber) (_Hidden_)
+
+# Base Stats
+| BST: | 475 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 70 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 70 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 70 |
