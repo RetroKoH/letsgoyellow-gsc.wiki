@@ -6,6 +6,6 @@ It evolves from Galarian Meowth starting at level 28.
 N/A
 
 # Abilities
-* Battle Armor
-* Tough Claws
-* Steely Spirit (_Hidden_)
+* [Battle Armor](Battle-Armor)
+* [Tough Claws](Tough-Claws)
+* [Steely Spirit](Steely-Spirit) (_Hidden_)
