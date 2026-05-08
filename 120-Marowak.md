@@ -2,6 +2,8 @@
 
 It evolves from [Cubone](119-Cubone) starting at level 28.
 
+It has a dual-type Fire/Ghost variant: [Alolan Marowak](120-Marowak-(Alolan)).
+
 # Changes
 None
 
