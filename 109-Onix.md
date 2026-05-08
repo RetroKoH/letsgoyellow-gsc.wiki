@@ -3,7 +3,7 @@
 It evolves into [Steelix](110-Steelix) when leveled up while holding a Metal Coat.
 
 # Changes
-- Its stats have been reworked to make it play more like a glass cannon.
+- Its base stats have been reworked to make it play more like a glass cannon.
 - Sand Rush replaced [Rock Head](Rock-Head) as its First Ability.
 
 # Abilities
@@ -20,3 +20,5 @@ It evolves into [Steelix](110-Steelix) when leveled up while holding a Metal Coa
 | **Sp. ATK:** | 30 | |
 | **Sp. DEF:** | 45 | |
 | **Speed:** | 90 | (+20) |
+
+_Changes to base stats are noted in the right column._
