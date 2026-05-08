@@ -8,3 +8,13 @@ None
 # Abilities
 * [Synchronize](Synchronize)
 * [Inner Focus](Inner-Focus) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 65 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 130 |
+| **Speed:** | 65 |
