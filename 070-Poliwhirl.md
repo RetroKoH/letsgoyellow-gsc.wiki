@@ -6,6 +6,6 @@ It evolves from Poliwag starting at level 25 and evolves into either Poliwrath w
 - Changed the Politoed evolution method to remove the trade requirement.
 
 # Abilities
-* Water Absorb
-* Damp
-* Swift Swim (_Hidden_)
+* [Water Absorb](Water-Absorb)
+* [Damp](Damp)
+* [Swift Swim](Swift-Swim) (_Hidden_)
