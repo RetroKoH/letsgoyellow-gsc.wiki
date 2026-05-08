@@ -8,3 +8,13 @@ None
 # Abilities
 * [Snow Cloak](Snow-Cloak)
 * [Ice Body](Ice-Body) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 60 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 130 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 65 |
