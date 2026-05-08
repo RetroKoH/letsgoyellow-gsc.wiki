@@ -11,3 +11,13 @@ It is a variant of [Rapidash](088-Rapidash).
 * [Run Away](Run-Away)
 * [Pastel Veil](Pastel-Veil)
 * [Anticipation](Anticipation) (_Hidden_)
+
+# Base Stats
+| BST: | 500 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 100 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 80 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 105 |
