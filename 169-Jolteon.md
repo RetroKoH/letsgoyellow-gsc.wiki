@@ -8,3 +8,13 @@ None
 # Abilities
 * [Volt Absorb](Volt-Absorb)
 * [Quick Feet](Quick-Feet) (_Hidden_)
+
+# Base Stats
+| BST: | 525 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 65 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 130 |
