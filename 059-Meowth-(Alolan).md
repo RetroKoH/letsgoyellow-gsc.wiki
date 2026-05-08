@@ -8,6 +8,16 @@ It is a variant of [Meowth](059-Meowth).
 - Its evolution method has been changed, to make it more consistent with its variants.
 
 # Abilities
-* Pickup
-* Technician
-* Rattled (_Hidden_)
+* [Pickup](Pickup)
+* [Technician](Technician)
+* [Rattled](Rattled) (_Hidden_)
+
+# Base Stats
+| BST: | 290 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 35 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 90 |
