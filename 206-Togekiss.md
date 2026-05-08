@@ -2,7 +2,20 @@
 
 It evolves from [Togetic](205-Togetic) when exposed to a Shiny Stone. It is the final form of [Togepi](204-Togepi).
 
+# Changes
+None
+
 # Abilities
 * [Hustle](Hustle)
 * [Serene Grace](Serene-Grace)
 * [Super Luck](Super-Luck) (_Hidden_)
+
+# Base Stats
+| BST: | 545 |
+| :--- | :---: |
+| **HP:** | 85 |
+| **Attack:** | 50 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 120 |
+| **Sp. DEF:** | 115 |
+| **Speed:** | 80 |
