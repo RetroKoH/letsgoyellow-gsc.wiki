@@ -6,5 +6,5 @@ It evolves from Eevee when leveled up while knowing a Fairy-type move and holdin
 None
 
 # Abilities
-* Cute Charm
-* Pixilate (_Hidden_)
+* [Cute Charm](Cute-Charm)
+* [Pixilate](Pixilate) (_Hidden_)
