@@ -7,7 +7,7 @@ It evolves from [Rhydon](130-Rhydon) when leveled up while holding a Protector. 
 
 # Abilities
 * [Lightning Rod](Lightning-Rod)
-* [Rock Head](Rock-Head)
+* [Solid Rock](Solid-Rock)
 * [Reckless](Reckless) (_Hidden_)
 
 # Base Stats
