@@ -6,5 +6,15 @@ It evolves from Weepinbell when exposed to a Leaf Stone. It is the final form of
 - Gluttony has been replaced with a new Hidden Ability, Potent Acid.
 
 # Abilities
-* Chlorophyll
-* Potent Acid (_Hidden_)
+* [Chlorophyll](Chlorophyll)
+* [Potent Acid](Potent-Acid) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 80 |
+| **Attack:** | 105 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 70 |
