@@ -1,11 +1,21 @@
 **Tangela** is a Grass-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Tangrowth when leveled up while knowing Ancient Power.
+It evolves into [Tangrowth](136-Tangrowth) when leveled up while knowing Ancient Power.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Chlorophyll
-* Leaf Guard
-* Regenerator (_Hidden_)
+* [Chlorophyll](Chlorophyll)
+* [Leaf Guard](Leaf-Guard)
+* [Regenerator](Regenerator) (_Hidden_)
+
+# Base Stats
+| BST: | 435 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 55 |
+| **Defense:** | 115 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 60 |
