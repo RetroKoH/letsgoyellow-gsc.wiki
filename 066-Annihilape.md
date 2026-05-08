@@ -3,9 +3,19 @@
 It evolves from Primeape when leveled up while knowing Rage Fist. It is the final form of Mankey.
 
 # Changes
-N/A  
+None
 
 # Abilities
-* Vital Spirit
-* Inner Focus
-* Defiant (_Hidden_)
+* [Vital Spirit](Vital-Spirit)
+* [Inner Focus](Inner-Focus)
+* [Defiant](Defiant) (_Hidden_)
+
+# Base Stats
+| BST: | 535 |
+| :--- | :---: |
+| **HP:** | 110 |
+| **Attack:** | 115 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 90 |
+| **Speed:** | 90 |
