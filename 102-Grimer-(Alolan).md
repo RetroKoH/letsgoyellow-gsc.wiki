@@ -5,9 +5,19 @@ It evolves into Alolan Muk starting at level 38.
 It is a variant of [Grimer](102-Grimer).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Poison Touch
-* Gluttony
-* Power of Alchemy (_Hidden_)
+* [Poison Touch](Poison-Touch)
+* [Gluttony](Gluttony)
+* [Power of Alchemy](Power-of-Alchemy) (_Hidden_)
+
+# Base Stats
+| BST: | 325 |
+| :--- | :---: |
+| **HP:** | 80 |
+| **Attack:** | 80 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 25 |
