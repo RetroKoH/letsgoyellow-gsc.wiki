@@ -1,6 +1,6 @@
 **Snorlax** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Munchlax when leveled up with high friendship.
+It evolves from [Munchlax](184-Munchlax) when leveled up with high friendship.
 
 # Changes
 None
