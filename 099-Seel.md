@@ -11,3 +11,13 @@ It evolves into [Dewgong](100-Dewgong) starting at level 34, which evolves into 
 * [Snow Cloak](Snow-Cloak)
 * [Hydration](Hydration)
 * [Blubber](Blubber) (_Hidden_)
+
+# Base Stats
+| BST: | 320 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 45 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 45 |
