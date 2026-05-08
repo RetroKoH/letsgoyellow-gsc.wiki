@@ -10,5 +10,15 @@ It evolves into [Noctowl](197-Noctowl) starting at level 20.
 * [Keen Eye](Keen-Eye)
 * [Tinted Lens](Tinted-Lens) (_Hidden_)
 
+# Base Stats
+| BST: | 262 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 30 |
+| **Defense:** | 30 |
+| **Sp. ATK:** | 36 |
+| **Sp. DEF:** | 56 |
+| **Speed:** | 50 |
+
 # How to Obtain
 Hoothoot is a rare encounter in Viridian Forest, found in hidden Headbutt trees. They start to appear after the player defeats the Elite Four and becomes Champion.
