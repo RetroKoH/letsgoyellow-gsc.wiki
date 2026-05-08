@@ -5,9 +5,19 @@ It evolves into Graveler starting at level 25, which evolves into Golem when tra
 It has a dual-type Rock/Electric variant: [Alolan Geodude](084-Geodude-(Alolan)).
 
 # Changes
-N/A
+None
 
 # Abilities
-* Rock Head
-* Sturdy
-* Sand Veil (_Hidden_)
+* [Rock Head](Rock-Head)
+* [Sturdy](Sturdy)
+* [Sand Veil](Sand-Veil) (_Hidden_)
+
+# Base Stats
+| BST: | 300 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 80 |
+| **Defense:** | 100 |
+| **Sp. ATK:** | 30 |
+| **Sp. DEF:** | 30 |
+| **Speed:** | 20 |
