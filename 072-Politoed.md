@@ -1,4 +1,4 @@
-**Politoed** is a dual-type Water/Fighting [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Politoed** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves from [Poliwhirl](070-Poliwhirl) when leveled up while holding a King's Rock. It is one of [Poliwag](069-Poliwag)'s final forms, the other being [Poliwrath](071-Poliwrath).
 
