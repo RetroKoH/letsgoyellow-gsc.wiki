@@ -7,11 +7,21 @@ It has a Psychic-type variant: [Galarian Rapidash](088-Rapidash-(Galarian)).
 # Changes
 - Evolution level bumped down to 36.
 - It gains Fairy as a secondary type.
-- Its former first Ability, Run Away, has been replaced with Reckless.
-- Its former Hidden Ability, Flame Body, now replaces Flash Fire as its second Ability.
+- Its former first Ability, [Run Away](Run-Away), has been replaced with Reckless.
+- Its former Hidden Ability, Flame Body, now replaces [Flash Fire](Flash-Fire) as its second Ability.
 - It gains Speed Boost as a new Hidden Ability.
 
 # Abilities
-* Reckless
-* Flame Body
-* Speed Boost (_Hidden_)
+* [Reckless](Reckless)
+* [Flame Body](Flame-Body)
+* [Speed Boost](Speed-Boost) (_Hidden_)
+
+# Base Stats
+| BST: | 500 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 100 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 80 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 105 |
