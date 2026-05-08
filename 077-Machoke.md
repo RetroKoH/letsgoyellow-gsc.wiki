@@ -1,6 +1,6 @@
 **Machoke** is a Fighting-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Machop starting at level 28 and evolves into Machamp when traded or when leveled up while holding a Linking Cord.
+It evolves from [Machop](076-Machop) starting at level 28 and evolves into [Machamp](078-Machamp) when traded or when leveled up while holding a Linking Cord.
 
 # Changes
 None
