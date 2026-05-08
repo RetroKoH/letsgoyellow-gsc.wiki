@@ -2,10 +2,23 @@
 
 It evolves from [Togepi](204-Togepi) when leveled up with high friendship and evolves into [Togekiss](206-Togekiss) when exposed to a Shiny Stone.
 
+# Changes
+None
+
 # Abilities
 * [Hustle](Hustle)
 * [Serene Grace](Serene-Grace)
 * [Super Luck](Super-Luck) (_Hidden_)
+
+# Base Stats
+| BST: | 405 |
+| :--- | :---: |
+| **HP:** | 55 |
+| **Attack:** | 40 |
+| **Defense:** | 85 |
+| **Sp. ATK:** | 80 |
+| **Sp. DEF:** | 105 |
+| **Speed:** | 40 |
 
 # How to Obtain
 Togetic can be found in the Safari Zone during the post-game.
