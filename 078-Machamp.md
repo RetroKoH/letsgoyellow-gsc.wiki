@@ -1,6 +1,6 @@
 **Machamp** is a Fighting-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Machoke when traded or when leveled up while holding a Linking Cord. It is the final form of Machop.
+It evolves from [Machoke](077-Machoke) when traded or when leveled up while holding a Linking Cord. It is the final form of [Machop](076-Machop).
 
 # Changes
 None
