@@ -1,11 +1,21 @@
 **Lickilicky** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Lickitung when leveled up while knowing Rollout.
+It evolves from [Lickitung](125-Lickitung) when leveled up while knowing Rollout.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Own Tempo
-* Oblivious
-* Cloud Nine (_Hidden_)
+* [Own Tempo](Own-Tempo)
+* [Oblivious](Oblivious)
+* [Cloud Nine](Cloud-Nine) (_Hidden_)
+
+# Base Stats
+| BST: | 515 |
+| :--- | :---: |
+| **HP:** | 110 |
+| **Attack:** | 85 |
+| **Defense:** | 95 |
+| **Sp. ATK:** | 80 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 50 |
