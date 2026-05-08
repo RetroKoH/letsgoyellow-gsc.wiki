@@ -6,5 +6,5 @@ It evolves from Eevee when exposed to a Thunder Stone. It is one of Eevee's fina
 None
 
 # Abilities
-* Volt Absorb
-* Quick Feet (_Hidden_)
+* [Volt Absorb](Volt-Absorb)
+* [Quick Feet](Quick-Feet) (_Hidden_)
