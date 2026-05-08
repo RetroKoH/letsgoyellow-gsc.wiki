@@ -1,11 +1,21 @@
 **Chansey** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Happiny when leveled up during the day while holding an Oval Stone and evolves into Blissey when leveled up with high friendship.
+It evolves from [Happiny](132-Happiny) when leveled up during the day while holding an Oval Stone and evolves into [Blissey](134-Blissey) when leveled up with high friendship.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Natural Cure
-* Serene Grace
-* Healer (_Hidden_)
+* [Natural Cure](Natural-Cure)
+* [Serene Grace](Serene-Grace)
+* [Healer](Healer) (_Hidden_)
+
+# Base Stats
+| BST: | 450 |
+| :--- | :---: |
+| **HP:** | 250 |
+| **Attack:** | 5 |
+| **Defense:** | 5 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 105 |
+| **Speed:** | 50 |
