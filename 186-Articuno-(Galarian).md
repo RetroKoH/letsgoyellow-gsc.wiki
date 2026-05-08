@@ -5,7 +5,7 @@ It doesn't evolve into, or from, any known Pokémon.
 It is a regional variant of [Articuno](186-Articuno).
 
 # Changes
-N/A.
+None
 
 # Abilities
 * [Competitive](Competitive)
