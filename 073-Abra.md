@@ -1,11 +1,21 @@
 **Abra** is a Psychic-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Kadabra starting at level 16, which evolves into Alakazam when traded or when leveled up while holding a Linking Cord.
+It evolves into [Kadabra](074-Kadabra) starting at level 16, which evolves into [Alakazam](075-Alakazam) when traded or when leveled up while holding a Linking Cord.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Synchronize
-* Inner Focus
-* Magic Guard (_Hidden_)
+* [Synchronize](Synchronize)
+* [Inner Focus](Inner-Focus)
+* [Magic Guard](Magic-Guard) (_Hidden_)
+
+# Base Stats
+| BST: | 310 |
+| :--- | :---: |
+| **HP:** | 25 |
+| **Attack:** | 20 |
+| **Defense:** | 15 |
+| **Sp. ATK:** | 105 |
+| **Sp. DEF:** | 55 |
+| **Speed:** | 90 |
