@@ -3,9 +3,19 @@
 It evolves from Munchlax when leveled up with high friendship.
 
 # Changes
-N/A
+None
 
 # Abilities
-* Immunity
-* Thick Fat
-* Gluttony (_Hidden_)
+* [Immunity](Immunity)
+* [Thick Fat](Thick-Fat)
+* [Gluttony](Gluttony) (_Hidden_)
+
+# Base Stats
+| BST: | 540 |
+| :--- | :---: |
+| **HP:** | 160 |
+| **Attack:** | 110 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 110 |
+| **Speed:** | 30 |
