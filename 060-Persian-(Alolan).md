@@ -11,3 +11,13 @@ It is a variant of [Persian](060-Persian).
 * [Fur Coat](Fur-Coat)
 * [Technician](Technician)
 * [Rattled](Rattled) (_Hidden_)
+
+# Base Stats
+| BST: | 440 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 60 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 75 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 115 |
