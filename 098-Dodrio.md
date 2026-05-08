@@ -3,9 +3,19 @@
 It evolves from [Doduo](097-Doduo) starting at level 31.
 
 # Changes
-- The Run Away Ability has been replaced with Reckless.
+- The [Run Away](Run-Away) Ability has been replaced with Reckless.
 
 # Abilities
-* Reckless
-* Early Bird
-* Tangled Feet (_Hidden_)
+* [Reckless](Reckless)
+* [Early Bird](Early-Bird)
+* [Tangled Feet](Tangled-Feet) (_Hidden_)
+
+# Base Stats
+| BST: | 460 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 110 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 60 |
+| **Speed:** | 100 |
