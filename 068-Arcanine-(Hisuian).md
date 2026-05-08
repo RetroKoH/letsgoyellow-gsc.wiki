@@ -8,6 +8,16 @@ It is a variant of [Arcanine](068-Arcanine).
 N/A.
 
 # Abilities
-* Intimidate
-* Flash Fire
-* Rock Head (_Hidden_)
+* [Intimidate](Intimidate)
+* [Flash Fire](Flash-Fire)
+* [Rock Head](Rock-Head) (_Hidden_)
+
+# Base Stats
+| BST: | 555 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 115 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 95 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 90 |
