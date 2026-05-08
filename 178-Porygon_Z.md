@@ -1,6 +1,6 @@
 **Porygon-Z** is a Normal-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves from Porygon2 when exposed to a Dubious Disc. It is the final form of Porygon.
+It evolves from [Porygon2](177-Porygon2) when exposed to a Dubious Disc. It is the final form of [Porygon](176-Porygon).
 
 # Changes
 Removed trade requirement for evolutions.
