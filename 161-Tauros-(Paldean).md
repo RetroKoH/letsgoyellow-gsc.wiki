@@ -10,6 +10,16 @@ They do not evolve into, or from, any known Pokémon.
 They are variants of [Tauros](161-Tauros).
 
 # Abilities
-* Intimidate
-* Anger Point
-* Cud Chew (_Hidden_)
+* [Intimidate](Intimidate)
+* [Anger Point](Anger-Point)
+* [Cud Chew](Cud-Chew) (_Hidden_)
+
+# Base Stats
+| BST: | 490 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 110 |
+| **Defense:** | 105 |
+| **Sp. ATK:** | 30 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 100 |
