@@ -6,9 +6,9 @@ It evolves from [Kadabra](074-Kadabra) when traded or when leveled up while hold
 None
 
 # Abilities
-* Synchronize
-* Inner Focus
-* Magic Guard (_Hidden_)
+* [Synchronize](Synchronize)
+* [Inner Focus](Inner-Focus)
+* [Magic Guard](Magic-Guard) (_Hidden_)
 
 # Base Stats
 | BST: | 500 |
