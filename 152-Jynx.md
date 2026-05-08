@@ -6,6 +6,16 @@ It evolves from Smoochum starting at level 30 and evolves into Hijynx when level
 🟢 Jynx gains a new final form in Hijynx. This allows Jynx to use Eviolite.
 
 # Abilities
-* Oblivious
-* Forewarn
+* [Oblivious](Oblivious)
+* [Forewarn](Forewarn)
 * Dry Skin (_Hidden_)
+
+# Base Stats
+| BST: | 455 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 50 |
+| **Defense:** | 35 |
+| **Sp. ATK:** | 115 |
+| **Sp. DEF:** | 95 |
+| **Speed:** | 95 |
