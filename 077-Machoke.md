@@ -11,11 +11,11 @@ None
 * [Steadfast](Steadfast) (_Hidden_)
 
 # Base Stats
-| BST: | 305 |
+| BST: | 405 |
 | :--- | :---: |
-| **HP:** | 70 |
-| **Attack:** | 80 |
-| **Defense:** | 50 |
-| **Sp. ATK:** | 35 |
-| **Sp. DEF:** | 35 |
-| **Speed:** | 35 |
+| **HP:** | 80 |
+| **Attack:** | 100 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 60 |
+| **Speed:** | 45 |
