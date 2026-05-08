@@ -2,7 +2,7 @@
 
 It evolves into [Electrode](116-Electrode) starting at level 30.
 
-It has a dual-type Electric/Grass variant: [Hisuian Voltorb](116-Electrode-(Hisuian)).
+It has a dual-type Electric/Grass variant: [Hisuian Voltorb](115-Voltorb-(Hisuian)).
 
 # Changes
 None
