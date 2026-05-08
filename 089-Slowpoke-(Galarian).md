@@ -8,6 +8,16 @@ It is a variant of [Slowpoke](089-Slowpoke).
 - Changed its evolution methods to match the original, for the sake of simplicity.
 
 # Abilities
-* Gluttony
-* Own Tempo
-* Regenerator (_Hidden_)
+* [Gluttony](Gluttony)
+* [Own Tempo](Own-Tempo)
+* [Regenerator](Regenerator) (_Hidden_)
+
+# Base Stats
+| BST: | 315 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 65 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 15 |
