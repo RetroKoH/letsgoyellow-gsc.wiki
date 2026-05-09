@@ -5,8 +5,8 @@ When a Pokémon with this Ability switches out to an ally, that ally takes 25% l
 It does not reduce the damage dealt by moves that deal direct damage. It does not affect the Pokémon with the Ability itself. It also doesn't stack with consecutive switches.
 
 # Pokémon with Friend Guard
-* Cleffa (_Hidden_)
-* Clefairy (_Hidden_) 
-* Igglybuff (_Hidden_)
-* Jigglypuff (_Hidden_)
-* Happiny (_Hidden_)
+* [Cleffa](037-Cleffa) (_Hidden_)
+* [Clefairy](038-Clefairy) (_Hidden_) 
+* [Igglybuff](042-Igglybuff) (_Hidden_)
+* [Jigglypuff](043-Jigglypuff) (_Hidden_)
+* [Happiny](132-Happiny) (_Hidden_)
