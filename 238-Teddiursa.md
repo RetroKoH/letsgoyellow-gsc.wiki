@@ -5,4 +5,4 @@ It evolves into [Ursaring](239-Ursaring) starting at level 30, which evolves int
 # Abilities
 * [Pickup](Pickup)
 * [Quick Feet](Quick-Feet)
-* [Honey Gather](Honey Gather) (_Hidden_)
+* [Honey Gather](Honey-Gather) (_Hidden_)
