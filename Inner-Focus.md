@@ -20,4 +20,4 @@ Inner Focus also prevents the effect of the Ability Intimidate.
 * [Umbreon](172-Umbreon) (_Hidden_)
 * [Dragonite](191-Dragonite)
 * [Sneasel](235-Sneasel)
-* [Hisuian Sneasel](235-Sneasel-H)
+* [Hisuian Sneasel](235-Sneasel-(Hisuian))
