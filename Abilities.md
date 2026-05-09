@@ -149,6 +149,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Unaware](Unaware)
 * [Unburden](Unburden)
 * [Unnerve](Unnerve)
+* [Vile Touch](Vile-Touch)
 * [Vital Spirit](Vital-Spirit)
 * [Volt Absorb](Volt-Absorb)
 * [Water Absorb](Water-Absorb)
