@@ -12,4 +12,5 @@ While a Pokémon with this Ability has a non-volatile status condition, its Atta
 * [Flareon](170-Flareon) (_Hidden_)
 * [Heracross](234-Heracross)
 * [Ursaring](239-Ursaring)
+* [Ursaluna](240-Ursaluna)
 * [Larvitar](251-Larvitar)
