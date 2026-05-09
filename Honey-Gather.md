@@ -9,6 +9,7 @@ If the player does not switch out a fainted Pokémon and instead attempts to fle
 Bug- and Grass-type Pokémon are now unaffected by Honey Gather if they have Ghost as another type.
 
 # Pokémon with Honey Gather
-* Butterfree*
+* [Butterfree](012-Butterfree)*
+* [Teddiursa](238-Teddiursa)
 
 *_This Pokémon either did not have this ability, or had it while assuming another form._
