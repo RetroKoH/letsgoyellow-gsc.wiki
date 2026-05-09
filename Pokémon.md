@@ -234,7 +234,7 @@ Here is a list of all 255 Pokemon included in Let's Go Yellow, sorted in Expande
 1. [Granbull](232-Granbull)
 1. [Shuckle](233-Shuckle)
 1. [Heracross](234-Heracross)
-1. [Sneasel](235-Sneasel) ([Hisuian](235-Sneasel-H))
+1. [Sneasel](235-Sneasel) ([Hisuian](235-Sneasel-(Hisuian)))
 1. [Weavile](236-Weavile)
 1. [Sneasler](237-Sneasler)
 1. [Teddiursa](238-Teddiursa)
