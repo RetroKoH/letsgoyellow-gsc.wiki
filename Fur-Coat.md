@@ -3,4 +3,4 @@
 Fur Coat doubles the Defense stat of the Pokémon with this Ability.
 
 # Pokémon with Fur Coat
-* [Alolan Persian](060-Persian-(Alolan)) (_Hidden_)
+* [Alolan Persian](060-Persian-(Alolan))
