@@ -9,3 +9,13 @@ None
 * [Thick Fat](Thick-Fat)
 * [Huge Power](Huge-Power)
 * [Sap Sipper](Sap-Sipper) (_Hidden_)
+
+# Base Stats
+| BST: | 420 |
+| :--- | :---: |
+| **HP:** | 100 |
+| **Attack:** | 50 |
+| **Defense:** | 80 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 50 |
