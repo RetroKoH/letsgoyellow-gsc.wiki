@@ -12,4 +12,4 @@ If a Pokémon with Dry Skin is holding an Absorb Bulb or Luminous Moss, Dry Skin
 * [Paras](052-Paras)
 * [Parasect](053-Parasect)
 * [Paraspect](054-Paraspect)
-* [Jynx](152-Jynx)
+* [Jynx](152-Jynx) (_Hidden_)
