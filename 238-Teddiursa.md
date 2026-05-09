@@ -2,6 +2,9 @@
 
 It evolves into [Ursaring](239-Ursaring) starting at level 30, which evolves into [Ursaluna](240-Ursaluna) when exposed to a Moon Stone on Monday Night at Mt. Moon Square.
 
+# Changes
+None
+
 # Abilities
 * [Pickup](Pickup)
 * [Quick Feet](Quick-Feet)
