@@ -11,3 +11,13 @@ None
 * [Inner Focus](Inner-Focus)
 * [Keen Eye](Keen-Eye)
 * [Pickpocket](Pickpocket) (_Hidden_)
+
+# Base Stats
+| BST: | 430 |
+| :--- | :---: |
+| **HP:** | 55 |
+| **Attack:** | 95 |
+| **Defense:** | 55 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 115 |
