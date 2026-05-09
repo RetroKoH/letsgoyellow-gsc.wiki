@@ -7,6 +7,6 @@ For determining which of the foe's defensive stats is lower, Download takes into
 Download takes into account the defensive stats of opponents behind a substitute.
 
 # Pokémon with Download
-* Porygon
-* Porygon2
-* Porygon-Z
+* [Porygon](176-Porygon)
+* [Porygon2](177-Porygon2)
+* [Porygon-Z](178-Porygon_Z)
