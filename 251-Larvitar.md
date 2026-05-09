@@ -8,3 +8,13 @@ None
 # Abilities
 * [Guts](Guts)
 * [Sand Veil](Sand-Veil) (_Hidden_)
+
+# Base Stats
+| BST: | 300 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 64 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 41 |
