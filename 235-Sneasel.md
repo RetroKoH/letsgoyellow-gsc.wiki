@@ -4,7 +4,10 @@ It evolves into [Weavile](236-Weavile) when leveled up while holding a Razor Cla
 
 It has a dual-type Fighting/Poison variant: [Hisuian Sneasel](235-Sneasel-(Hisuian)).
 
+# Changes
+None
+
 # Abilities
-* Inner Focus
-* Keen Eye
-* Pickpocket (_Hidden_)
+* [Inner Focus](Inner-Focus)
+* [Keen Eye](Keen-Eye)
+* [Pickpocket](Pickpocket) (_Hidden_)
