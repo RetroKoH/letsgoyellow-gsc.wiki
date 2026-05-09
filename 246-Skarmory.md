@@ -2,7 +2,10 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+# Changes
+None
+
 # Abilities
-* Keen Eye
-* Sturdy
-* Weak Armor (_Hidden_)
+* [Keen Eye](Keen-Eye)
+* [Sturdy](Sturdy)
+* [Weak Armor](Weak-Armor) (_Hidden_)
