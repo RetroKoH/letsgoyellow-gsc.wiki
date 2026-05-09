@@ -5,18 +5,18 @@ Hustle increases the user's Attack stat by 50%, but lowers the accuracy of the u
 The accuracy of Special and Status moves are not affected.
 
 # Pokémon with Hustle
-* Rattata (_Hidden_)
-* Alolan Rattata
-* Alolan Raticate
-* Nidoran♀ (_Hidden_)
-* Nidorina (_Hidden_)
-* Nidoran♂ (_Hidden_)
-* Nidorino (_Hidden_)
-* Togepi
-* Togetic
-* Togekiss
-
-# Pokémon that no longer have Hustle
-* Raticate
+* [Rattata](019-Rattata) (_Hidden_)
+* [Alolan Rattata](019-Rattata-(Alolan))
+* [Alolan Raticate](020-Raticate-(Alolan))
+* [Nidoran♀](031-Nidoran♀) (_Hidden_)
+* [Nidorina](032-Nidorina) (_Hidden_)
+* [Nidoran♂](034-Nidoran♂) (_Hidden_)
+* [Nidorino](035-Nidorino) (_Hidden_)
+* [Togepi](204-Togepi)
+* [Togetic](205-Togetic)
+* [Togekiss](206-Togekiss)
 
 *_This Pokémon either did not have this ability, or had it while assuming another form._
+
+# Pokémon that no longer have Hustle
+* [Raticate](020-Raticate)
