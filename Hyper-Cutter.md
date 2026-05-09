@@ -4,7 +4,7 @@ Hyper Cutter prevents other Pokémon from lowering the Attack stat stage of the 
 
 Effects that decrease Attack without using stat stages are unaffected by Hyper Cutter.
 
-This Ability can be ignored with Mold Breaker.
+This Ability can be ignored with [Mold Breaker](Mold-Breaker).
 
 # Pokémon with Hyper Cutter
 * [Krabby](113-Krabby)
