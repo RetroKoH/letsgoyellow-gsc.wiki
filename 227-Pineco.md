@@ -2,6 +2,9 @@
 
 It evolves into [Forretress](227-Forretress) starting at level 31.
 
+# Changes
+None
+
 # Abilities
 * [Sturdy](Sturdy)
 * [Overcoat](Overcoat) (_Hidden_)
