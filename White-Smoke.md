@@ -11,4 +11,6 @@ White Smoke does not prevent the move [Haze](Haze), or the Abilities [Curious Me
 White Smoke is ignored by [Mold Breaker](Mold-Breaker).
 
 # Pokémon with White Smoke
-* [Galarian Weezing](128-Weezing-(Galarian))
+* [Galarian Weezing](128-Weezing-(Galarian))*
+
+*_This Pokémon either did not have this ability, or had it while assuming another form._
