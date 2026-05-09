@@ -9,3 +9,13 @@ None
 * [Intimidate](Intimidate)
 * [Run Away](Run-Away)
 * [Rattled](Rattled) (_Hidden_)
+
+# Base Stats
+| BST: | 300 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 80 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 30 |
