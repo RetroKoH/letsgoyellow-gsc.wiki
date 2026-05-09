@@ -3,6 +3,6 @@
 It evolves from [Mamoswine](245-Mamoswine) when leveled up while knowing Ancient Power. It is the final form of [Swinub](243-Swinub).
 
 # Abilities
-* Oblivious
-* Snow Cloak
-* Thick Fat (_Hidden_)
+* [Oblivious](Oblivious)
+* [Snow Cloak](Snow-Cloak)
+* [Thick Fat](Thick-Fat) (_Hidden_)
