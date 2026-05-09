@@ -7,6 +7,6 @@ While the Pokémon with this Ability is in battle, the type effectiveness of all
 If both Pokemon on the field have Glitch, the inverted effect will remain in effect until both are off the field.
 
 # Pokémon with Glitch
-* Porygon-Z*
+* [Porygon-Z](178-Porygon_Z)*
 
 *_This Pokémon either did not have this ability, or had it while assuming another form._
