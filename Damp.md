@@ -1,0 +1,19 @@
+**Damp** is an [Ability](Abilities) in Pokémon Let's Go: Yellow.
+
+Damp prevents all Pokémon currently in battle from using [Explosion](Explosion). If a Pokémon attempts to use Explosion, it will fail and the user will not faint or take damage. Additionally, Damp prevents the Ability [Aftermath](Aftermath) from doing damage when the Pokémon with Aftermath faints.
+
+# Pokémon with Damp
+* [Paras](052-Paras)
+* [Parasect](053-Parasect)
+* [Paraspect](054-Paraspect)
+* [Psyduck](062-Psyduck)
+* [Golduck](063-Golduck)
+* [Poliwag](069-Poliwag)
+* [Poliwhirl](070-Poliwhirl)
+* [Poliwrath](071-Poliwrath)
+* [Politoed](072-Politoed)
+* [Horsea](138-Horsea)
+* [Seadra](139-Seadra)
+* [Kingdra](140-Kingdra)
+* [Wooper](220-Wooper)
+* [Quagsire](221-Quagsire)
