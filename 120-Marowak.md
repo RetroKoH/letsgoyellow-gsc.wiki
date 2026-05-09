@@ -10,7 +10,7 @@ None
 # Abilities
 * [Rock Head](Rock-Head)
 * [Lightning Rod](Lightning-Rod)
-* [Battle Armor](Battle-Armor) (_Hidden_)
+* [Skull Armor](Skull-Armor) (_Hidden_)
 
 # Base Stats
 | BST: | 425 |
