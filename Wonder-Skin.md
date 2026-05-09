@@ -5,4 +5,5 @@ Wonder Skin lowers the accuracy of status moves used against the Pokémon with t
 Wonder Skin does not affect moves without an accuracy check, or moves used by Pokémon with Mold Breaker
 
 # Pokémon with Wonder Skin
-* Venomoth (_Hidden_)
+* [Venomoth](056-Venomoth) (_Hidden_)
+* [Hijynx](153-Hijynx) (_Hidden_)
