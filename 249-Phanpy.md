@@ -1,6 +1,6 @@
 **Phanpy** is a Ground-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Donphan starting at level 25.
+It evolves into [Donphan](250-Donphan) starting at level 25.
 
 # Changes
 None
