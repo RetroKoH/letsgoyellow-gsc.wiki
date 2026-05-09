@@ -5,4 +5,4 @@ When a Pokémon with this Ability enters the battle, stat changes are removed fr
 (_This was the original intended effect for a [Haze](Haze) rework. Haze now only carries its original effect_).
 
 # Pokémon with Curious Medicine
-* Galarian Slowking
+* ([Galarian Slowking](091-Slowking-(Galarian))
