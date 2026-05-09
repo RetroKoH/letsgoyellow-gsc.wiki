@@ -8,3 +8,13 @@ None
 # Abilities
 * [Pressure](Pressure)
 * [Pickpocket](Pickpocket) (_Hidden_)
+
+# Base Stats
+| BST: | 510 |
+| :--- | :---: |
+| **HP:** | 70 |
+| **Attack:** | 120 |
+| **Defense:** | 65 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 125 |
