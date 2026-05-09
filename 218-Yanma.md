@@ -9,3 +9,13 @@ None
 * [Speed Boost](Speed-Boost)
 * [Compound Eyes](Compound-Eyes)
 * [Frisk](Frisk) (_Hidden_)
+
+# Base Stats
+| BST: | 390 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 65 |
+| **Defense:** | 45 |
+| **Sp. ATK:** | 75 |
+| **Sp. DEF:** | 45 |
+| **Speed:** | 95 |
