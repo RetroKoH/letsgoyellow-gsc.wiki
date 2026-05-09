@@ -9,3 +9,13 @@ None
 * [Guts](Guts)
 * [Bulletproof](Bulletproof)
 * [Unnerve](Unnerve) (_Hidden_)
+
+# Base Stats
+| BST: | 550 |
+| :--- | :---: |
+| **HP:** | 130 |
+| **Attack:** | 140 |
+| **Defense:** | 105 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 50 |
