@@ -8,7 +8,9 @@ This Ability can be ignored with Mold Breaker.
 
 # Pokémon with Hyper Cutter
 * [Krabby](113-Krabby)
-* [Kingler](114-Kingler)
 * [Pinsir](160-Pinsir)
 * [Gligar](229-Gligar)
 * [Gliscor](230-Gliscor)
+
+# Pokémon that no longer have Hyper Cutter
+* [Kingler](114-Kingler)
