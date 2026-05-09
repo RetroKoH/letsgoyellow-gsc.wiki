@@ -2,9 +2,9 @@
 
 Big Pecks prevents other Pokémon from lowering the Defense stat stage of the Pokémon with this Ability.
 
-Effects that decrease Defense without using stat stages would be unaffected by Keen Eye, though none exist in this game. This Ability can be ignored with Mold Breaker.
+Effects that decrease Defense without using stat stages would be unaffected by [Keen Eye](Keen-Eye), though none exist in this game. This Ability can be ignored with [Mold Breaker](Mold-Breaker).
 
 # Pokémon with Big Pecks
-* Pidgey
-* Pidgeotto
-* Pidgeot
+* [Pidgey](016-Pidgey)
+* [Pidgeotto](017-Pidgeotto)
+* [Pidgeot](018-Pidgeot)
