@@ -9,3 +9,13 @@ None
 * [Hyper Cutter](Hyper-Cutter)
 * [Sand Veil](Sand-Veil)
 * [Poison Heal](Poison-Heal) (_Hidden_)
+
+# Base Stats
+| BST: | 510 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 95 |
+| **Defense:** | 125 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 95 |
