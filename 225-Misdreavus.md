@@ -7,3 +7,13 @@ None
 
 # Abilities
 * [Levitate](Levitate)
+
+# Base Stats
+| BST: | 435 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 60 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 85 |
+| **Sp. DEF:** | 85 |
+| **Speed:** | 85 |
