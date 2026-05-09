@@ -9,3 +9,13 @@ None
 * [Hyper Cutter](Hyper-Cutter)
 * [Sand Veil](Sand-Veil)
 * [Immunity](Immunity) (_Hidden_)
+
+# Base Stats
+| BST: | 430 |
+| :--- | :---: |
+| **HP:** | 65 |
+| **Attack:** | 75 |
+| **Defense:** | 105 |
+| **Sp. ATK:** | 35 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 85 |
