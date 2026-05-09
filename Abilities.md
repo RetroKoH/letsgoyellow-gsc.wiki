@@ -118,7 +118,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Shell Armor](Shell-Armor)
 * [Shield Dust](Shield-Dust)
 * [Skill Link](Skill-Link)
-* [Skull Armor](Skull-Armor)
+* [Skull Armor](Skull-Armor) (_New_)
 * [Slush Rush](Slush-Rush)
 * [Sniper](Sniper)
 * [Snow Cloak](Snow-Cloak)
