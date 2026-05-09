@@ -3,9 +3,9 @@
 It doesn't evolve into, or from, any known Pokémon.
 
 # Changes
-- Swarm is replaced with Skill Link.
+🟢 [Swarm](Swarm) is replaced with Skill Link.
 
 # Abilities
-* Skill Link
-* Guts
-* Moxie (_Hidden_)
+* [Skill Link](Skill-Link)
+* [Guts](Guts)
+* [Moxie](Moxie) (_Hidden_)
