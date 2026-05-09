@@ -11,7 +11,7 @@ It evolves from [Slugma](241-Slugma) starting at level 25.
 * [Weak Armor](Weak-Armor) (_Hidden_)
 
 # Base Stats
-| BST: | 410 |
+| BST: | 430 |
 | :--- | :---: |
 | **HP:** | 60 |
 | **Attack:** | 50 |
