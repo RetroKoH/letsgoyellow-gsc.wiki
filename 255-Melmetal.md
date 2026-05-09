@@ -3,7 +3,7 @@
 It evolves from [Meltan](254-Meltan) after the player finds every Hex Nut.
 
 # Changes
-N/A.
+None
 
 # Abilities
 * [Iron Fist](Iron-Fist)
