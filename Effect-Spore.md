@@ -4,9 +4,9 @@ When a Pokémon with this Ability is hit by a move that makes contact, there is 
 
 If a Pokémon with this Ability is hit by a multistrike move that makes contact (such as Fury Swipes), each hit has an independent chance to activate this Ability. If Effect Spore causes the user of the multistrike move to fall asleep, the move ends immediately.
 
-Grass-type Pokémon, Pokémon with Overcoat, and Pokémon holding Safety Goggles are immune to Effect Spore.
+Grass-type Pokémon, Pokémon with [Overcoat](Overcoat), and Pokémon holding Safety Goggles are immune to Effect Spore.
 
 # Pokémon with Effect Spore
-* Vileplume (_Hidden_)
-* Paras
-* Parasect
+* [Vileplume](050-Vileplume) (_Hidden_)
+* [Paras](052-Paras)
+* [Parasect](053-Parasect)
