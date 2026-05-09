@@ -4,7 +4,10 @@ It evolves into [Sneasler](237-Sneasler) when leveled up while holding a Razor C
 
 It is a variant of [Sneasel](235-Sneasel).
 
+# Changes
+None
+
 # Abilities
-* Inner Focus
-* Keen Eye
-* Pickpocket (_Hidden_)
+* [Inner Focus](Inner-Focus)
+* [Keen Eye](Keen-Eye)
+* [Pickpocket](Pickpocket) (_Hidden_)
