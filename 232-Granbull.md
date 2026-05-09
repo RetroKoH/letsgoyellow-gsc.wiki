@@ -9,3 +9,13 @@ None
 * [Intimidate](Intimidate)
 * [Quick Feet](Quick-Feet)
 * [Rattled](Rattled) (_Hidden_)
+
+# Base Stats
+| BST: | 450 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 120 |
+| **Defense:** | 75 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 60 |
+| **Speed:** | 45 |
