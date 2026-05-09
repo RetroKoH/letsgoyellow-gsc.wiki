@@ -2,7 +2,9 @@
 
 It doesn't evolve into, or from, any known Pokémon.
 
+# Changes
+
 # Abilities
-* Sturdy
-* Gluttony
-* Contrary (_Hidden_)
+* [Sturdy](Sturdy)
+* [Gluttony](Gluttony)
+* [Contrary](Contrary) (_Hidden_)
