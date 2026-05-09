@@ -3,11 +3,11 @@
 It evolves into [Kabutops](182-Kabutops) starting at level 40.
 
 # Changes
-None
+- Battle Armor was replaced with Shell Armor (purely aesthetic).
 
 # Abilities
 * [Swift Swim](Swift-Swim)
-* [Battle Armor](Battle-Armor)
+* [Shell Armor](Shell-Armor)
 * [Weak Armor](Weak-Armor) (_Hidden_)
 
 # Base Stats
