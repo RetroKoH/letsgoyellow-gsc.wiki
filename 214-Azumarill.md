@@ -2,6 +2,9 @@
 
 It evolves from [Marill](213-Marill) starting at level 18. It is the final form of [Azurill](212-Azurill).
 
+# Changes
+None
+
 # Abilities
 * [Thick Fat](Thick-Fat)
 * [Huge Power](Huge-Power)
