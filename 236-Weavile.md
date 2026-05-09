@@ -2,6 +2,9 @@
 
 It evolves from [Sneasel](235-Sneasel) when leveled up while holding a Razor Claw during the night.
 
+# Changes
+None
+
 # Abilities
-* Pressure
-* Pickpocket (_Hidden_)
+* [Pressure](Pressure)
+* [Pickpocket](Pickpocket) (_Hidden_)
