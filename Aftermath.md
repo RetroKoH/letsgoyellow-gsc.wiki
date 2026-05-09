@@ -5,7 +5,7 @@ When a Pokémon with this Ability faints due to damage from a move that makes co
 It now has the added secondary effect of halving the target's Defense stat when the Pokémon uses the move [Explosion](Explosion).
 
 # Pokémon with Aftermath
-* Voltorb
-* Hisuian Voltorb
-* Electrode
-* Hisuian Electrode
+* [Voltorb](115-Voltorb)
+* [Hisuian Voltorb](115-Voltorb-(Hisuian))
+* [Electrode](116-Electrode)
+* [Hisuian Electrode](116-Electrode-(Hisuian))
