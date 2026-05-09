@@ -9,3 +9,13 @@ None
 * [Speed Boost](Speed-Boost)
 * [Tinted Lens](Tinted-Lens)
 * [Frisk](Frisk) (_Hidden_)
+
+# Base Stats
+| BST: | 515 |
+| :--- | :---: |
+| **HP:** | 86 |
+| **Attack:** | 76 |
+| **Defense:** | 86 |
+| **Sp. ATK:** | 116 |
+| **Sp. DEF:** | 56 |
+| **Speed:** | 95 |
