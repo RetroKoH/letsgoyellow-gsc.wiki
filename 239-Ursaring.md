@@ -9,3 +9,13 @@ None
 * [Guts](Guts)
 * [Quick Feet](Quick-Feet)
 * [Unnerve](Unnerve) (_Hidden_)
+
+# Base Stats
+| BST: | 500 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 130 |
+| **Defense:** | 75 |
+| **Sp. ATK:** | 75 |
+| **Sp. DEF:** | 75 |
+| **Speed:** | 55 |
