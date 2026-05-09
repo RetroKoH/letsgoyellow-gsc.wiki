@@ -8,3 +8,13 @@ It evolves from [Phanpy](249-Phanpy) starting at level 25.
 # Abilities
 * [Sturdy](Sturdy)
 * [Sand Veil](Sand-Veil) (_Hidden_)
+
+# Base Stats
+| BST: | 500 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 120 |
+| **Defense:** | 120 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 60 |
+| **Speed:** | 50 |
