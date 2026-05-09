@@ -11,7 +11,7 @@ None
 * [Unaware](Unaware) (_Hidden_)
 
 # Base Stats
-| BST: | 470 |
+| BST: | 430 |
 | :--- | :---: |
 | **HP:** | 130 |
 | **Attack:** | 75 |
