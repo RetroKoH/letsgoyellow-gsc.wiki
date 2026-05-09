@@ -9,3 +9,13 @@ None
 * [Damp](Damp)
 * [Water Absorb](Water-Absorb)
 * [Unaware](Unaware) (_Hidden_)
+
+# Base Stats
+| BST: | 430 |
+| :--- | :---: |
+| **HP:** | 95 |
+| **Attack:** | 85 |
+| **Defense:** | 85 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 35 |
