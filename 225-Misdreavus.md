@@ -2,5 +2,8 @@
 
 It evolves into [Mismagius](226-Mismagius) when exposed to a Dusk Stone.
 
+# Changes
+None
+
 # Abilities
 * [Levitate](Levitate)
