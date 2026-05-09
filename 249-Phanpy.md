@@ -8,3 +8,13 @@ None
 # Abilities
 * [Pickup](Pickup)
 * [Sand Veil](Sand-Veil) (_Hidden_)
+
+# Base Stats
+| BST: | 330 |
+| :--- | :---: |
+| **HP:** | 90 |
+| **Attack:** | 60 |
+| **Defense:** | 60 |
+| **Sp. ATK:** | 40 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 40 |
