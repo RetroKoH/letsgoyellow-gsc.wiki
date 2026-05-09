@@ -9,3 +9,13 @@ None
 * [Oblivious](Oblivious)
 * [Snow Cloak](Snow-Cloak)
 * [Thick Fat](Thick-Fat) (_Hidden_)
+
+# Base Stats
+| BST: | 250 |
+| :--- | :---: |
+| **HP:** | 50 |
+| **Attack:** | 50 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 30 |
+| **Sp. DEF:** | 30 |
+| **Speed:** | 50 |
