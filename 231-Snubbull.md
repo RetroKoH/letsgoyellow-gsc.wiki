@@ -1,8 +1,11 @@
 **Snubbull** is a dual-type Fairy/Normal [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
-It evolves into Granbull starting at level 23.
+It evolves into [Granbull](232-Granbull) starting at level 23.
+
+# Changes
+None
 
 # Abilities
-* Intimidate
-* Run Away
-* Rattled (_Hidden_)
+* [Intimidate](Intimidate)
+* [Run Away](Run-Away)
+* [Rattled](Rattled) (_Hidden_)
