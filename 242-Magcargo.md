@@ -9,3 +9,13 @@ It evolves from [Slugma](241-Slugma) starting at level 25.
 * [Magma Armor](Magma-Armor)
 * [Flame Body](Flame-Body)
 * [Weak Armor](Weak-Armor) (_Hidden_)
+
+# Base Stats
+| BST: | 410 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 50 |
+| **Defense:** | 120 |
+| **Sp. ATK:** | 90 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 30 |
