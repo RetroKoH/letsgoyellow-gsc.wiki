@@ -11,14 +11,16 @@ Flash Fire's boost is not passed with Helping Hand.
 Flash Fire can be activated by Will-O-Wisp.
 
 # Pokémon with Flash Fire
-* Vulpix
-* Ninetales
-* Growlithe
-* Hisuian Growlithe
-* Arcanine
-* Hisuian Arcanine
-* Ponyta
-* Rapidash
-* Flareon
-* Houndour
-* Houndoom
+* [Vulpix](040-Vulpix)
+* [Ninetales](041-Ninetales)
+* [Growlithe](067-Growlithe)
+* [Hisuian](067-Growlithe-(Hisuian))
+* [Arcanine](068-Arcanine)
+* [Hisuian](068-Arcanine-(Hisuian))
+* [Flareon](170-Flareon)
+* [Houndour](247-Houndour)
+* [Houndoom](248-Houndoom)
+
+# Pokémon that no longer have Flash Fire
+* [Ponyta](087-Ponyta)
+* [Rapidash](088-Rapidash)
