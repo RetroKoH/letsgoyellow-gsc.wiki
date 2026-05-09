@@ -6,7 +6,7 @@ Using U-turn, Volt Switch, Flip Turn, or Helping Hand will still cause the Poké
 
 If the player does not switch out a fainted Pokémon and instead attempts to flee, they will not be affected by a wild Pokémon with Shadow Tag.
 
-Bug- and Grass-type Pokémon are now unaffected by Honey Gather if they have Ghost as another type.
+Bug- and Grass-type Pokémon are unaffected by Honey Gather if they have Ghost as another type.
 
 # Pokémon with Honey Gather
 * [Butterfree](012-Butterfree)*
