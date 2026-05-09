@@ -7,9 +7,9 @@ If a Pokémon with this Ability is hit by a multi-strike move that makes contact
 *_The original effect infatuated the opponent, but that status condition has been removed and replaced with standard confusion._
 
 # Pokémon with Cute Charm
-* Cleffa
-* Clefairy
-* Clefable
-* Igglybuff
-* Jigglypuff
-* Wigglytuff
+* [Cleffa](037-Cleffa)
+* [Clefairy](038-Clefairy)
+* [Clefable](039-Clefable)
+* [Igglybuff](042-Igglybuff)
+* [Jigglypuff](043-Jigglypuff)
+* [Wigglytuff](044-Wigglytuff)
