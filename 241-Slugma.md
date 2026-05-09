@@ -9,3 +9,13 @@ It evolves into [Magcargo](242-Magcargo) starting at level 25.
 * [Magma Armor](Magma-Armor)
 * [Flame Body](Flame-Body)
 * [Weak Armor](Weak-Armor) (_Hidden_)
+
+# Base Stats
+| BST: | 250 |
+| :--- | :---: |
+| **HP:** | 40 |
+| **Attack:** | 40 |
+| **Defense:** | 40 |
+| **Sp. ATK:** | 70 |
+| **Sp. DEF:** | 40 |
+| **Speed:** | 20 |
