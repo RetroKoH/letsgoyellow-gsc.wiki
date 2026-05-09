@@ -43,7 +43,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Guard Dog](Guard-Dog)
 * [Guts](Guts)
 * [Harvest](Harvest)
-* [Healer](Healer)
+* [Healer](Healer) (_Reworked_)
 * [Honey Gather](Honey-Gather) (_Reworked_)
 * [Hustle](Hustle)
 * [Hydration](Hydration)
