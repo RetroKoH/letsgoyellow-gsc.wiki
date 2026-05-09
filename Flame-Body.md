@@ -5,11 +5,11 @@ When a Pokémon with this Ability is hit by a move that makes contact, there is 
 If a Pokémon with this Ability is hit by a multi-strike move that makes contact (such as [Fury Attack](Fury-Attack)), each hit has an independent chance to activate this Ability.
 
 # Pokémon with Flame Body
-* [Ponyta](087-Ponyta)
-* [Rapidash](088-Rapidash)
+* [Ponyta](087-Ponyta) (_Hidden_)
+* [Rapidash](088-Rapidash) (_Hidden_)
 * [Magby](157-Magby)
 * [Magmar](158-Magmar)
 * [Magmortar](159-Magmortar)
-* [Moltres](188-Moltres)
+* [Moltres](188-Moltres) (_Hidden_)
 * [Slugma](241-Slugma)
 * [Magcargo](242-Magcargo)
