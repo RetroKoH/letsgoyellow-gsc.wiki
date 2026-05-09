@@ -9,3 +9,13 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 * [Early Bird](Early-Bird)
 * [Flash Fire](Flash-Fire)
 * [Solar Power](Solar-Power) (_Hidden_)
+
+# Base Stats
+| BST: | 500 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 90 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 110 |
+| **Sp. DEF:** | 80 |
+| **Speed:** | 95 |
