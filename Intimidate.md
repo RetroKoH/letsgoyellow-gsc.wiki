@@ -11,18 +11,16 @@ Intimidate also triggers Rattled, and raises the Attack stat of a Pokémon with 
 *_This feature was added by RetroKoH, and wasn't present in the original games._
 
 # Pokémon with Intimidate
-* Ekans
-* Arbok
-* Adnokana
-* Growlithe
-* Hisuian Growlithe
-* Arcanine
-* Hisuian Arcanine
-* Hitmontop
-* Tauros
-* Paldean Tauros (Combat Breed)
-* Paldean Tauros (Blaze Breed)
-* Paldean Tauros (Aqua Breed)
-* Gyarados
-* Snubbull
-* Granbull
+* [Ekans](023-Ekans)
+* [Arbok](024-Arbok)
+* [Adnokana](025-Adnokana)
+* [Growlithe](067-Growlithe)
+* [Hisuian Growlithe](067-Growlithe-(Hisuian))
+* [Arcanine](068-Arcanine)
+* [Hisuian Arcanine](068-Arcanine-(Hisuian))
+* [Hitmontop](124-Hitmontop)
+* [Tauros](161-Tauros)
+* [Paldean Tauros](161-Tauros-(Paldean))
+* [Gyarados](164-Gyarados)
+* [Snubbull](231-Snubbull)
+* [Granbull](232-Granbull)
