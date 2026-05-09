@@ -6,9 +6,9 @@ Flash Fire will not activate if the Pokémon is protected from the Fire-type mov
 
 Flash Fire will trigger while the user is frozen. The Pokémon will not be thawed out, however.
 
-Flash Fire's boost is not passed with Helping Hand.
+Flash Fire's boost is not passed with [Helping Hand](Helping-Hand).
 
-Flash Fire can be activated by Will-O-Wisp.
+Flash Fire can be activated by [Will-O-Wisp](Will-O-Wisp).
 
 # Pokémon with Flash Fire
 * [Vulpix](040-Vulpix)
