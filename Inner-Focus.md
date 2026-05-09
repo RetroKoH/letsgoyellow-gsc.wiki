@@ -5,19 +5,19 @@ Inner Focus prevents the Pokémon from flinching. However, Pokémon with this Ab
 Inner Focus also prevents the effect of the Ability Intimidate.
 
 # Pokémon with Inner Focus
-* Zubat
-* Golbat
-* Crobat
-* Annihilape
-* Abra
-* Kadabra
-* Alakazam
-* Farfetch'd
-* Drowzee (_Former Hidden Ability_)
-* Hypno (_Former Hidden Ability_)
-* Hitmonchan (_Hidden_)
-* Kangaskhan (_Hidden_)
-* Umbreon (_Hidden_)
-* Dragonite
-* Sneasel
-* Hisuian Sneasel
+* [Zubat](045-Zubat)
+* [Golbat](046-Golbat)
+* [Crobat](047-Crobat)
+* [Annihilape](066-Annihilape)
+* [Abra](073-Abra)
+* [Kadabra](074-Kadabra)
+* [Alakazam](075-Alakazam)
+* [Farfetch'd](095-Farfetch'd)
+* [Drowzee](111-Drowzee)
+* [Hypno](112-Hypno)
+* [Hitmonchan](123-Hitmonchan) (_Hidden_)
+* [Kangaskhan](137-Kangaskhan) (_Hidden_)
+* [Umbreon](172-Umbreon) (_Hidden_)
+* [Dragonite](191-Dragonite)
+* [Sneasel](235-Sneasel)
+* [Hisuian Sneasel](235-Sneasel-H)
