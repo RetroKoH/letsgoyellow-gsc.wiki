@@ -8,3 +8,13 @@ None
 # Abilities
 * [Sturdy](Sturdy)
 * [Overcoat](Overcoat) (_Hidden_)
+
+# Base Stats
+| BST: | 465 |
+| :--- | :---: |
+| **HP:** | 75 |
+| **Attack:** | 90 |
+| **Defense:** | 140 |
+| **Sp. ATK:** | 60 |
+| **Sp. DEF:** | 60 |
+| **Speed:** | 40 |
