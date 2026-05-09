@@ -6,3 +6,6 @@ It evolves from [Ursaring](239-Ursaring) when exposed to a Moon Stone on Monday 
 None
 
 # Abilities
+* [Guts](Guts)
+* [Bulletproof](Bulletproof)
+* [Unnerve](Unnerve) (_Hidden_)
