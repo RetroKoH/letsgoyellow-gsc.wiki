@@ -7,4 +7,4 @@ If a Pokémon with this Ability is hit by a multistrike move that makes contact 
 Grass-type Pokémon, Pokémon with Overcoat, and Pokémon holding Safety Goggles are immune to Cursed Spore.
 
 # Pokémon with Cursed Spore
-* Paraspect (_Hidden_)
+* [Paraspect](054-Paraspect) (_Hidden_)
