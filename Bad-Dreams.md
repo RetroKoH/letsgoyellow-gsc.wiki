@@ -5,7 +5,7 @@ At the end of each turn, a sleeping opponent takes damage equal to 1/8 of its ma
 Bad Dreams inflicts damage after a Pokémon that is drowsy due to Yawn falls asleep (and thus inflicts damage to a Pokémon the same turn it falls asleep due to drowsiness). Bad Dreams applies after a Pokémon has the opportunity to be woken up by Hydration, Shed Skin, or Healer.
 
 # Pokémon with Bad Dreams
-* Drowzee (_Hidden_)*
-* Hypno (_Hidden_)*
+* [Drowzee](111-Drowzee) (_Hidden_)*
+* [Hypno](112-Hypno) (_Hidden_)*
 
 *_This Pokémon either did not have this ability, or had it while assuming another form._
