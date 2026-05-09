@@ -7,3 +7,13 @@ None
 
 # Abilities
 * [Shed Skin](Shed-Skin)
+
+# Base Stats
+| BST: | 410 |
+| :--- | :---: |
+| **HP:** | 70 |
+| **Attack:** | 84 |
+| **Defense:** | 70 |
+| **Sp. ATK:** | 65 |
+| **Sp. DEF:** | 70 |
+| **Speed:** | 51 |
