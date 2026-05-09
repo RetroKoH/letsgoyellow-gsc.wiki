@@ -6,4 +6,4 @@ If Cursed Body disables a multistrike move before it has finished all of its hit
 
 # Pokémon with Cursed Body
 * [Gengar](108-Gengar)
-* [Alolan Marowak](120-Marowak-(Alolan))
+* [Alolan Marowak](120-Marowak-(Alolan)) (_Hidden_)
