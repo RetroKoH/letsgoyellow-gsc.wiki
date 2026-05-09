@@ -3,11 +3,11 @@
 It evolves from [Kabuto](181-Kabuto) starting at level 40.
 
 # Changes
-None
+- Battle Armor was replaced with Sharpness.
 
 # Abilities
 * [Swift Swim](Swift-Swim)
-* [Battle Armor](Battle-Armor)
+* [Sharpness](Sharpness)
 * [Weak Armor](Weak-Armor) (_Hidden_)
 
 # Base Stats
