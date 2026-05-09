@@ -9,3 +9,13 @@ It evolves from [Hoppip](215-Hoppip) starting at level 18 and evolves into [Jump
 * [Chlorophyll](Chlorophyll)
 * [Wind Rider](Wind-Rider)
 * [Infiltrator](Infiltrator) (_Hidden_)
+
+# Base Stats
+| BST: | 340 |
+| :--- | :---: |
+| **HP:** | 55 |
+| **Attack:** | 45 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 45 |
+| **Sp. DEF:** | 65 |
+| **Speed:** | 80 |
