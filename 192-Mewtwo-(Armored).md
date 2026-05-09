@@ -11,16 +11,14 @@ None
 * [Neuroforce](Neuroforce)
 
 # Base Stats
-| BST: | 780 |
+| BST: | 680 |
 | :--- | :---: |
 | **HP:** | 106 |
-| **Attack:** | 190 |
-| **Defense:** | 100 |
-| **Sp. ATK:** | 154 |
-| **Sp. DEF:** | 100 |
-| **Speed:** | 130 |
-
-_These are Mega Mewtwo X's stats, and are purely placeholder._
+| **Attack:** | 90 |
+| **Defense:** | 120 |
+| **Sp. ATK:** | 100 |
+| **Sp. DEF:** | 154 |
+| **Speed:** | 110 |
 
 # How to Obtain
 This variant of Mewtwo is first battled after the 8th Gym Battle (before finally receiving the Earth Badge). When the player returns later, Blue gives them the leftover armor. Giving the armor to Mewtwo as a held item will turn it into Armored Mewtwo.
