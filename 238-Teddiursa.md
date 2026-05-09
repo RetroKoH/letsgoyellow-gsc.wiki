@@ -9,3 +9,13 @@ None
 * [Pickup](Pickup)
 * [Quick Feet](Quick-Feet)
 * [Honey Gather](Honey-Gather) (_Hidden_)
+
+# Base Stats
+| BST: | 330 |
+| :--- | :---: |
+| **HP:** | 60 |
+| **Attack:** | 80 |
+| **Defense:** | 50 |
+| **Sp. ATK:** | 50 |
+| **Sp. DEF:** | 50 |
+| **Speed:** | 40 |
