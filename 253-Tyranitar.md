@@ -8,3 +8,13 @@ None
 # Abilities
 * [Sand Stream](Sand-Stream)
 * [Unnerve](Unnerve) (_Hidden_)
+
+# Base Stats
+| BST: | 600 |
+| :--- | :---: |
+| **HP:** | 100 |
+| **Attack:** | 134 |
+| **Defense:** | 110 |
+| **Sp. ATK:** | 95 |
+| **Sp. DEF:** | 100 |
+| **Speed:** | 61 |
