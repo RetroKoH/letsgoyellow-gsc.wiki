@@ -3,6 +3,7 @@
 It doesn't evolve into, or from, any known Pokémon.
 
 # Changes
+None
 
 # Abilities
 * [Sturdy](Sturdy)
