@@ -86,6 +86,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Own Tempo](Own-Tempo)
 * [Parental Bond](Parental-Bond)
 * [Pastel Veil](Pastel-Veil)
+* [Pickpocket](Pickpocket)
 * [Pickup](Pickup)
 * [Pixilate](Pixilate)
 * [Poison Point](Poison-Point)
