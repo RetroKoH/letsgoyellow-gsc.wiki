@@ -9,3 +9,13 @@ It evolves from [Murkrow](Murkrow) when exposed to a Dusk Stone.
 * [Insomnia](Insomnia)
 * [Super Luck](Super-Luck)
 * [Moxie](Moxie) (_Hidden_)
+
+# Base Stats
+| BST: | 505 |
+| :--- | :---: |
+| **HP:** | 100 |
+| **Attack:** | 125 |
+| **Defense:** | 52 |
+| **Sp. ATK:** | 105 |
+| **Sp. DEF:** | 52 |
+| **Speed:** | 71 |
