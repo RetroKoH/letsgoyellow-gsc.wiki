@@ -2,6 +2,9 @@
 
 It evolves into Donphan starting at level 25.
 
+# Changes
+None
+
 # Abilities
-* Pickup
-* Sand Veil (_Hidden_)
+* [Pickup](Pickup)
+* [Sand Veil](Sand-Veil) (_Hidden_)
