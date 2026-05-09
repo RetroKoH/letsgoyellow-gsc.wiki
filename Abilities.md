@@ -67,6 +67,7 @@ Here is a list of every Ability included in Let's Go Yellow, sorted in alphabeti
 * [Liquid Ooze](Liquid-Ooze)
 * [Magic Bounce](Magic-Bounce)
 * [Magic Guard](Magic-Guard)
+* [Magma Armor](Magma-Armor)
 * [Magnet Pull](Magnet-Pull)
 * [Marvel Scale](Marvel-Scale)
 * [Mega Launcher](Mega-Launcher)
