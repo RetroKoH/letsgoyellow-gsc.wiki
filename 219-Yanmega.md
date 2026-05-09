@@ -2,6 +2,9 @@
 
 It evolves from [Yanma](218-Yanma) when leveled up while knowing [Ancient Power](Ancient-Power).
 
+# Changes
+None
+
 # Abilities
 * [Speed Boost](Speed-Boost)
 * [Tinted Lens](Tinted-Lens)
