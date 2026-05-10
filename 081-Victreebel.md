@@ -18,3 +18,11 @@ It evolves from [Weepinbell](080-Weepinbell) when exposed to a Leaf Stone. It is
 | **Sp. ATK:** | 100 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 70 |
+
+# Type Matchups
+### Weaknesses
+Flying, Fire, Psychic, Ice
+### Resistances
+Fighting, Water, **Grass (x0.25)**, Electric, Fairy
+### Immunities
+None
