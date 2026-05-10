@@ -17,3 +17,11 @@ None
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 85 |
 | **Speed:** | 85 |
+
+# Type Matchups
+### Weaknesses
+Dark, Ghost
+### Resistances
+Poison
+### Immunities
+Normal, Fighting
