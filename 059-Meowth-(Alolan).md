@@ -21,3 +21,11 @@ It is a variant of [Meowth](059-Meowth).
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 40 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Bug, Fairy
+### Resistances
+Ghost, Dark
+### Immunities
+Psychic
