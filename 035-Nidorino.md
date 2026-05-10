@@ -19,3 +19,11 @@ None
 | **Sp. ATK:** | 55 |
 | **Sp. DEF:** | 55 |
 | **Speed:** | 65 |
+
+# Type Matchups
+### Weaknesses
+Ground, Psychic
+### Resistances
+Fighting, Poison, Bug, Grass, Fairy
+### Immunities
+None
