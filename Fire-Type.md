@@ -28,34 +28,34 @@ There are 22 Fire-type Pokémon in Let's Go: Yellow.
 
 ## Pure Fire-type Pokémon
 These Pokémon have no secondary typing.
-* Charmander
-* Charmeleon
-* Vulpix
-* Growlithe
-* Arcanine
-* Ponyta
-* Magby
-* Magmar
-* Magmortar
-* Flareon
-* Slugma
+* [Charmander](004-Charmander)
+* [Charmeleon](005-Charmeleon)
+* [Vulpix](040-Vulpix)
+* [Growlithe](067-Growlithe)
+* [Arcanine](068-Arcanine)
+* [Ponyta](087-Ponyta)
+* [Magby](157-Magby)
+* [Magmar](158-Magmar)
+* [Magmortar](159-Magmortar)
+* [Flareon](170-Flareon)
+* [Slugma](241-Slugma)
 
 ## Dual-type Primary Fire Pokémon
 These Pokémon have two types, with Fire as the primary type. If "Secondary STAB" is enabled, the Fire type will receive a full 1.5x STAB modifier.
-* Charizard
-* Ninetales
-* Hisuian Growlithe
-* Hisuian Arcanine
-* Rapidash
-* Alolan Marowak
-* Moltres
-* Magcargo
+* [Charizard](006-Charizard)
+* [Ninetales](041-Ninetales)
+* [Hisuian Growlithe](067-Growlithe-(Hisuian))
+* [Hisuian Arcanine](068-Arcanine-(Hisuian))
+* [Rapidash](088-Rapidash)
+* [Alolan Marowak](120-Marowak-(Alolan))
+* [Moltres](188-Moltres)
+* [Magcargo](242-Magcargo)
 
 ## Dual-type Secondary Fire Pokémon
 These Pokémon have two types, with Fire as the secondary type. If "Secondary STAB" is enabled, the Fire type will receive a reduced 1.25x STAB modifier.
-* Paldean Tauros (Blaze)
-* Houndour
-* Houndoom
+* [Paldean Tauros (Blaze)](161-Tauros-(Paldean))
+* [Houndour](247-Houndour)
+* [Houndoom](248-Houndoom)
 
 # Moves
 There are 12 Fire-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fire-type attacks are Special.
