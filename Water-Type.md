@@ -18,9 +18,6 @@ Water-type Pokémon have the following interaction properties with these move ty
 | :---: | :---: | :---: |
 | Grass<br>Electric | Steel<br>Fire<br>Water<br>Ice | None |
 
-## Additional Properties
-If the user has the Ability Scrappy or Night Vision, their Water-type moves will deal ×1 damage to Ghost-type Pokémon.
-
 # Pokémon
 There are 43 Water-type Pokémon in Let's Go: Yellow.
 
