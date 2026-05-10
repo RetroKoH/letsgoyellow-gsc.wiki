@@ -18,5 +18,15 @@ It evolves into [Melmetal](255-Melmetal) after the player finds every Hex Nut.
 | **Sp. DEF:** | 35 |
 | **Speed:** | 34 |
 
+# Type Matchups
+### Weaknesses
+Fighting, Ground, Fire
+### Resistances
+Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, Fairy
+### Immunities
+Poison*
+
+*_If the attacker has the Ability Potent Acid, this immunity is removed._
+
 # How to Obtain
 Meltan is obtained from the Mystery Box (Given to the player by Bill on Cinnabar Island). It opens after the player defeats the Elite Four and becomes Champion, then takes 400 steps during the post-game.
