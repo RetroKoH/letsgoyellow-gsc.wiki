@@ -17,3 +17,13 @@ It evolves from [Caterpie](010-Caterpie) starting at level 7 and evolves into [B
 | **Sp. ATK:** | 25 |
 | **Sp. DEF:** | 25 |
 | **Speed:** | 30 |
+
+# Type Matchups
+### Weaknesses
+Flying, Rock, Fire
+### Resistances
+Fighting, Ground, Grass, Psychic†, Fairy†
+
+†_Resistances due to type matchup changes._
+### Immunities
+None
