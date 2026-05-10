@@ -19,3 +19,13 @@ It is a variant of [Kangaskhan](137-Kangaskhan).
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
