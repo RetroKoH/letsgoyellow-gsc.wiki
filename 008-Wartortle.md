@@ -20,3 +20,11 @@ It evolves from [Squirtle](007-Squirtle) starting at level 16 and evolves into [
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 58 |
+
+# Type Matchups
+### Weaknesses
+Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+None
