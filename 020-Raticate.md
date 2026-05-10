@@ -21,3 +21,13 @@ It has a dual-type Dark/Normal variant: [Alolan Raticate](020-Raticate-(Alolan))
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 97 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
