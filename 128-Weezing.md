@@ -21,3 +21,13 @@ None
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 60 |
+
+# Type Matchups
+### Weaknesses
+Ground*, Psychic
+
+*_The Ability Levitate turns this weakness into an immunity._
+### Resistances
+Fighting, Poison, Bug, Grass, Fairy
+### Immunities
+None
