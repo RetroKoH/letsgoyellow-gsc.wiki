@@ -16,7 +16,7 @@ Ice-type Pokémon have the following interaction properties with these move type
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Fighting<br>Rock<br>Steel<br>Fire | Ice | None |
+| Fighting<br>Rock<br>Steel<br>Fire | Flying*<br>Water*<br>Ice | None |
 
 ## Additional Properties
 The Defense stat of Ice-type Pokémon is increased by 50% during Hail. They also don't take damage in the weather condition.
