@@ -20,3 +20,10 @@ None
 | **Sp. DEF:** | 35 |
 | **Speed:** | 35 |
 
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark
+### Immunities
+None
