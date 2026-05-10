@@ -22,6 +22,6 @@ None
 ### Weaknesses
 Dark, Ghost
 ### Resistances
-Poison
+Poison, Bug
 ### Immunities
 Normal, Fighting
