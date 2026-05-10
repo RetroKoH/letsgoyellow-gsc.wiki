@@ -20,5 +20,15 @@ It evolves from [Sentret](194-Sentret) starting at level 15.
 | **Sp. DEF:** | 55 |
 | **Speed:** | 90 |
 
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
+
 # How to Obtain
 Furret's pre-evolution, Sentret, is a rare encounter on Routes 1 and 2 in the morning. They start to appear after the player defeats the Elite Four and becomes Champion.
