@@ -20,5 +20,15 @@ None
 | **Sp. DEF:** | 65 |
 | **Speed:** | 20 |
 
+# Type Matchups
+### Weaknesses
+Poison, Bug†, Steel
+
+†_Weakness due to type matchup changes._ 
+### Resistances
+Fighting, Dark
+### Immunities
+Dragon
+
 # How to Obtain
 Togepi is given to the player as an Egg. Subsequent acquisition is only possible via breeding.
