@@ -28,29 +28,29 @@ There are 17 Dark-type Pokémon in Let's Go: Yellow.
 
 ## Pure Dark-type Pokémon
 These Pokémon have no secondary typing.
-* Alolan Meowth
-* Alolan Persian
-* Umbreon
+* [Alolan Meowth](059-Meowth-(Alolan))
+* [Alolan Persian](060-Persian-(Alolan))
+* [Umbreon](172-Umbreon)
 
 ## Dual-type Primary Dark Pokémon
 These Pokémon have two types, with Dark as the primary type. If "Secondary STAB" is enabled, the Dark type will receive a full 1.5x STAB modifier.
-* Alolan Rattata
-* Alolan Raticate
-* Sneasel
-* Weavile
-* Houndour
-* Houndoom
-* Galarian Moltres
+* [Alolan Rattata](019-Rattata-(Alolan))
+* [Alolan Raticate](020-Raticate-(Alolan))
+* [Galarian Moltres](188-Moltres-(Galarian))
+* [Sneasel](235-Sneasel)
+* [Weavile](236-Weavile)
+* [Houndour](247-Houndour)
+* [Houndoom](248-Houndoom)
 
 ## Dual-type Secondary Dark Pokémon
 These Pokémon have two types, with Dark as the secondary type. If "Secondary STAB" is enabled, the Dark type will receive a reduced 1.25x STAB modifier.
-* Alolan Grimer
-* Alolan Muk
-* Hypno
-* Ariados
-* Murkrow
-* Honchkrow
-* Tyranitar
+* [Alolan Grimer](102-Grimer-(Alolan))
+* [Alolan Muk](103-Muk-(Alolan))
+* [Hypno](112-Hypno)
+* [Ariados](201-Ariados)
+* [Murkrow](223-Murkrow)
+* [Honchkrow](224-Honchkrow)
+* [Tyranitar](253-Tyranitar)
 
 # Moves
 There are 12 Dark-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Dark-type attacks are Physical.
