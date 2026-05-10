@@ -18,3 +18,11 @@ None
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 45 |
 | **Speed:** | 55 |
+
+# Type Matchups
+### Weaknesses
+Flying, Fire, Psychic, Ice
+### Resistances
+Fighting, Water, **Grass (x0.25)**, Electric, Fairy
+### Immunities
+None
