@@ -19,3 +19,11 @@ It evolves into [Arbok](024-Arbok) starting at level 22, which evolves into [Adn
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 54 |
 | **Speed:** | 55 |
+
+# Type Matchups
+### Weaknesses
+Ground, Psychic
+### Resistances
+Fighting, Poison, Bug, Grass, Fairy
+### Immunities
+None
