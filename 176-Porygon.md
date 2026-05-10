@@ -19,3 +19,13 @@ Removed trade requirement for evolutions.
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 75 |
 | **Speed:** | 40 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
