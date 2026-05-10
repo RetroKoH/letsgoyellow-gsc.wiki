@@ -9,7 +9,7 @@ Water-type moves have the following effectiveness properties against these Poké
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Ground<br>Rock<br>Fire | Water<br>Grass<br>Dragon | None |
+| Ground<br>Rock<br>Fire | Water<br>Grass<br>Ice*<br>Dragon | None |
 
 ## Defensive Properties
 Water-type Pokémon have the following interaction properties with these move types:
