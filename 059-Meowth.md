@@ -22,3 +22,13 @@ It also has a Steel-type variant: [Galarian Meowth](059-Meowth-(Galarian)).
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 40 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
