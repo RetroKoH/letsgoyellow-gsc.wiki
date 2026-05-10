@@ -18,3 +18,11 @@ None
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Ground
+### Resistances
+Flying, Steel, Electric
+### Immunities
+None
