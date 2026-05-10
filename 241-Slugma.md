@@ -19,3 +19,11 @@ It evolves into [Magcargo](242-Magcargo) starting at level 25.
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 40 |
 | **Speed:** | 20 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
