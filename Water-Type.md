@@ -23,55 +23,55 @@ There are 43 Water-type Pokémon in Let's Go: Yellow.
 
 ## Pure Water-type Pokémon
 These Pokémon have no secondary typing.
-* Squirtle
-* Wartortle
-* Psyduck
-* Poliwag
-* Poliwhirl
-* Politoed
-* Seel
-* Shellder
-* Krabby
-* Kingler
-* Horsea
-* Seadra
-* Goldeen
-* Seaking
-* Staryu
-* Magikarp
-* Vaporeon
+* [Squirtle](007-Squirtle)
+* [Wartortle](008-Wartortle)
+* [Psyduck](062-Psyduck)
+* [Poliwag](069-Poliwag)
+* [Poliwhirl](070-Poliwhirl)
+* [Politoed](072-Politoed)
+* [Seel](099-Seel)
+* [Shellder](104-Shellder)
+* [Krabby](113-Krabby)
+* [Kingler](114-Kingler)
+* [Horsea](138-Horsea)
+* [Seadra](139-Seadra)
+* [Goldeen](141-Goldeen)
+* [Seaking](142-Seaking)
+* [Staryu](143-Staryu)
+* [Magikarp](163-Magikarp)
+* [Vaporeon](168-Vaporeon)
 
 ## Dual-type Primary Water Pokémon
 These Pokémon have two types, with Water as the primary type. If "Secondary STAB" is enabled, the Water type will receive a full 1.5x STAB modifier.
-* Blastoise
-* Golduck
-* Poliwrath
-* Tentacool
-* Tentacruel
-* Slowpoke
-* Slowbro
-* Slowking
-* Dewgong
-* Gnarwall
-* Cloyster
-* Kingdra
-* Starmie
-* Gyarados
-* Lapras
-* Omanyte
-* Omastar
-* Chinchou
-* Lanturn
-* Marill
-* Azumarill
-* Wooper
-* Quagsire
+* [Blastoise](009-Blastoise)
+* [Golduck](063-Golduck)
+* [Poliwrath](071-Poliwrath)
+* [Tentacool](082-Tentacool)
+* [Tentacruel](083-Tentacruel)
+* [Slowpoke](089-Slowpoke)
+* [Slowbro](090-Slowbro)
+* [Slowking](091-Slowking)
+* [Dewgong](100-Dewgong)
+* [Gnarwall](101-Gnarwall)
+* [Cloyster](105-Cloyster)
+* [Kingdra](140-Kingdra)
+* [Starmie](144-Starmie)
+* [Gyarados](164-Gyarados)
+* [Lapras](165-Lapras)
+* [Omanyte](179-Omanyte)
+* [Omastar](180-Omastar)
+* [Chinchou](202-Chinchou)
+* [Lanturn](203-Lanturn)
+* [Marill](213-Marill)
+* [Azumarill](214-Azumarill)
+* [Wooper](220-Wooper)
+* [Quagsire](221-Quagsire)
 
 ## Dual-type Secondary Water Pokémon
 These Pokémon have two types, with Water as the secondary type. If "Secondary STAB" is enabled, the Water type will receive a reduced 1.25x STAB modifier.
-* Paldean Tauros (Aqua Breed)
-* Kabuto
-* Kabutops
+* [Paldean Tauros (Aqua Breed)](161-Tauros-(Paldean))
+* [Kabuto](181-Kabuto)
+* [Kabutops](182-Kabutops)
 
 # Moves
 There are 12 Water-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Water-type attacks are Special.
