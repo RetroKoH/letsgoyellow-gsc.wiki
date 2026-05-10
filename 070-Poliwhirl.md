@@ -19,3 +19,11 @@ It evolves from [Poliwag](069-Poliwag) starting at level 25 and evolves into eit
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+None
