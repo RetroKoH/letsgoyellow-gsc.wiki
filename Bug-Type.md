@@ -9,7 +9,7 @@ Bug-type moves have the following effectiveness properties against these Pokémo
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Dark<br>Grass<br>Psychic | Fighting<br>Flying<br>Poison<br>Steel<br>Fire<br>Ghost<br>Fairy | None |
+| Dark<br>Grass<br>Psychic<br>Fairy* | Fighting<br>Flying<br>Poison<br>Steel<br>Fire<br>Ghost<br>Fairy | None |
 
 ## Defensive Properties
 Bug-type Pokémon have the following interaction properties with these move types:
