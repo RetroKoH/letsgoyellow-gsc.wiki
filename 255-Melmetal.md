@@ -17,3 +17,13 @@ None
 | **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 34 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Ground, Fire
+### Resistances
+Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, Fairy
+### Immunities
+Poison*
+
+*_If the attacker has the Ability Potent Acid, this immunity is removed._
