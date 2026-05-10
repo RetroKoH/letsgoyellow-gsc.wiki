@@ -9,14 +9,14 @@ Fairy-type moves have the following effectiveness properties against these Poké
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Fighting<br>Dark<br>Dragon | Poison<br>Steel<br>Fire | None |
+| Fighting<br>Dark<br>Dragon | Poison<br>Bug*<br>Steel<br>Fire | None |
 
 ## Defensive Properties
 Fairy-type Pokémon have the following interaction properties with these move types:
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Poison<br>Steel | Fighting<br>Bug<br>Dark | Dragon |
+| Poison<br>Bug*<br>Steel | Fighting<br>Dark | Dragon |
 
 ## Additional Properties
 N/A
