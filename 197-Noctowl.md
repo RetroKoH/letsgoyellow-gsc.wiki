@@ -20,3 +20,11 @@ It evolves from [Hoothoot](196-Hoothoot) starting at level 20.
 | **Sp. ATK:** | 86 |
 | **Sp. DEF:** | 96 |
 | **Speed:** | 70 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Fighting, Bug, Grass
+### Immunities
+Ground
