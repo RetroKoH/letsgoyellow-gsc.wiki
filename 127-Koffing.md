@@ -22,7 +22,9 @@ None
 
 # Type Matchups
 ### Weaknesses
-Ground, Psychic
+Ground*, Psychic
+
+*_The Ability Levitate turns this weakness into an immunity._
 ### Resistances
 Fighting, Poison, Bug, Grass, Fairy
 ### Immunities
