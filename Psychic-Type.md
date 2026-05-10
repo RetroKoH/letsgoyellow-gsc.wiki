@@ -9,7 +9,7 @@ Psychic-type moves have the following effectiveness properties against these Pok
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Fighting<br>Poison | Steel<br>Psychic | Dark |
+| Fighting<br>Poison | Bug*<br>Steel<br>Psychic | Dark |
 
 ## Defensive Properties
 Psychic-type Pokémon have the following interaction properties with these move types:
