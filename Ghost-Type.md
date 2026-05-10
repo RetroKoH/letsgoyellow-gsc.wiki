@@ -28,21 +28,21 @@ There are 9 Ghost-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ghost-type Pokémon
 These Pokémon have no secondary typing.
-* Misdreavus
+* [Misdreavus](225-Misdreavus)
 
 ## Dual-type Primary Ghost Pokémon
 These Pokémon have two types, with Ghost as the primary type. If "Secondary STAB" is enabled, the Ghost type will receive a full 1.5x STAB modifier.
-* Paraspect
-* Gastly
-* Haunter
-* Gengar
-* Mismagius
+* [Paraspect](054-Paraspect)
+* [Gastly](106-Gastly)
+* [Haunter](107-Haunter)
+* [Gengar](108-Gengar)
+* [Mismagius](226-Mismagius)
 
 ## Dual-type Secondary Ghost Pokémon
 These Pokémon have two types, with Ghost as the secondary type. If "Secondary STAB" is enabled, the Ghost type will receive a reduced 1.25x STAB modifier.
-* Ninetales
-* Annihilape
-* Alolan Marowak
+* [Ninetales](041-Ninetales)
+* [Annihilape](066-Annihilape)
+* [Alolan Marowak](120-Marowak-(Alolan))
 
 # Moves
 There are 9 Ghost-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ghost-type attacks are Special.
