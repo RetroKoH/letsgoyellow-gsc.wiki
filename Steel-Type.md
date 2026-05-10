@@ -28,29 +28,29 @@ There are 17 Steel-type Pokémon in Let's Go: Yellow.
 
 ## Pure Steel-type Pokémon
 These Pokémon have no secondary typing.
-* Galarian Meowth
-* Perrserker
-* Meltan
-* Melmetal
+* [Galarian Meowth](059-Meowth-(Galarian))
+* [Perrserker](061-Perrserker)
+* [Meltan](254-Meltan)
+* [Melmetal](255-Melmetal)
 
 ## Dual-type Primary Steel Pokémon
 These Pokémon have two types, with Steel as the primary type. If "Secondary STAB" is enabled, the Steel type will receive a full 1.5x STAB modifier.
-* Steelix
-* Skarmory
+* [Steelix](110-Steelix)
+* [Skarmory](246-Skarmory)
 
 ## Dual-type Secondary Steel Pokémon
 These Pokémon have two types, with Steel as the secondary type. If "Secondary STAB" is enabled, the Steel type will receive a reduced 1.25x STAB modifier.
-* Blastoise
-* Alolan Sandshrew
-* Alolan Sandslash
-* Alolan Diglett
-* Alolan Dugtrio
-* Magnemite
-* Magneton
-* Magnezone
-* Scizor
-* Pineco
-* Forretress
+* [Blastoise](009-Blastoise)
+* [Alolan Sandshrew](029-Sandshrew-(Alolan))
+* [Alolan Sandslash](030-Sandslash-(Alolan))
+* [Alolan Diglett](057-Diglett-(Alolan))
+* [Alolan Dugtrio](058-Dugtrio-(Alolan))
+* [Magnemite](092-Magnemite)
+* [Magneton](093-Magneton)
+* [Magnezone](094-Magnezone)
+* [Scizor](149-Scizor)
+* [Pineco](227-Pineco)
+* [Forretress](228-Forretress)
 
 # Moves
 There are 8 Steel-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Steel-type attacks are Physical.
