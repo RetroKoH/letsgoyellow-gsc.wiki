@@ -26,43 +26,43 @@ There are 31 Psychic-type Pokémon in Let's Go: Yellow.
 
 ## Pure Psychic-type Pokémon
 These Pokémon have no secondary typing.
-* Abra
-* Kadabra
-* Alakazam
-* Galarian Ponyta
-* Galarian Slowpoke
-* Drowzee
-* Espeon
-* Mewtwo
-* Mew
+* [Abra](073-Abra)
+* [Kadabra](074-Kadabra)
+* [Alakazam](075-Alakazam)
+* [Galarian Ponyta](087-Ponyta-(Galarian))
+* [Galarian Slowpoke](089-Slowpoke-(Galarian))
+* [Drowzee](111-Drowzee)
+* [Espeon](171-Espeon)
+* [Mewtwo](192-Mewtwo)
+* [Mew](193-Mew)
 
 ## Dual-type Primary Psychic Pokémon
 These Pokémon have two types, with Psychic as the primary type. If "Secondary STAB" is enabled, the Psychic type will receive a full 1.5x STAB modifier.
-* Galarian Rapidash
-* Hypno
-* Mime Jr.
-* Mr. Mime
-* Natu
-* Xatu
-* Galarian Articuno
+* [Galarian Rapidash](088-Rapidash-(Galarian))
+* [Hypno](112-Hypno)
+* [Mime Jr.](145-Mime-Jr)
+* [Mr. Mime](146-Mr-Mime)
+* [Galarian Articuno](186-Articuno-(Galarian))
+* [Natu](207-Natu)
+* [Xatu](208-Xatu)
 
 ## Dual-type Secondary Psychic Pokémon
 These Pokémon have two types, with Psychic as the secondary type. If "Secondary STAB" is enabled, the Psychic type will receive a reduced 1.25x STAB modifier.
-* Alolan Raichu
-* Golduck
-* Slowpoke
-* Slowbro
-* Galarian Slowbro
-* Slowking
-* Galarian Slowking
-* Exeggcute
-* Exeggutor
-* Starmie
-* Galarian Mr. Mime
-* Mr. Rime
-* Smoochum
-* Jynx
-* Hijynx
+* [Alolan Raichu](028-Raichu-(Alolan))
+* [Golduck](063-Golduck)
+* [Slowpoke](089-Slowpoke)
+* [Slowbro](090-Slowbro)
+* [Galarian Slowbro](090-Slowbro-(Galarian))
+* [Slowking](091-Slowking)
+* [Galarian Slowking](091-Slowking-(Galarian))
+* [Exeggcute](117-Exeggcute)
+* [Exeggutor](118-Exeggutor)
+* [Starmie](144-Starmie)
+* [Galarian Mr. Mime](146-Mr-Mime-(Galarian))
+* [Mr. Rime](147-Mr-Rime)
+* [Smoochum](151-Smoochum)
+* [Jynx](152-Jynx)
+* [Hijynx](153-Hijynx)
 
 # Moves
 There are 16 Psychic-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Psychic-type attacks are Special.
