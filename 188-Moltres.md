@@ -21,5 +21,13 @@ It has a dual-type Dark/Flying variant: [Galarian Moltres](188-Moltres-(Galarian
 | **Sp. DEF:** | 85 |
 | **Speed:** | 90 |
 
+# Type Matchups
+### Weaknesses
+**Rock (4x)**, Water, Electric
+### Resistances
+Fighting, **Bug (0.25x)**, Steel, Fire, **Grass (0.25x)**, Fairy
+### Immunities
+Ground
+
 # How to Obtain
 Moltres is found in the Cinnabar Volcano after the player has defeated Thu-Fi-Zer in the Silph Co. building.
