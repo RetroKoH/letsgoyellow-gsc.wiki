@@ -26,7 +26,7 @@ Flying, Fire*, Psychic, Ice*
 
 *_The Ability Thick Fat effectively removes these weaknesses._
 ### Resistances
-Fighting, Water, Grass, Electric, Fairy
+Fighting, Water, **Grass (x0.25)**, Electric, Fairy
 ### Immunities
 None
 
