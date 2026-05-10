@@ -19,3 +19,11 @@ It evolves into [Charmeleon](005-Charmeleon) starting at level 16, which evolves
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 65 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
