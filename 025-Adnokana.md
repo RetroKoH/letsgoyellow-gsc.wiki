@@ -19,3 +19,11 @@ Adnokana is a new Pokémon designed exclusively for Let's Go Yellow.
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 89 |
 | **Speed:** | 80 |
+
+# Type Matchups
+### Weaknesses
+Ground, Psychic, Ice, Dragon
+### Resistances
+Fighting, Poison, Bug, Fire, Water, **Grass (0.25x)**, Electric
+### Immunities
+None
