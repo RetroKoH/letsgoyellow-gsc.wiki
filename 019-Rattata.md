@@ -21,3 +21,11 @@ None
 | **Sp. ATK:** | 25 |
 | **Sp. DEF:** | 35 |
 | **Speed:** | 72 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost
