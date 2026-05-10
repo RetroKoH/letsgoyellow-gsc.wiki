@@ -20,3 +20,11 @@ It evolves from [Tyrogue](121-Tyrogue) starting at level 20 when Tyrogue's Attac
 | **Sp. ATK:** | 35 |
 | **Sp. DEF:** | 110 |
 | **Speed:** | 70 |
+
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark
+### Immunities
+None
