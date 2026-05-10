@@ -23,3 +23,11 @@ They are variants of [Tauros](161-Tauros).
 | **Sp. ATK:** | 30 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 100 |
+
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark
+### Immunities
+None
