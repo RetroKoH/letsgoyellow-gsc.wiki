@@ -21,3 +21,13 @@ It has a Dark-type variant: [Alolan Persian](060-Persian-(Alolan)).
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 115 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
