@@ -26,36 +26,36 @@ There are 24 Bug-type Pokémon in Let's Go: Yellow.
 
 ## Pure Bug-type Pokémon
 These Pokémon have no secondary typing.
-* Caterpie
-* Metapod
+* [Caterpie](010-Caterpie)
+* [Metapod](011-Metapod)
 
 ## Dual-type Primary Bug Pokémon
 These Pokémon have two types, with Bug as the primary type. If "Secondary STAB" is enabled, the Bug type will receive a full 1.5x STAB modifier.
-* Butterfree
-* Weedle
-* Kakuna
-* Beedrill
-* Paras
-* Parasect
-* Scyther
-* Scizor
-* Kleavor
-* Pinsir
-* Ledyba
-* Ledian
-* Spinarak
-* Ariados
-* Yanma
-* Yanmega
-* Pineco
-* Forretress
-* Shuckle
-* Heracross
+* [Butterfree](012-Butterfree)
+* [Weedle](013-Weedle)
+* [Kakuna](014-Kakuna)
+* [Beedrill](015-Beedrill)
+* [Paras](052-Paras)
+* [Parasect](053-Parasect)
+* [Scyther](148-Scyther)
+* [Scizor](149-Scizor)
+* [Kleavor](150-Kleavor)
+* [Pinsir](160-Pinsir)
+* [Ledyba](198-Ledyba)
+* [Ledian](199-Ledian)
+* [Spinarak](200-Spinarak)
+* [Ariados](201-Ariados)
+* [Yanma](218-Yanma)
+* [Yanmega](219-Yanmega)
+* [Pineco](227-Pineco)
+* [Forretress](228-Forretress)
+* [Shuckle](233-Shuckle)
+* [Heracross](234-Heracross)
 
 ## Dual-type Secondary Bug Pokémon
 These Pokémon have two types, with Bug as the secondary type. If "Secondary STAB" is enabled, the Bug type will receive a reduced 1.25x STAB modifier.
-* Venonat
-* Venomoth
+* [Venonat](055-Venonat)
+* [Venomoth](056-Venomoth)
 
 # Moves
 There are 14 Bug-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Bug-type attacks are Physical.
