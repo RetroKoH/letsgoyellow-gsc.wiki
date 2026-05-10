@@ -33,45 +33,45 @@ There are 33 Ground-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ground-type Pokémon
 These Pokémon have no secondary typing.
-* Sandshrew
-* Sandslash
-* Diglett
-* Dugtrio
-* Cubone
-* Marowak
-* Phanpy
-* Donphan
+* [Sandshrew](029-Sandshrew)
+* [Sandslash](030-Sandslash)
+* [Diglett](057-Diglett)
+* [Dugtrio](058-Dugtrio)
+* [Cubone](119-Cubone)
+* [Marowak](120-Marowak)
+* [Phanpy](249-Phanpy)
+* [Donphan](250-Donphan)
 
 ## Dual-type Primary Ground Pokémon
 These Pokémon have two types, with Ground as the primary type. If "Secondary STAB" is enabled, the Ground type will receive a full 1.5x STAB modifier.
-* Alolan Diglett
-* Alolan Dugtrio
-* Rhyhorn
-* Rhydon
-* Rhyperior
-* Gligar
-* Gliscor
-* Ursaluna
+* [Alolan Diglett](057-Diglett-(Alolan))
+* [Alolan Dugtrio](058-Dugtrio-(Alolan))
+* [Rhyhorn](129-Rhyhorn)
+* [Rhydon](130-Rhydon)
+* [Rhyperior](131-Rhyperior)
+* [Gligar](229-Gligar)
+* [Gliscor](230-Gliscor)
+* [Ursaluna](240-Ursaluna)
 
 ## Dual-type Secondary Ground Pokémon
 These Pokémon have two types, with Ground as the secondary type. If "Secondary STAB" is enabled, the Ground type will receive a reduced 1.25x STAB modifier.
-* Nidoqueen
-* Nidoking
-* Geodude
-* Graveler
-* Golem
-* Onix
-* Steelix
-* Pinsir
-* Wooper
-* Paldean Wooper
-* Quagsire
-* Clodsire
-* Swinub
-* Piloswine
-* Mamoswine
-* Larvitar
-* Pupitar
+* [Nidoqueen](033-Nidoqueen)
+* [Nidoking](036-Nidoking)
+* [Geodude](084-Geodude)
+* [Graveler](085-Graveler)
+* [Golem](086-Golem)
+* [Onix](109-Onix)
+* [Steelix](110-Steelix)
+* [Pinsir](160-Pinsir)
+* [Wooper](220-Wooper)
+* [Paldean Wooper](220-Wooper-(Paldean))
+* [Quagsire](221-Quagsire)
+* [Clodsire](222-Clodsire)
+* [Swinub](243-Swinub)
+* [Piloswine](244-Piloswine)
+* [Mamoswine](245-Mamoswine)
+* [Larvitar](251-Larvitar)
+* [Pupitar](252-Pupitar)
 
 # Moves
 There are 9 Ground-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ground-type attacks are Physical.
