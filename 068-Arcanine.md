@@ -21,3 +21,11 @@ It has a dual-type Fire/Rock variant: [Hisuian Arcanine](068-Arcanine-(Hisuian))
 | **Sp. ATK:** | 100 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 95 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
