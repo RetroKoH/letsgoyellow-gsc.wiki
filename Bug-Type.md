@@ -16,7 +16,7 @@ Bug-type Pokémon have the following interaction properties with these move type
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Flying<br>Rock<br>Fire | Fighting<br>Ground<br>Grass | None |
+| Flying<br>Rock<br>Fire | Fighting<br>Ground<br>Dark*<br>Grass<br>Psychic*<br>Fairy* | None |
 
 ## Additional Properties
 Bug-type Pokemon are immune to being Confused. (_New_)
