@@ -19,3 +19,11 @@ It evolves from [Charmeleon](005-Charmeleon) starting at level 36. It is the fin
 | **Sp. ATK:** | 109 |
 | **Sp. DEF:** | 85 |
 | **Speed:** | 100 |
+
+# Type Matchups
+### Weaknesses
+**Rock (4x)**, Water, Electric
+### Resistances
+Fighting, **Bug (0.25x)**, Steel, Fire, **Grass (0.25x)**, Fairy
+### Immunities
+Ground
