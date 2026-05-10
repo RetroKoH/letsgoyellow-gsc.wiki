@@ -26,36 +26,36 @@ There are 24 Grass-type Pokémon in Let's Go: Yellow.
 
 ## Pure Grass-type Pokémon
 These Pokémon have no secondary typing.
-* Bellossom
-* Tangela
-* Tangrowth
-* Leafeon
+* [Bellossom](051-Bellossom)
+* [Tangela](135-Tangela)
+* [Tangrowth](136-Tangrowth)
+* [Leafeon](173-Leafeon)
 
 ## Dual-type Primary Grass Pokémon
 These Pokémon have two types, with Grass as the primary type. If "Secondary STAB" is enabled, the Grass type will receive a full 1.5x STAB modifier.
-* Bulbasaur
-* Ivysaur
-* Venusaur
-* Oddish
-* Gloom
-* Bellsprout
-* Weepinbell
-* Victreebel
-* Exeggcute
-* Exeggutor
-* Alolan Exeggutor
-* Hoppip
-* Skiploom
-* Jumpluff
+* [Bulbasaur](001-Bulbasaur)
+* [Ivysaur](002-Ivysaur)
+* [Venusaur](003-Venusaur)
+* [Oddish](048-Oddish)
+* [Gloom](049-Gloom)
+* [Bellsprout](079-Bellsprout)
+* [Weepinbell](080-Weepinbell)
+* [Victreebel](081-Victreebel)
+* [Exeggcute](117-Exeggcute)
+* [Exeggutor](118-Exeggutor)
+* [Alolan Exeggutor](118-Exeggutor-(Alolan))
+* [Hoppip](215-Hoppip)
+* [Skiploom](216-Skiploom)
+* [Jumpluff](217-Jumpluff)
 
 ## Dual-type Secondary Grass Pokémon
 These Pokémon have two types, with Grass as the secondary type. If "Secondary STAB" is enabled, the Grass type will receive a reduced 1.25x STAB modifier.
-* Vileplume
-* Paras
-* Parasect
-* Paraspect
-* Hisuian Voltorb
-* Hisuian Electrode
+* [Vileplume](050-Vileplume)
+* [Paras](052-Paras)
+* [Parasect](053-Parasect)
+* [Paraspect](054-Paraspect)
+* [Hisuian Voltorb](115-Voltorb-(Hisuian))
+* [Hisuian Electrode](116-Electrode-(Hisuian))
 
 # Moves
 There are 17 Grass-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Grass-type attacks are Special.
