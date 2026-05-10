@@ -19,3 +19,11 @@ It evolves from [Krabby](113-Krabby) starting at level 28.
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 75 |
+
+# Type Matchups
+### Weaknesses
+Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+None
