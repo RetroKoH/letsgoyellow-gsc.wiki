@@ -18,3 +18,11 @@ It evolves into [Flaaffy](210-Flaaffy) starting at level 15, which evolves into 
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 45 |
 | **Speed:** | 35 |
+
+# Type Matchups
+### Weaknesses
+Ground
+### Resistances
+Flying, Steel, Electric
+### Immunities
+None
