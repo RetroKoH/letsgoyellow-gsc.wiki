@@ -21,3 +21,11 @@ It evolves into [Dewgong](100-Dewgong) starting at level 34, which evolves into 
 | **Sp. ATK:** | 45 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 45 |
+
+# Type Matchups
+### Weaknesses
+Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+None
