@@ -25,9 +25,26 @@ They are variants of [Tauros](161-Tauros).
 | **Speed:** | 100 |
 
 # Type Matchups
+## Combat Breed (Fighting)
 ### Weaknesses
 Flying, Psychic, Fairy
 ### Resistances
 Rock, Bug, Dark
+### Immunities
+None
+
+## Blaze Breed (Fighting/Fire)
+### Weaknesses
+Flying, Ground, Water, Psychic
+### Resistances
+**Bug (0.25x)**, Dark, Steel, Fire, Grass, Ice
+### Immunities
+None
+
+## Combat Breed (Fighting)
+### Weaknesses
+Flying, Grass, Electric, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark, Steel, Fire, Water, Ice
 ### Immunities
 None
