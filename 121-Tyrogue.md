@@ -22,3 +22,11 @@ It evolves into one of three different Pokémon starting at level 20:
 | **Sp. ATK:** | 35 |
 | **Sp. DEF:** | 35 |
 | **Speed:** | 35 |
+
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark
+### Immunities
+None
