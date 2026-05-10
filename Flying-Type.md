@@ -9,7 +9,7 @@ Flying-type moves have the following effectiveness properties against these Pok√
 
 | **Super Effective (2x):**  | **Not Very Effective (0.5x):** | **Ineffective (0x):** |
 | :---: | :---: | :---: |
-| Fighting<br>Bug<br>Grass | Rock<br>Steel<br>Electric | None |
+| Fighting<br>Bug<br>Grass | Rock<br>Steel<br>Electric<br>Ice* | None |
 
 ## Defensive Properties
 Flying-type Pok√©mon have the following interaction properties with these move types:
