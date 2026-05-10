@@ -26,32 +26,32 @@ There are 20 Ice-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ice-type Pokémon
 These Pokémon have no secondary typing.
-* Alolan Vulpix
-* Glaceon
+* [Alolan Vulpix](040-Vulpix-(Alolan))
+* [Glaceon](174-Glaceon)
 
 ## Dual-type Primary Ice Pokémon
 These Pokémon have two types, with Ice as the primary type. If "Secondary STAB" is enabled, the Ice type will receive a full 1.5x STAB modifier.
-* Alolan Sandshrew
-* Alolan Sandslash
-* Alolan Ninetales
-* Galarian Mr. Mime
-* Mr. Rime
-* Smoochum
-* Jynx
-* Hijynx
-* Articuno
-* Swinub
-* Piloswine
-* Mamoswine
+* [Alolan Sandshrew](029-Sandshrew-(Alolan))
+* [Alolan Sandslash](030-Sandslash-(Alolan))
+* [Alolan Ninetales](041-Ninetales-(Alolan))
+* [Galarian Mr. Mime](146-Mr-Mime-(Galarian))
+* [Mr. Rime](147-Mr-Rime)
+* [Smoochum](151-Smoochum)
+* [Jynx](152-Jynx)
+* [Hijynx](153-Hijynx)
+* [Articuno](186-Articuno)
+* [Swinub](243-Swinub)
+* [Piloswine](244-Piloswine)
+* [Mamoswine](245-Mamoswine)
 
 ## Dual-type Secondary Ice Pokémon
 These Pokémon have two types, with Ice as the secondary type. If "Secondary STAB" is enabled, the Ice type will receive a reduced 1.25x STAB modifier.
-* Dewgong
-* Gnarwall
-* Cloyster
-* Lapras
-* Sneasel
-* Weavile
+* [Dewgong](100-Dewgong)
+* [Gnarwall](101-Gnarwall)
+* [Cloyster](105-Cloyster)
+* [Lapras](165-Lapras)
+* [Sneasel](235-Sneasel)
+* [Weavile](236-Weavile)
 
 # Moves
 There are 15 Ice-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Ice-type attacks are Special.
