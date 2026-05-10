@@ -20,3 +20,13 @@ It evolves into [Metapod](011-Metapod) starting at level 7, which evolves into [
 | **Sp. ATK:** | 20 |
 | **Sp. DEF:** | 20 |
 | **Speed:** | 45 |
+
+# Type Matchups
+### Weaknesses
+Flying, Rock, Fire
+### Resistances
+Fighting, Ground, Grass, Psychic†, Fairy†
+
+†_Resistances due to type matchup changes._
+### Immunities
+None
