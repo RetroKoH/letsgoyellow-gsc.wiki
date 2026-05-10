@@ -21,3 +21,11 @@ It has a dual-type Fire/Rock variant: [Hisuian Growlithe](067-Growlithe-(Hisuian
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 60 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
