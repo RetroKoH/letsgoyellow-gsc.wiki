@@ -24,4 +24,6 @@ Dark, Ghost
 ### Resistances
 Poison, Bug
 ### Immunities
-Normal, Fighting
+Normal*, Fighting
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
