@@ -26,57 +26,57 @@ There are 41 Poison-type Pokémon in Let's Go: Yellow.
 
 ## Pure Poison-type Pokémon
 These Pokémon have no secondary typing.
-* Ekans
-* Arbok
-* Nidoran♀
-* Nidorina
-* Nidoran♂
-* Nidorino
-* Grimer
-* Muk
-* Koffing
-* Weezing
+* [Ekans](023-Ekans)
+* [Arbok](024-Arbok)
+* [Nidoran♀](031-Nidoran♀)
+* [Nidorina](032-Nidorina)
+* [Nidoran♂](034-Nidoran♂)
+* [Nidorino](035-Nidorino)
+* [Grimer](102-Grimer)
+* [Muk](103-Muk)
+* [Koffing](127-Koffing)
+* [Weezing](128-Weezing)
 
 ## Dual-type Primary Poison Pokémon
 These Pokémon have two types, with Poison as the primary type. If "Secondary STAB" is enabled, the Poison type will receive a full 1.5x STAB modifier.
-* Adnokana
-* Nidoqueen
-* Nidoking
-* Zubat
-* Golbat
-* Crobat
-* Vileplume
-* Venonat
-* Venomoth
-* Galarian Slowbro
-* Galarian Slowking
-* Alolan Grimer
-* Alolan Muk
-* Galarian Weezing
-* Paldean Wooper
-* Clodsire
+* [Adnokana](025-Adnokana)
+* [Nidoqueen](033-Nidoqueen)
+* [Nidoking](036-Nidoking)
+* [Zubat](045-Zubat)
+* [Golbat](046-Golbat)
+* [Crobat](047-Crobat)
+* [Vileplume](050-Vileplume)
+* [Venonat](055-Venonat)
+* [Venomoth](056-Venomoth)
+* [Galarian Slowbro](090-Slowbro-(Galarian))
+* [Galarian Slowking](091-Slowking-(Galarian))
+* [Alolan Grimer](102-Grimer-(Alolan))
+* [Alolan Muk](103-Muk-(Alolan))
+* [Galarian Weezing](128-Weezing-(Galarian))
+* [Paldean Wooper](220-Wooper-(Paldean))
+* [Clodsire](222-Clodsire)
 
 ## Dual-type Secondary Poison Pokémon
 These Pokémon have two types, with Poison as the secondary type. If "Secondary STAB" is enabled, the Poison type will receive a reduced 1.25x STAB modifier.
-* Bulbasaur
-* Ivysaur
-* Venusaur
-* Weedle
-* Kakuna
-* Beedrill
-* Oddish
-* Gloom
-* Bellsprout
-* Weepinbell
-* Victreebel
-* Tentacool
-* Tentacruel
-* Gastly
-* Haunter
-* Gengar
-* Spinarak
-* Hisuian Sneasel
-* Sneasler
+* [Bulbasaur](001-Bulbasaur)
+* [Ivysaur](002-Ivysaur)
+* [Venusaur](003-Venusaur)
+* [Weedle](013-Weedle)
+* [Kakuna](014-Kakuna)
+* [Beedrill](015-Beedrill)
+* [Oddish](048-Oddish)
+* [Gloom](049-Gloom)
+* [Bellsprout](079-Bellsprout)
+* [Weepinbell](080-Weepinbell)
+* [Victreebel](081-Victreebel)
+* [Tentacool](082-Tentacool)
+* [Tentacruel](083-Tentacruel)
+* [Gastly](106-Gastly)
+* [Haunter](107-Haunter)
+* [Gengar](108-Gengar)
+* [Spinarak](200-Spinarak)
+* [Hisuian Sneasel](235-Sneasel-(Hisuian))
+* [Sneasler](237-Sneasler)
 
 # Moves
 There are 15 Poison-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Poison-type attacks are Physical.
