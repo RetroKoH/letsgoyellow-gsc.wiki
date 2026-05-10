@@ -3,7 +3,7 @@
 It evolves from [Phanpy](249-Phanpy) starting at level 25.
 
 # Changes
-- Changes are being considered, such as an Ability change, or the Fighting-type (a la Great Tusk)
+- Changes are being considered, such as an Ability change
 
 # Abilities
 * [Sturdy](Sturdy)
@@ -18,3 +18,11 @@ It evolves from [Phanpy](249-Phanpy) starting at level 25.
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 60 |
 | **Speed:** | 50 |
+
+# Type Matchups
+### Weaknesses
+Water, Grass, Ice
+### Resistances
+Poison, Rock
+### Immunities
+Electric
