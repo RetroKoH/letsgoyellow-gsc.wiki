@@ -26,35 +26,35 @@ There are 23 Electric-type Pokémon in Let's Go: Yellow.
 
 ## Pure Electric-type Pokémon
 These Pokémon have no secondary typing.
-* Pichu
-* Pikachu
-* Raichu
-* Voltorb
-* Electrode
-* Elekid
-* Electabuzz
-* Electivire
-* Jolteon
-* Mareep
-* Flaaffy 
+* [Pichu](026-Pichu)
+* [Pikachu](027-Pikachu)
+* [Raichu](028-Raichu)
+* [Voltorb](115-Voltorb)
+* [Electrode](116-Electrode)
+* [Elekid](154-Elekid)
+* [Electabuzz](155-Electabuzz)
+* [Electivire](156-Electivire)
+* [Jolteon](169-Jolteon)
+* [Mareep](209-Mareep)
+* [Flaaffy](210-Flaaffy) 
 
 ## Dual-type Primary Electric Pokémon
 These Pokémon have two types, with Electric as the primary type. If "Secondary STAB" is enabled, the Electric type will receive a full 1.5x STAB modifier.
-* Alolan Raichu
-* Magnemite
-* Magneton
-* Magnezone
-* Hisuian Voltorb
-* Hisuian Electrode
-* Ampharos
+* [Alolan Raichu](028-Raichu-(Alolan))
+* [Magnemite](092-Magnemite)
+* [Magneton](093-Magneton)
+* [Magnezone](094-Magnezone)
+* [Hisuian Voltorb](115-Voltorb-(Hisuian))
+* [Hisuian Electrode](116-Electrode-(Hisuian))
+* [Ampharos](211-Ampharos)
 
 ## Dual-type Secondary Electric Pokémon
 These Pokémon have two types, with Electric as the secondary type. If "Secondary STAB" is enabled, the Electric type will receive a reduced 1.25x STAB modifier.
-* Alolan Geodude
-* Alolan Graveler
-* Alolan Golem
-* Chinchou
-* Lanturn
+* [Alolan Geodude](084-Geodude-(Alolan))
+* [Alolan Graveler](085-Graveler-(Alolan))
+* [Alolan Golem](086-Golem-(Alolan))
+* [Chinchou](202-Chinchou)
+* [Lanturn](203-Lanturn)
 
 # Moves
 There are 8 Electric-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Electric-type attacks are Special.
