@@ -19,3 +19,15 @@ Removed trade requirement for evolutions.
 | **Sp. ATK:** | 135 |
 | **Sp. DEF:** | 75 |
 | **Speed:** | 90 |
+
+# Type Matchups
+_**Note:** If Porygon-Z has the Ability Glitch, their Fighting weakness becomes a resistance, and their Ghost immunity becomes a weakness._
+
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed. If Porygon-Z has the Ability Glitch, and the Ghost immunity is removed, nothing else about the type interaction changes._
