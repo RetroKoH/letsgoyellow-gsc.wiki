@@ -23,3 +23,11 @@ It has a Psychic-type variant: [Galarian Ponyta](087-Ponyta-(Galarian)).
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
