@@ -19,3 +19,11 @@ It evolves from [Ekans](023-Ekans) starting at level 22 and evolves into [Adnoka
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 79 |
 | **Speed:** | 80 |
+
+# Type Matchups
+### Weaknesses
+Ground, Psychic
+### Resistances
+Fighting, Poison, Bug, Grass, Fairy
+### Immunities
+None
