@@ -21,3 +21,11 @@ It evolves from [Wartortle](008-Wartortle) starting at level 36. It is the final
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 105 |
 | **Speed:** | 78 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Ground, Electric
+### Resistances
+Normal, Flying, Rock, Bug, **Steel (0.25x)**, Water, Psychic, **Ice (0.25x)**, Dragon, Fairy
+### Immunities
+Poison
