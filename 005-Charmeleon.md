@@ -19,3 +19,11 @@ It evolves from [Charmander](004-Charmander) starting at level 16 and evolves in
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 80 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
