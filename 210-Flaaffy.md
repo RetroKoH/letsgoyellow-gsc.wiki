@@ -18,3 +18,11 @@ It evolves from [Mareep](209-Mareep) starting at level 15 and evolves into [Amph
 | **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 60 |
 | **Speed:** | 45 |
+
+# Type Matchups
+### Weaknesses
+Ground
+### Resistances
+Flying, Steel, Electric
+### Immunities
+None
