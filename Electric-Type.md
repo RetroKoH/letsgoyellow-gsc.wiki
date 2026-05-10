@@ -16,7 +16,7 @@ Electric-type Pokémon have the following interaction properties with these move
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Ground | Steel<br>Flying<br>Electric | None |
+| Ground | Flying<br>Steel<br>Electric | None |
 
 ## Additional Properties
 Electric Pokémon can't be Paralyzed.
