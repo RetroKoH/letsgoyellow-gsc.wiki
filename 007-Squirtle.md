@@ -20,3 +20,11 @@ It evolves into [Wartortle](008-Wartortle) starting at level 16, which evolves i
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 64 |
 | **Speed:** | 43 |
+
+# Type Matchups
+### Weaknesses
+Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+None
