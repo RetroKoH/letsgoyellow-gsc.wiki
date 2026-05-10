@@ -21,3 +21,11 @@ It is a variant of [Persian](060-Persian).
 | **Sp. ATK:** | 75 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 115 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Bug, Fairy
+### Resistances
+Ghost, Dark
+### Immunities
+Psychic
