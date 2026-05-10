@@ -19,3 +19,11 @@ It evolves from [Gloom](049-Gloom) when exposed to a Leaf Stone. It is one of [O
 | **Sp. ATK:** | 110 |
 | **Sp. DEF:** | 90 |
 | **Speed:** | 50 |
+
+# Type Matchups
+### Weaknesses
+Flying, Fire, Psychic, Ice
+### Resistances
+Fighting, Water, **Grass (x0.25)**, Electric, Fairy
+### Immunities
+None
