@@ -28,4 +28,6 @@ Fighting
 ### Resistances
 None
 ### Immunities
-Ghost
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
