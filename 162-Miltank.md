@@ -19,3 +19,13 @@ It doesn't evolve into, or from, any known Pokémon.
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 100 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
