@@ -19,3 +19,13 @@ None
 | **Sp. ATK:** | 45 |
 | **Sp. DEF:** | 55 |
 | **Speed:** | 15 |
+
+# Type Matchups
+### Weaknesses
+Poison, Bug†, Steel
+
+†_Weakness due to type matchup changes._ 
+### Resistances
+Fighting, Dark
+### Immunities
+Dragon
