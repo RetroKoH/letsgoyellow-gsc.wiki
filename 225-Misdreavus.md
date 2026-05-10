@@ -26,5 +26,5 @@ Poison, Bug
 ### Immunities
 Normal*, Fighting
 
-*_If the attacker has the Ability Night Vision, this immunity is removed._
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
 _**Note:** If the attacker has the Ability Scrappy, both immunities are removed._
