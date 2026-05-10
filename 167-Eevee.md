@@ -28,3 +28,13 @@ None
 | **Sp. ATK:** | 45 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 55 |
+
+# Type Matchups
+### Weaknesses
+Fighting
+### Resistances
+None
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
