@@ -26,34 +26,34 @@ There are 22 Fairy-type Pokémon in Let's Go: Yellow.
 
 ## Pure Fairy-type Pokémon
 These Pokémon have no secondary typing.
-* Cleffa
-* Clefairy
-* Clefable
-* Sylveon
-* Togepi
+* [Cleffa](037-Cleffa)
+* [Clefairy](038-Clefairy)
+* [Clefable](039-Clefable)
+* [Sylveon](175-Sylveon)
+* [Togepi](204-Togepi)
 
 ## Dual-type Primary Fairy Pokémon
 These Pokémon have two types, with Fairy as the primary type. If "Secondary STAB" is enabled, the Fairy type will receive a full 1.5x STAB modifier.
-* Togetic
-* Togekiss
-* Snubbull
-* Granbull
+* [Togetic](205-Togetic)
+* [Togekiss](206-Togekiss)
+* [Snubbull](231-Snubbull)
+* [Granbull](232-Granbull)
 
 ## Dual-type Secondary Fairy Pokémon
 These Pokémon have two types, with Fairy as the secondary type. If "Secondary STAB" is enabled, the Fairy type will receive a reduced 1.25x STAB modifier.
-* Igglybuff
-* Jigglypuff
-* Wigglytuff
-* Alolan Ninetales
-* Rapidash
-* Galarian Rapidash
-* Galarian Weezing
-* Mime Jr.
-* Mr. Mime
-* Azurill
-* Marill
-* Azumarill
-* Mismagius
+* [Alolan Ninetales](041-Ninetales-(Alolan))
+* [Igglybuff](042-Igglybuff)
+* [Jigglypuff](043-Jigglypuff)
+* [Wigglytuff](044-Wigglytuff)
+* [Rapidash](088-Rapidash) 
+* [Galarian Rapidash](088-Rapidash-(Galarian))
+* [Galarian Weezing](128-Weezing-(Galarian))
+* [Mime Jr.](145-Mime-Jr)
+* [Mr. Mime](146-Mr-Mime)
+* [Azurill](212-Azurill)
+* [Marill](213-Marill)
+* [Azumarill](214-Azumarill)
+* [Mismagius](226-Mismagius)
 
 # Moves
 There are 7 Fairy-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Fairy-type attacks are Special.
