@@ -29,32 +29,32 @@ There are no pure Rock-type Pokémon in Let's Go: Yellow.
 
 ## Dual-type Primary Rock Pokémon
 These Pokémon have two types, with Rock as the primary type. If "Secondary STAB" is enabled, the Rock type will receive a full 1.5x STAB modifier.
-* Geodude
-* Alolan Geodude
-* Graveler
-* Alolan Graveler
-* Golem
-* Alolan Golem
-* Onix
-* Kabuto
-* Kabutops
-* Aerodactyl
-* Larvitar
-* Pupitar
-* Tyranitar
+* [Geodude](084-Geodude)
+* [Alolan Geodude](084-Geodude-(Alolan))
+* [Graveler](085-Graveler)
+* [Alolan Graveler](085-Graveler-(Alolan))
+* [Golem](086-Golem)
+* [Alolan Golem](086-Golem-(Alolan))
+* [Onix](109-Onix)
+* [Kabuto](181-Kabuto)
+* [Kabutops](182-Kabutops)
+* [Aerodactyl](183-Aerodactyl)
+* [Larvitar](251-Larvitar)
+* [Pupitar](252-Pupitar)
+* [Tyranitar](253-Tyranitar)
 
 ## Dual-type Secondary Rock Pokémon
 These Pokémon have two types, with Rock as the secondary type. If "Secondary STAB" is enabled, the Rock type will receive a reduced 1.25x STAB modifier.
-* Hisuian Growlithe
-* Hisuian Arcanine
-* Rhyhorn
-* Rhydon
-* Rhyperior
-* Kleavor
-* Omanyte
-* Omastar
-* Shuckle
-* Magcargo
+* [Hisuian Growlithe](067-Growlithe-(Hisuian))
+* [Hisuian Arcanine](068-Arcanine-(Hisuian))
+* [Rhyhorn](129-Rhyhorn)
+* [Rhydon](130-Rhydon)
+* [Rhyperior](131-Rhyperior)
+* [Kleavor](150-Kleavor)
+* [Omanyte](179-Omanyte)
+* [Omastar](180-Omastar)
+* [Shuckle](233-Shuckle)
+* [Magcargo](242-Magcargo)
 
 # Moves
 There are 13 Rock-type Moves in Let's Go: Yellow. If the Physical/Special split is disabled, all Rock-type attacks are Physical.
