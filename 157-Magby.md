@@ -18,3 +18,11 @@ None
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 55 |
 | **Speed:** | 83 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Water
+### Resistances
+Bug, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+None
