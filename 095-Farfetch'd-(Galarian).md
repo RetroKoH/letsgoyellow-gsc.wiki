@@ -20,3 +20,11 @@ None
 | **Sp. ATK:** | 58 |
 | **Sp. DEF:** | 62 |
 | **Speed:** | 55 |
+
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Fairy
+### Resistances
+Rock, Bug, Dark
+### Immunities
+None
