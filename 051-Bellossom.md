@@ -18,3 +18,11 @@ It evolves from [Gloom](049-Gloom) when exposed to a Sun Stone. It is one of [Od
 | **Sp. ATK:** | 90 |
 | **Sp. DEF:** | 100 |
 | **Speed:** | 50 |
+
+# Type Matchups
+### Weaknesses
+Flying, Poison, Bug, Fire, Ice
+### Resistances
+Ground, Water, Grass, Electric
+### Immunities
+None
