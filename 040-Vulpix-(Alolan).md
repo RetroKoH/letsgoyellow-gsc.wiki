@@ -20,3 +20,13 @@ None
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 65 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Rock, Steel, Fire
+### Resistances
+Flying†, Water†, Ice
+
+†Resistances due to type matchup changes._  
+### Immunities
+None
