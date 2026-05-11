@@ -25,7 +25,7 @@ Normal-type Pokémon have the following interaction properties with these move t
 If an enemy attacker has the Ability Night Vision, their Ghost-type moves will deal ×1 damage instead of 0x.
 
 # Pokémon
-There are 42 Normal-type Pokémon in Let's Go: Yellow.
+There are 43 Normal-type Pokémon in Let's Go: Yellow.
 
 ## Pure Normal-type Pokémon
 These Pokémon have no secondary typing.
@@ -74,6 +74,7 @@ These Pokémon have two types, with Normal as the secondary type. If "Secondary 
 * [Fearow](022-Fearow)
 * [Goldeen](141-Goldeen)
 * [Seaking](142-Seaking)
+* [Magikarp](163-Magikarp)
 * [Snubbull](231-Snubbull)
 * [Granbull](232-Granbull)
 * [Ursaluna](240-Ursaluna)
