@@ -28,4 +28,6 @@ _†Weakness due to type matchup changes._
 ### Resistances
 Dark
 ### Immunities
-Ghost, Dragon
+Ghost*, Dragon
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
