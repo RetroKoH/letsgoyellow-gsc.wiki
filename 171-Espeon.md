@@ -18,3 +18,11 @@ None
 | **Sp. ATK:** | 130 |
 | **Sp. DEF:** | 95 |
 | **Speed:** | 110 |
+
+# Type Matchups
+### Weaknesses
+Bug, Steel, Ghost
+### Resistances
+Fighting, Psychic
+### Immunities
+None
