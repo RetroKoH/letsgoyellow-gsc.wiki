@@ -19,3 +19,15 @@ N/A
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 45 |
+
+# Type Matchups
+### Weaknesses
+Poison, Bug†, Steel
+
+_†Weakness due to type matchup changes._
+### Resistances
+Dark
+### Immunities
+Ghost*, Dragon
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
