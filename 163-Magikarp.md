@@ -1,11 +1,11 @@
-**Magikarp** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Magikarp** is a dual-type Water/Normal [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into [Gyarados](164-Gyarados) starting at level 20.
 
 There are plans for a special Magikarp variant that cannot evolve, that has special moves available to it.
 
 # Changes
-None
+- Magikarp gained Normal as a secondary type.
 
 # Abilities
 * [Swift Swim](Swift-Swim)
@@ -23,8 +23,10 @@ None
 
 # Type Matchups
 ### Weaknesses
-Grass, Electric
+Fighting, Grass, Electric
 ### Resistances
 Steel, Fire, Water, Ice
 ### Immunities
-None
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
