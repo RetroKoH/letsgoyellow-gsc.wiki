@@ -21,3 +21,14 @@ None
 | **Sp. ATK:** | 100 |
 | **Sp. DEF:** | 120 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Poison, **Bug (4x)**†, Steel, Ghost
+
+†_Double Weakness due to type matchup changes._  
+*_The Filter Ability effectively halves the Bug weakness, and removes all others._  
+### Resistances
+**Fighting (0.25x)**, Psychic
+### Immunities
+Dragon
