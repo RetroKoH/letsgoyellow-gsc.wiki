@@ -22,10 +22,11 @@ It evolves into [Seaking](142-Seaking) starting at level 33.
 
 # Type Matchups
 ### Weaknesses
-Fighting, Grass, Electric
+Fighting, Grass, Electric**
 ### Resistances
 Steel, Fire, Water, Ice
 ### Immunities
 Ghost*
 
-*_If the attacker has the Ability Night Vision, this immunity is removed._
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
+**_The Ability Lightning Rod effectively removes Electric as a weakness and makes it an immunity._  
