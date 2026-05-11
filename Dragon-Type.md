@@ -16,7 +16,7 @@ Dragon-type Pokémon have the following interaction properties with these move t
 
 | **Weaknesses (2x):**  | **Resistances (0.5x):** | **Immunities (0x):** |
 | :---: | :---: | :---: |
-| Ice<br>Dragon<br>Fairy | Fire<br>Grass<br>Water<br>Electric | None |
+| Ice<br>Dragon<br>Fairy | Fire<br>Water<br>Grass<br>Electric | None |
 
 # Pokémon
 There are 7 Dragon-type Pokémon in Let's Go: Yellow.
