@@ -20,3 +20,13 @@ It evolves into [Fearow](022-Fearow) starting at level 20.
 | **Sp. ATK:** | 31 |
 | **Sp. DEF:** | 31 |
 | **Speed:** | 70 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
