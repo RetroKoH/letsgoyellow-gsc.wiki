@@ -25,15 +25,15 @@ Sandstorm
 There are 23 Rock-type Pokémon in Let's Go: Yellow.
 
 ## Pure Rock-type Pokémon
-There are no pure Rock-type Pokémon in Let's Go: Yellow.
+These Pokémon have no secondary typing.
+* [Geodude](084-Geodude)
+* [Graveler](085-Graveler)
+* [Golem](086-Golem)
 
 ## Dual-type Primary Rock Pokémon
 These Pokémon have two types, with Rock as the primary type. If "Secondary STAB" is enabled, the Rock type will receive a full 1.5x STAB modifier.
-* [Geodude](084-Geodude)
 * [Alolan Geodude](084-Geodude-(Alolan))
-* [Graveler](085-Graveler)
 * [Alolan Graveler](085-Graveler-(Alolan))
-* [Golem](086-Golem)
 * [Alolan Golem](086-Golem-(Alolan))
 * [Onix](109-Onix)
 * [Kabuto](181-Kabuto)
