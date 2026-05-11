@@ -19,3 +19,11 @@ It evolves into [Hypno](112-Hypno) starting at level 26.
 | **Sp. ATK:** | 43 |
 | **Sp. DEF:** | 90 |
 | **Speed:** | 42 |
+
+# Type Matchups
+### Weaknesses
+Bug, Steel, Ghost
+### Resistances
+Fighting, Psychic
+### Immunities
+None
