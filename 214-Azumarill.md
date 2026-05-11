@@ -22,8 +22,9 @@ None
 
 # Type Matchups
 ### Weaknesses
-Poison, Bug†, Grass, Electric
+Poison, Bug†, Grass*, Electric
 
+*_The Ability Sap Sipper effectively turns this weakness into an immunity._  
 †_Weakness due to type matchup changes._  
 ### Resistances
 Fighting, Fire*, Water, Ice*, Dark
