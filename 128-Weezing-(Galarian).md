@@ -21,3 +21,15 @@ It is a variant of [Weezing](128-Weezing).
 | **Sp. ATK:** | 85 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 60 |
+
+# Type Matchups
+### Weaknesses
+Ground*, Steel, Psychic
+
+*_The Ability Levitate renders this weakness an immunity._
+### Resistances
+**Fighting (0.25x)**, Dark, Grass, Fairy
+
+†_Bug resistance removed due to type matchup changes._  
+### Immunities
+Dragon
