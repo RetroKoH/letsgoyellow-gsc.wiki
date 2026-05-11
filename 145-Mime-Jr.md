@@ -24,7 +24,8 @@ None
 ### Weaknesses
 Poison, **Bug (4x)**†, Steel, Ghost
 
-†_Double Weakness due to type matchup changes._ 
+†_Double Weakness due to type matchup changes._  
+*_The Filter Ability effectively halves the Bug weakness, and removes all others._  
 ### Resistances
 **Fighting (0.25x)**, Psychic
 ### Immunities
