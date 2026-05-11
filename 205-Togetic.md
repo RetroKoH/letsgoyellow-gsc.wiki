@@ -20,5 +20,15 @@ None
 | **Sp. DEF:** | 105 |
 | **Speed:** | 40 |
 
+# Type Matchups
+### Weaknesses
+Poison, Rock, Steel, Electric, Ice
+### Resistances
+**Fighting (0.25x)**, Grass, Dark
+
+†_Fairy resistance removed due to type matchup changes._ 
+### Immunities
+Ground, Dragon
+
 # How to Obtain
 Togetic can be found in the Safari Zone during the post-game.
