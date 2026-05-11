@@ -21,3 +21,13 @@ None
 | **Sp. ATK:** | 58 |
 | **Sp. DEF:** | 62 |
 | **Speed:** | 60 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
