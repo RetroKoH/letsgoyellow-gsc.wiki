@@ -9,7 +9,7 @@ It evolves from [Pidgey](016-Pidgey) starting at level 18 and evolves into [Pidg
 
 # Abilities
 * [Keen Eye](Keen-Eye)
-* [Bug Pecks](Big-Pecks)
+* [Big Pecks](Big-Pecks)
 * [No Guard](No-Guard) (_Hidden_)
 
 # Base Stats
