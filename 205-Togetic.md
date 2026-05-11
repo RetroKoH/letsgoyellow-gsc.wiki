@@ -26,7 +26,7 @@ Poison, Rock, Steel, Electric, Ice
 ### Resistances
 **Fighting (0.25x)**, Grass, Dark
 
-†_Fairy resistance removed due to type matchup changes._ 
+†_Bug resistance removed due to type matchup changes._ 
 ### Immunities
 Ground, Dragon
 
