@@ -26,7 +26,7 @@ It is a variant of [Weezing](128-Weezing).
 ### Weaknesses
 Ground*, Steel, Psychic
 
-*_The Ability Levitate renders this weakness an immunity._
+*_The Ability Levitate turns this weakness into an immunity._  
 ### Resistances
 **Fighting (0.25x)**, Dark, Grass, Fairy
 
