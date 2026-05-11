@@ -19,3 +19,13 @@ It evolves from [Doduo](097-Doduo) starting at level 31.
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 60 |
 | **Speed:** | 100 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
