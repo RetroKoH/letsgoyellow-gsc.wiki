@@ -21,3 +21,15 @@ It is a variant of [Marowak](120-Marowak).
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 45 |
+
+# Type Matchups
+### Weaknesses
+Ground, Rock, Dark, Water, Ghost
+### Resistances
+Poison, **Bug (0.25x)**, Steel, Fire, Grass, Ice, Fairy
+### Immunities
+Normal*, Fighting
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
+_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._
+**_The Ability Lightning Rod effectively adds Electric as an immunity._
