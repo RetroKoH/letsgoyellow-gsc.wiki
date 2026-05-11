@@ -8,14 +8,19 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Ultra Ball](Ultra-Ball)
 * [Master Ball](Master-Ball)
 * [Safari Ball](Safari-Ball)
+* [Premier Ball](Premier-Ball)
 
-**Devon-series Balls**
+**Unlockable Balls**
 * [Net Ball](Net-Ball)
 * [Dive Ball](Dive-Ball)
 * [Nest Ball](Nest-Ball)
 * [Repeat Ball](Repeat-Ball)
 * [Timer Ball](Timer-Ball)
 * [Luxury Ball](Luxury-Ball)
+* [Dusk Ball](Dusk-Ball)
+* [Heal Ball](Heal-Ball)
+* [Quick Ball](Quick-Ball)
+* [Dream Ball](Dream-Ball)
 
 **Apricorn Balls**
 * [Fast Ball](Fast-Ball)
@@ -25,6 +30,11 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Love Ball](Love-Ball)
 * [Friend Ball](Friend-Ball)
 * [Moon Ball](Moon-Ball)
+
+**Special Balls**
+* [Strange Ball](Strange-Ball)
+* [Cherish Ball](Cherish-Ball)
+* [Snag Ball](Snag-Ball)
 
 # Held Battle Items
 * [Converter](Converter)
