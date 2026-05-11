@@ -28,5 +28,5 @@ _†Bug resistance removed due to type matchup changes._
 ### Immunities
 Normal*, Fighting**, Dragon
 
-*_If the attacker has the Ability Night Vision, this immunity is removed._
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
 **_If the attacker has the Ability Scrappy, Normal and Fighting immunities are removed._
