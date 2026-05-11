@@ -49,7 +49,6 @@ These Pokémon have two types, with Water as the primary type. If "Secondary STA
 * [Slowking](091-Slowking)
 * [Dewgong](100-Dewgong)
 * [Gnarwall](101-Gnarwall)
-* [Cloyster](105-Cloyster)
 * [Kingdra](140-Kingdra)
 * [Goldeen](141-Goldeen)
 * [Seaking](142-Seaking)
@@ -68,6 +67,7 @@ These Pokémon have two types, with Water as the primary type. If "Secondary STA
 
 ## Dual-type Secondary Water Pokémon
 These Pokémon have two types, with Water as the secondary type. If "Secondary STAB" is enabled, the Water type will receive a reduced 1.25x STAB modifier.
+* [Cloyster](105-Cloyster)
 * [Paldean Tauros (Aqua Breed)](161-Tauros-(Paldean))
 * [Kabuto](181-Kabuto)
 * [Kabutops](182-Kabutops)
