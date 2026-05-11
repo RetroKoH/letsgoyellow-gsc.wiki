@@ -19,3 +19,13 @@ None
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 90 |
 | **Speed:** | 60 |
+
+# Type Matchups
+### Weaknesses
+Poison, **Bug (4x)**†, Steel, Ghost
+
+†_Double Weakness due to type matchup changes._ 
+### Resistances
+**Fighting (0.25x)**, Psychic
+### Immunities
+Dragon
