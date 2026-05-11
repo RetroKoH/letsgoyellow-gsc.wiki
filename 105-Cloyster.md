@@ -1,9 +1,9 @@
-**Cloyster** is a dual-type Water/Ice [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Cloyster** is a dual-type Ice/Water [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves from [Shellder](104-Shellder) when exposed to a Water Stone.
 
 # Changes
-None
+- Cloyster's types have been inverted.
 
 # Abilities
 * [Shell Armor](Shell-Armor)
