@@ -1,4 +1,4 @@
-**Shellder** is a Water-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Shellder** is an Ice-type [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves into [Cloyster](105-Cloyster) when exposed to a Water Stone.
 
