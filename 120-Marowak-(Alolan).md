@@ -31,5 +31,5 @@ Poison, **Bug (0.25x)**, Steel, Fire, Grass, Ice, Fairy
 Normal*, Fighting
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._  
-_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._
-**_The Ability Lightning Rod effectively adds Electric as an immunity._
+**_The Ability Lightning Rod effectively adds Electric as an immunity._  
+_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._  
