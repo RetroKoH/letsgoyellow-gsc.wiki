@@ -20,3 +20,13 @@ It evolves from [Spearow](021-Spearow) starting at level 20.
 | **Sp. ATK:** | 61 |
 | **Sp. DEF:** | 61 |
 | **Speed:** | 100 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
