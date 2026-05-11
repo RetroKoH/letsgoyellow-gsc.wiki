@@ -23,6 +23,8 @@ None
 # Type Matchups
 ### Weaknesses
 Poison, Bug†, Steel
+
+_†Weakness due to type matchup changes._
 ### Resistances
 Dark
 ### Immunities
