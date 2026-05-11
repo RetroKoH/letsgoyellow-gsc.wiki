@@ -1,11 +1,22 @@
 Here is a list of every item included in Let's Go Yellow, sorted in index order and grouped by category. Many items already existed in the base Pokemon Crystal engine, with a number of them fixed by the Polished Crystal team. Newer items were added by the PC team, with a select few new items introduced by RetroKoH.
 
 # Catching Balls
+
+**Standard Balls**
 * [Poké Ball](Poké-Ball)
 * [Great Ball](Great-Ball)
 * [Ultra Ball](Ultra-Ball)
 * [Master Ball](Master-Ball)
 * [Safari Ball](Safari-Ball)
+
+**Apricorn Balls**
+* [Fast Ball](Fast-Ball)
+* [Level Ball](Level-Ball)
+* [Lure Ball](Lure-Ball)
+* [Heavy Ball](Heavy-Ball)
+* [Love Ball](Love-Ball)
+* [Friend Ball](Friend-Ball)
+* [Moon Ball](Moon-Ball)
 
 # Held Battle Items
 * [Converter](Converter)
