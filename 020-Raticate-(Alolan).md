@@ -21,3 +21,13 @@ None
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 77 |
+
+# Type Matchups
+### Weaknesses
+**Fighting (x4)**, Bug, Fairy
+### Resistances
+Dark
+### Immunities
+Psychic*, Ghost*
+
+*_If the attacker has the Ability Night Vision, these immunities are removed._
