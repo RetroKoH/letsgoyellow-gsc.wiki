@@ -17,3 +17,16 @@ None
 | **Sp. ATK:** | 115 |
 | **Sp. DEF:** | 55 |
 | **Speed:** | 95 |
+
+# Type Matchups
+### Weaknesses
+Ground*, Dark, Psychic, Ghost
+
+*_The Ability Levitate effectively turns this weakness into an immunity._
+### Resistances
+**Poison (0.25x)**, **Bug (0.25x)**, Grass, Fairy
+### Immunities
+Normal*, Fighting
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
+_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._
