@@ -19,3 +19,18 @@ Paraspect is a new Pokémon designed exclusively for Let's Go Yellow.
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 110 |
 | **Speed:** | 40 |
+
+# Type Matchups
+### Weaknesses
+Flying, Dark, Fire*
+
+*_If this Pokémon has the Ability Dry Skin, Fire deals even more damage._
+### Resistances
+Fire, Water*, Grass, Electric
+
+*_If this Pokémon has the Ability Dry Skin, this resistance becomes an immunity._
+### Immunities
+Normal*, Fighting
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
+_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._
