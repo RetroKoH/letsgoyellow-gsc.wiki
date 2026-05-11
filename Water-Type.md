@@ -36,7 +36,6 @@ These Pokémon have no secondary typing.
 * [Horsea](138-Horsea)
 * [Seadra](139-Seadra)
 * [Staryu](143-Staryu)
-* [Magikarp](163-Magikarp)
 * [Vaporeon](168-Vaporeon)
 
 ## Dual-type Primary Water Pokémon
@@ -56,6 +55,7 @@ These Pokémon have two types, with Water as the primary type. If "Secondary STA
 * [Goldeen](141-Goldeen)
 * [Seaking](142-Seaking)
 * [Starmie](144-Starmie)
+* [Magikarp](163-Magikarp)
 * [Gyarados](164-Gyarados)
 * [Lapras](165-Lapras)
 * [Omanyte](179-Omanyte)
