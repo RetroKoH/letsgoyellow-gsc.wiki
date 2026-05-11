@@ -24,7 +24,7 @@ None
 ### Weaknesses
 Poison, Rock, Steel, Electric, Ice
 ### Resistances
-**Fighting (0.25x)**, Grass, Dark
+**Fighting (0.25x)**, Dark, Grass
 
 †_Bug resistance removed due to type matchup changes._ 
 ### Immunities
