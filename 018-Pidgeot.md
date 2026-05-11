@@ -9,7 +9,7 @@ It evolves from [Pidgeotto](017-Pidgeotto) starting at level 36. It is the final
 
 # Abilities
 * [Keen Eye](Keen-Eye)
-* [Bug Pecks](Big-Pecks)
+* [Big Pecks](Big-Pecks)
 * [No Guard](No-Guard) (_Hidden_)
 
 # Base Stats
@@ -21,3 +21,13 @@ It evolves from [Pidgeotto](017-Pidgeotto) starting at level 36. It is the final
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 70 |
 | **Speed:** | 101 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
