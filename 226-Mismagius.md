@@ -17,3 +17,16 @@ It evolves from [Misdreavus](225-Misdreavus) when exposed to a Dusk Stone.
 | **Sp. ATK:** | 105 |
 | **Sp. DEF:** | 105 |
 | **Speed:** | 105 |
+
+# Type Matchups
+### Weaknesses
+Ghost, Steel
+### Resistances
+None
+
+_†Bug resistance removed due to type matchup changes._
+### Immunities
+Normal*, Fighting**, Dragon
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
+**_If the attacker has the Ability Scrappy, Normal and Fighting immunities are removed._
