@@ -21,3 +21,13 @@ It is a variant of [Rapidash](088-Rapidash).
 | **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 105 |
+
+# Type Matchups
+### Weaknesses
+Poison, **Bug (4x)**†, Steel, Ghost
+
+†_Double Weakness due to type matchup changes._ 
+### Resistances
+**Fighting (0.25x)**, Psychic
+### Immunities
+Dragon
