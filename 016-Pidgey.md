@@ -9,7 +9,7 @@ It evolves into [Pidgeotto](017-Pidgeotto) starting at level 18, which evolves i
 
 # Abilities
 * [Keen Eye](Keen-Eye)
-* [Bug Pecks](Big-Pecks)
+* [Big Pecks](Big-Pecks)
 * [No Guard](No-Guard) (_Hidden_)
 
 # Base Stats
