@@ -19,3 +19,16 @@ None
 | **Sp. ATK:** | 60 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 50 |
+
+# Type Matchups
+### Weaknesses
+Poison, Bug†, Grass, Electric
+
+†_Weakness due to type matchup changes._  
+### Resistances
+Fighting, Fire*, Water, Ice*, Dark
+
+*_The Ability Thick Fat effectively doubles these resistances._  
+†_Bug Resistance removed due to type matchup changes._  
+### Immunities
+Dragon
