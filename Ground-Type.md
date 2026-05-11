@@ -29,7 +29,7 @@ Ground-type Pokémon are immune to Thunder Wave.
 Ground-type Pokémon are also immune to damage from the Sandstorm weather condition.
 
 # Pokémon
-There are 33 Ground-type Pokémon in Let's Go: Yellow.
+There are 30 Ground-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ground-type Pokémon
 These Pokémon have no secondary typing.
@@ -57,9 +57,6 @@ These Pokémon have two types, with Ground as the primary type. If "Secondary ST
 These Pokémon have two types, with Ground as the secondary type. If "Secondary STAB" is enabled, the Ground type will receive a reduced 1.25x STAB modifier.
 * [Nidoqueen](033-Nidoqueen)
 * [Nidoking](036-Nidoking)
-* [Geodude](084-Geodude)
-* [Graveler](085-Graveler)
-* [Golem](086-Golem)
 * [Onix](109-Onix)
 * [Steelix](110-Steelix)
 * [Pinsir](160-Pinsir)
