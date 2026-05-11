@@ -19,3 +19,13 @@ None
 | **Sp. ATK:** | 120 |
 | **Sp. DEF:** | 115 |
 | **Speed:** | 80 |
+
+# Type Matchups
+### Weaknesses
+Poison, Rock, Steel, Electric, Ice
+### Resistances
+**Fighting (0.25x)**, Grass, Dark
+
+†_Fairy resistance removed due to type matchup changes._ 
+### Immunities
+Ground, Dragon
