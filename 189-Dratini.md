@@ -23,6 +23,6 @@ None
 ### Weaknesses
 Ice, Dragon, Fairy
 ### Resistances
-Fire, Grass, Water, Electric
+Fire, Water, Grass, Electric
 ### Immunities
 None
