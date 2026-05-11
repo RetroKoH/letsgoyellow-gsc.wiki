@@ -3,7 +3,7 @@
 It evolves into [Cloyster](105-Cloyster) when exposed to a Water Stone.
 
 # Changes
-None
+- Shellder is now Ice-type instead of Water-type.
 
 # Abilities
 * [Shell Armor](Shell-Armor)
