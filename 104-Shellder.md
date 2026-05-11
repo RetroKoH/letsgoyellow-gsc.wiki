@@ -22,8 +22,10 @@ It evolves into [Cloyster](105-Cloyster) when exposed to a Water Stone.
 
 # Type Matchups
 ### Weaknesses
-Grass, Electric
+Fighting, Rock, Steel, Fire
 ### Resistances
-Steel, Fire, Water, Ice
+Flying†, Water†, Ice
+
+†Resistances due to type matchup changes._  
 ### Immunities
 None
