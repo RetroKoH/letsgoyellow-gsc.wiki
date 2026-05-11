@@ -22,11 +22,12 @@ Ice-type Pokémon have the following interaction properties with these move type
 The Defense stat of Ice-type Pokémon is increased by 50% during Hail. They also don't take damage in the weather condition.
 
 # Pokémon
-There are 20 Ice-type Pokémon in Let's Go: Yellow.
+There are 21 Ice-type Pokémon in Let's Go: Yellow.
 
 ## Pure Ice-type Pokémon
 These Pokémon have no secondary typing.
 * [Alolan Vulpix](040-Vulpix-(Alolan))
+* [Shellder](104-Shellder)
 * [Glaceon](174-Glaceon)
 
 ## Dual-type Primary Ice Pokémon
@@ -34,6 +35,7 @@ These Pokémon have two types, with Ice as the primary type. If "Secondary STAB"
 * [Alolan Sandshrew](029-Sandshrew-(Alolan))
 * [Alolan Sandslash](030-Sandslash-(Alolan))
 * [Alolan Ninetales](041-Ninetales-(Alolan))
+* [Cloyster](105-Cloyster)
 * [Galarian Mr. Mime](146-Mr-Mime-(Galarian))
 * [Mr. Rime](147-Mr-Rime)
 * [Smoochum](151-Smoochum)
@@ -48,7 +50,6 @@ These Pokémon have two types, with Ice as the primary type. If "Secondary STAB"
 These Pokémon have two types, with Ice as the secondary type. If "Secondary STAB" is enabled, the Ice type will receive a reduced 1.25x STAB modifier.
 * [Dewgong](100-Dewgong)
 * [Gnarwall](101-Gnarwall)
-* [Cloyster](105-Cloyster)
 * [Lapras](165-Lapras)
 * [Sneasel](235-Sneasel)
 * [Weavile](236-Weavile)
