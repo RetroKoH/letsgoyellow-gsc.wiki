@@ -9,6 +9,14 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Master Ball](Master-Ball)
 * [Safari Ball](Safari-Ball)
 
+**Devon-series Balls**
+* [Net Ball](Net-Ball)
+* [Dive Ball](Dive-Ball)
+* [Nest Ball](Nest-Ball)
+* [Repeat Ball](Repeat-Ball)
+* [Timer Ball](Timer-Ball)
+* [Luxury Ball](Luxury-Ball)
+
 **Apricorn Balls**
 * [Fast Ball](Fast-Ball)
 * [Level Ball](Level-Ball)
