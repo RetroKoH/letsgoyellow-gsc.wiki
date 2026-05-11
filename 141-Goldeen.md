@@ -3,7 +3,7 @@
 It evolves into [Seaking](142-Seaking) starting at level 33.
 
 # Changes
-None
+- Goldeen gained Normal as a secondary type.
 
 # Abilities
 * [Swift Swim](Swift-Swim)
@@ -19,3 +19,13 @@ None
 | **Sp. ATK:** | 35 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 63 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
