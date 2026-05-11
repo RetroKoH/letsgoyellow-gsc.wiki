@@ -21,3 +21,11 @@ It is a variant of [Slowpoke](089-Slowpoke).
 | **Sp. ATK:** | 40 |
 | **Sp. DEF:** | 40 |
 | **Speed:** | 15 |
+
+# Type Matchups
+### Weaknesses
+Bug, Steel, Ghost
+### Resistances
+Fighting, Psychic
+### Immunities
+None
