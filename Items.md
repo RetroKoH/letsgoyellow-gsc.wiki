@@ -3,6 +3,9 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 # Catching Balls
 * [Poké Ball](Poké-Ball)
 * [Great Ball](Great-Ball)
+* [Ultra Ball](Ultra-Ball)
+* [Master Ball](Master-Ball)
+* [Safari Ball](Safari-Ball)
 
 # Held Battle Items
 * [Converter](Converter)
