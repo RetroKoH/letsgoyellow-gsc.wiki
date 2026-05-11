@@ -19,3 +19,14 @@ None
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 90 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Flying, Psychic, Ghost, Fairy
+### Resistances
+Poison, Rock, **Bug (0.25x)**
+### Immunities
+Normal*, Fighting
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._  
+_**Note:** If the attacker has the Ability Scrappy, both immunities are removed._  
