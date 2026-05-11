@@ -21,3 +21,11 @@ It is a variant of [Ponyta](087-Ponyta).
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 65 |
 | **Speed:** | 90 |
+
+# Type Matchups
+### Weaknesses
+Bug, Steel, Ghost
+### Resistances
+Fighting, Psychic
+### Immunities
+None
