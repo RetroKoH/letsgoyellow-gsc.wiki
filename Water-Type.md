@@ -19,7 +19,7 @@ Water-type Pokémon have the following interaction properties with these move ty
 | Grass<br>Electric | Steel<br>Fire<br>Water<br>Ice | None |
 
 # Pokémon
-There are 43 Water-type Pokémon in Let's Go: Yellow.
+There are 42 Water-type Pokémon in Let's Go: Yellow.
 
 ## Pure Water-type Pokémon
 These Pokémon have no secondary typing.
@@ -30,7 +30,6 @@ These Pokémon have no secondary typing.
 * [Poliwhirl](070-Poliwhirl)
 * [Politoed](072-Politoed)
 * [Seel](099-Seel)
-* [Shellder](104-Shellder)
 * [Krabby](113-Krabby)
 * [Kingler](114-Kingler)
 * [Horsea](138-Horsea)
