@@ -24,11 +24,11 @@ None
 ### Weaknesses
 Poison, Bug†, Grass, Electric
 
-† _Weakness due to type matchup changes._
+†_Weakness due to type matchup changes._  
 ### Resistances
 Fighting, Fire*, Water, Ice*, Dark
 
-* _The Ability Thick Fat effectively doubles these resistances._
-† _Bug Resistance removed due to type matchup changes._
+*_The Ability Thick Fat effectively doubles these resistances._  
+†_Bug Resistance removed due to type matchup changes._  
 ### Immunities
 Dragon
