@@ -21,5 +21,13 @@ None
 | **Sp. DEF:** | 90 |
 | **Speed:** | 130 |
 
+# Type Matchups
+### Weaknesses
+Bug, Steel, Ghost
+### Resistances
+Fighting, Psychic
+### Immunities
+None
+
 # How to Obtain
 Mewtwo is found in Cerulean Cave after the player has defeated the Elite Four and become Champion.
