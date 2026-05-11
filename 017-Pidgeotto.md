@@ -21,3 +21,13 @@ It evolves from [Pidgey](016-Pidgey) starting at level 18 and evolves into [Pidg
 | **Sp. ATK:** | 50 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 71 |
+
+# Type Matchups
+### Weaknesses
+Rock, Electric, Ice
+### Resistances
+Bug, Grass
+### Immunities
+Ground, Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
