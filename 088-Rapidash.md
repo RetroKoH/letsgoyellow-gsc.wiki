@@ -25,3 +25,13 @@ It has a Psychic-type variant: [Galarian Rapidash](088-Rapidash-(Galarian)).
 | **Sp. ATK:** | 80 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 105 |
+
+# Type Matchups
+### Weaknesses
+Poison, Ground, Rock, Water
+### Resistances
+Fighting, Fire, Grass, Ice, Dark, Fairy
+
+_†Bug Resistance removed due to type matchup changes._
+### Immunities
+Dragon
