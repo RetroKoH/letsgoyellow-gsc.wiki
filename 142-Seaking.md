@@ -3,7 +3,7 @@
 It evolves from [Goldeen](141-Goldeen) starting at level 33.
 
 # Changes
-None
+- Seaking gained Normal as a secondary type.
 
 # Abilities
 * [Swift Swim](Swift-Swim)
@@ -19,3 +19,13 @@ None
 | **Sp. ATK:** | 65 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 68 |
+
+# Type Matchups
+### Weaknesses
+Fighting, Grass, Electric
+### Resistances
+Steel, Fire, Water, Ice
+### Immunities
+Ghost*
+
+*_If the attacker has the Ability Night Vision, this immunity is removed._
