@@ -33,8 +33,8 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 
 **Special Balls**
 * [Snag Ball](Snag-Ball)
-* [Strange Ball](Strange-Ball)
 * [Cherish Ball](Cherish-Ball)
+* [Strange Ball](Strange-Ball)
 
 # Held Battle Items
 * [Converter](Converter)
