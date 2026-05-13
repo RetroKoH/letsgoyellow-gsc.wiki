@@ -61,6 +61,13 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Elixir](Elixir)
 * [Max Elixir](Max-Elixir)
 
+**Drinks and Snacks**
+* [Fresh Water](Fresh-Water)
+* [Soda Pop](Soda-Pop)
+* [Lemonade](Lemonade)
+* [Moo-Moo Milk](Moo-Moo-Milk)
+* [Pewter Crunchies](Pewter-Crunchies)
+
 **Enhancers**
 * [HP Up](HP-Up)
 * [Protein](Protein)
@@ -70,13 +77,6 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Carbos](Carbos)
 * [Ability Capsule](Ability-Capsule)
 * [Ability Patch](Ability-Patch)
-
-**Drinks and Snacks**
-* [Fresh Water](Fresh-Water)
-* [Soda Pop](Soda-Pop)
-* [Lemonade](Lemonade)
-* [Moo-Moo Milk](Moo-Moo-Milk)
-* [Pewter Crunchies](Pewter-Crunchies)
 
 # Held Battle Items
 * [Converter](Converter)
