@@ -34,7 +34,22 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 **Special Balls**
 * [Snag Ball](Snag-Ball)
 * [Cherish Ball](Cherish-Ball)
-* [Strange Ball](Strange-Ball)
+* [Strange Ball](Strange-Ball)*
+
+# Medicine Items
+
+**Healing Items**
+* [Potion](Potion)
+* [Super Potion](Potion)
+* [Hyper Potion](Potion)
+* [Max Potion](Potion)
+* [Antidote](Antidote)
+* [Paralyze Heal](Paralyze-Heal)
+* [Awakening](Awakening)
+* [Burn Heal](Burn-Heal)
+* [Ice Heal](Ice-Heal)
+* [Full Heal](Full-Heal)
+* [Full Restore](Full-Restore)
 
 # Held Battle Items
 * [Converter](Converter)
