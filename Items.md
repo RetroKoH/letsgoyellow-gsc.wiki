@@ -65,7 +65,7 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Fresh Water](Fresh-Water)
 * [Soda Pop](Soda-Pop)
 * [Lemonade](Lemonade)
-* [Moo-Moo Milk](Moo-Moo-Milk)
+* [Moomoo Milk](Moomoo-Milk)
 * [Pewter Crunchies](Pewter-Crunchies)
 
 **Enhancers**
