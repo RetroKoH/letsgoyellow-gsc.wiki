@@ -43,6 +43,8 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Super Potion](Super-Potion)
 * [Hyper Potion](Hyper-Potion)
 * [Max Potion](Max-Potion)
+
+**Status Recovery Items**
 * [Antidote](Antidote)
 * [Paralyze Heal](Paralyze-Heal)
 * [Awakening](Awakening)
@@ -50,6 +52,31 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 * [Ice Heal](Ice-Heal)
 * [Full Heal](Full-Heal)
 * [Full Restore](Full-Restore)
+* [Revive](Revive)
+* [Max Revive](Max-Revive)
+
+**PP Restoration Items**
+* [Ether](Ether)
+* [Max Ether](Max-Ether)
+* [Elixir](Elixir)
+* [Max Elixir](Max-Elixir)
+
+**Enhancers**
+* [HP Up](HP-Up)
+* [Protein](Protein)
+* [Iron](Iron)
+* [Calcium](Calcium)
+* [Zinc](Zinc)
+* [Carbos](Carbos)
+* [Ability Capsule](Ability-Capsule)
+* [Ability Patch](Ability-Patch)
+
+**Drinks and Snacks**
+* [Fresh Water](Fresh-Water)
+* [Soda Pop](Soda-Pop)
+* [Lemonade](Lemonade)
+* [Moo-Moo Milk](Moo-Moo-Milk)
+* [Pewter Crunchies](Pewter-Crunchies)
 
 # Held Battle Items
 * [Converter](Converter)
