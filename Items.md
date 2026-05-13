@@ -40,9 +40,9 @@ Here is a list of every item included in Let's Go Yellow, sorted in index order 
 
 **Healing Items**
 * [Potion](Potion)
-* [Super Potion](Potion)
-* [Hyper Potion](Potion)
-* [Max Potion](Potion)
+* [Super Potion](Super-Potion)
+* [Hyper Potion](Hyper-Potion)
+* [Max Potion](Max-Potion)
 * [Antidote](Antidote)
 * [Paralyze Heal](Paralyze-Heal)
 * [Awakening](Awakening)
