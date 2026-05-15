@@ -6,6 +6,7 @@
 | Bug | Special | 90 | 100% | 12 |
 
 * **[Sound move](Sound-Moves)**
+* **[Debuffing attack](Debuffing-Attacks)**
 
 # Effect Information
 Bug Buzz deals damage and has a 10% chance of lowering the target's Special Defense by one stage.
