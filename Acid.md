@@ -12,4 +12,3 @@
 
 # Effect Information
 Acid has a 10% chance of lowering the target's Special Defense by one stage.
-
