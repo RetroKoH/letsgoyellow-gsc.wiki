@@ -10,3 +10,5 @@
 
 # Effect Information
 Energy Ball deals damage and has a 10% chance of lowering the target's Special Defense by one stage.
+
+Pokémon with the Bulletproof Ability are completely unaffected to Energy Ball.
