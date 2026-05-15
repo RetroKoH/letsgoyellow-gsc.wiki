@@ -17,3 +17,5 @@
 | -5 | [Counter](Counter) [Mirror Coat](Mirror-Coat) |
 | -6 | [Dragon Tail](Dragon-Tail) [Roar](Roar) [Whirlwind](Whirlwind) [Teleport](Teleport) |
 | -7 | [Trick Room](Trick-Room) |
+
+**Note**: Any and all moves not listed in either of the tables above have the standard Priority of 0.
