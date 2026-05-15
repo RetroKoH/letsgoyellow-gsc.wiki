@@ -10,4 +10,4 @@
 * **[Debuffing attack](Debuffing-Attacks)**
 
 # Effect Information
-Crunch deals damage and has a 10% chance of lowering the target's Defense by one stage.
+Crunch deals damage and has a 20% chance of lowering the target's Defense by one stage.
