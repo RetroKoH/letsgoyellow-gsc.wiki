@@ -24,3 +24,8 @@ Acid Armor increases the user's Defense by two stages.
 | Vaporeon | Water | . |
 | Meltan | Steel | . |
 | Melmetal | Steel | . |
+
+### Breeding
+| Pokémon | Type(s) | Group(s) |
+| :---: | :---: | :---: |
+| Slugma | Fire | Amorphous |
