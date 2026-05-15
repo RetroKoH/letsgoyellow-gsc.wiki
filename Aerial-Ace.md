@@ -5,6 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Fairy | Special | 60 | -- | 20 |
 
+* **[Contact move](Contact-Moves)**
 * **[Precision move](Precision-Moves)**
 * **[Slicing move](Slicing-Moves)**
 
