@@ -12,7 +12,7 @@ Acid deals damage and has a 10% chance of lowering the target's Special Defense 
 
 # Learnset
 
-## Level-Up
+### Level-Up
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
 | Ekans | Poison | . |
@@ -33,7 +33,7 @@ Acid deals damage and has a 10% chance of lowering the target's Special Defense 
 | Lickitung | Normal | . |
 | Lickilicky | Normal | . |
 
-# Breeding
+### Breeding
 | Pokémon | Type(s) | Group(s) |
 | :---: | :---: | :---: |
 | Shuckle | Bug/Rock | Bug |
