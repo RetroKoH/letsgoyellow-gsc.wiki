@@ -8,4 +8,4 @@
 * **[Debuffing attack](Debuffing-Attacks)**
 
 # Effect Information
-Acid has a 10% chance of lowering the target's Special Defense by one stage.
+Acid deals damage and has a 10% chance of lowering the target's Special Defense by one stage.
