@@ -8,4 +8,4 @@
 * **[Self-buffing move](Self-Buffing-Moves)**
 
 # Effect Information
-Swords Dance increases the user's Attack by two stages.
+Swords Dance raises the user's Attack by two stages.
