@@ -8,4 +8,6 @@
 * **[Sound move](Sound-Moves)**
 
 # Effect Information
-Hyper Voice deals damage. It can hit Pokémon behind a substitute.
+Hyper Voice deals damage.
+
+Hyper Voice can hit Pokémon even if they are behind a substitute.
