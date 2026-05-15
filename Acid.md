@@ -5,9 +5,6 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Poison | Special | 40 | 100% | 24 |
 
-* Doesn't make contact
-* **Affected by Protect**
-* **Affected by King's Rock**
 * **[Debuffing attack](Debuffing-Attacks)**
 
 # Effect Information
