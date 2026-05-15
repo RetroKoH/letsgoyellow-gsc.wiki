@@ -10,3 +10,5 @@
 
 # Effect Information
 Bug Buzz deals damage and has a 10% chance of lowering the target's Special Defense by one stage.
+
+Disarming Voice can hit Pokémon even if they are behind a substitute.
