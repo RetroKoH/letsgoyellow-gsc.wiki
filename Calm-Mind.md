@@ -5,9 +5,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Psychic | Status | -- | -- | 20 |
 
-* Doesn't make contact
-* Not affected by Protect
-* Not affected by King's Rock
+* **[Self-buffing move](Self-Buffing-Moves)**
 
 # Effect Information
 Calm Mind increases the user's Special Attack and Special Defense by one stage each.
