@@ -5,9 +5,8 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Dark | Physical | 80 | 100% | 16 |
 
-* Makes contact
-* **Affected by Protect**
-* **Affected by King's Rock**
+* **[Makes contact](Contact-Moves)**
+* **[Biting move](Biting-Moves)**
 * **[Debuffing attack](Debuffing-Attacks)**
 
 # Effect Information
