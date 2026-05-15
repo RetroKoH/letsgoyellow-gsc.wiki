@@ -9,3 +9,10 @@
 
 # Effect Information
 Acid deals damage and has a 10% chance of lowering the target's Special Defense by one stage.
+
+# Learnset
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Ekans | Poison | 20 |
+| Arbok | Poison | 20 |
+| Adnokana | Poison/Dark | 20 |
