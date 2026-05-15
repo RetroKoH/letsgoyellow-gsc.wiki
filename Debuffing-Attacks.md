@@ -7,7 +7,7 @@ Debuffing Attacks are [moves](Moves) which deal damage, with a chance to lower o
 
 **Defense**
 * [Crunch](Crunch)
-* [Iron Tail](Iron-Taik)
+* [Iron Tail](Iron-Tail)
 * [Liquidation](Liquidation)
 * [Shadow Bone](Shadow-Bone)
 
