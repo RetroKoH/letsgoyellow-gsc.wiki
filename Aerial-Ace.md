@@ -10,6 +10,6 @@
 * **[Slicing move](Slicing-Moves)**
 
 # Effect Information
-Aerial Ace inflicts damage and bypasses accuracy checks to always hit, unless the target is in the semi-invulnerable turn of Dig or Fly.
+Aerial Ace deals damage and bypasses accuracy checks to always hit, unless the target is in the semi-invulnerable turn of Dig or Fly.
 
 If used by a Pokémon with the [Sharpness](Sharpness) Ability, its power is increased by 50%.
