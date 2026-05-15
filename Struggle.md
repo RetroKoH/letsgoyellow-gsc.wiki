@@ -19,3 +19,11 @@ Struggle does not spend any PP, and cannot be learned like a conventional move. 
 * It ran out of PP.
 * It is blocked by the moves Disable or Taunt, by the Ability Cursed Body, or by the user's held choice item or Assault Vest.
 * It has a restriction that prevents it from being selected in the current circumstances.
+
+If a Pokémon is forced to use a single move by Encore but that move runs out of PP, Encore's effect ends; otherwise, if the move affected by Encore is unavailable for other reasons, it will use Struggle.
+
+Struggle can hit through Wonder Guard. Struggle does not gain a boost from Reckless even though the user takes recoil damage. The user still takes recoil damage even if its Ability is Magic Guard or Rock Head. Struggle's power is boosted by Technician.
+
+Struggle cannot be called by Metronome, copied by Mimic, Transform, or Imposter, or repeated by a Pokémon as a result of Encore, Copycat, or a held choice item. It cannot be blocked by means such as Disable, Imprison, or Cursed Body.
+
+Struggle always deals typeless damage, even in conditions where a move's type might otherwise change.
