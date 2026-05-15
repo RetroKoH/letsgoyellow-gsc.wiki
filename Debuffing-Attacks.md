@@ -1,10 +1,19 @@
 Debuffing Attacks are [moves](Moves) which deal damage, with a chance to lower one or more of their stats by a set number of stages.
 
+**Attack**
+* [Aurora Beam](Aurora-Beam)
+* [Lunge](Lunge)
+* [Play Rough](Play-Rough)
+
 **Defense**
 * [Crunch](Crunch)
 * [Iron Tail](Iron-Taik)
 * [Liquidation](Liquidation)
 * [Shadow Bone](Shadow-Bone)
+
+**Special Attack**
+* [Moonblast](Moonblast)
+* [Snarl](Snarl)
 
 **Special Defense**
 * [Acid](Acid)
