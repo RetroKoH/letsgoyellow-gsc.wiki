@@ -9,3 +9,18 @@
 
 # Effect Information
 Acid Armor increases the user's Defense by two stages.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Tentacool | Poison | . |
+| Tentacruel | Poison | . |
+| Grimer | Poison | . |
+| Alolan Grimer | Poison/Dark | . |
+| Muk | Poison | . |
+| Alolan Muk | Poison/Dark | . |
+| Vaporeon | Water | . |
+| Meltan | Steel | . |
+| Melmetal | Steel | . |
