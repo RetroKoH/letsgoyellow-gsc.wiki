@@ -8,7 +8,7 @@
 * **[Self-buffing move](Self-Buffing-Moves)**
 
 # Effect Information
-Work Up increases the user's Attack and Special Attack by one stage each.
+Work Up raises the user's Attack and Special Attack by one stage each.
 
 # Changes
 Work Up has reduced PP to match other similar self-boosting moves.
