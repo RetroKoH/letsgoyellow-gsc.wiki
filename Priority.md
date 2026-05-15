@@ -1,4 +1,4 @@
-**Priority** is a characteristic of moves that help determine their placement in the turn order. Any move with a higher priority than another will always be performed first, regardless of the users' Speed. When two moves have the same priority, the users' Speed stats will determine which one is executed first.
+**Priority** is a characteristic of [moves](Moves) that help determine their placement in the turn order. Any move with a higher priority than another will always be performed first, regardless of the users' Speed. When two moves have the same priority, the users' Speed stats will determine which one is executed first.
 
 # High Move Priority
 | Priority | Moves |
