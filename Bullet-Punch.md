@@ -7,7 +7,7 @@
 
 * **[Makes contact](Contact-Moves)**
 * **[Punching move](Punching-Moves)**
-* **Priority: +1**
+* **[Priority](Priority): +1**
 
 # Effect Information
 Bullet Punch deals damage. It has a priority of +1, so is used before all moves that do not have equal or higher priority.
