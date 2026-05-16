@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Fairy | Special | 60 | -- | 20 |
+| Flying | Special | 60 | -- | 20 |
 
 * **[Contact move](Contact-Moves)**
 * **[Precision move](Precision-Moves)**
