@@ -30,6 +30,7 @@ Self-buffing Moves are non-damaging [moves](Moves) which raise one or more of th
 * [Quiver Dance](Quiver-Dance)
 
 **Speed**
+* [Agility](Agility)
 * [Dragon Dance](Dragon-Dance)
 * [Quiver Dance](Quiver-Dance)
 * [Shell Smash](Shell-Smash)
