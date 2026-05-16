@@ -9,3 +9,15 @@
 
 # Effect Information
 Acrobatics deals damage and its power is doubled to 110 if the user has no held item.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Zubat | Poison/Flying | . |
+| Golbat | Poison/Flying | . |
+| Crobat | Poison/Flying | . |
+| Farfetch'd | Normal/Flying | . |
+| Gligar | Ground/Flying | . |
+| Gliscor | Ground/Flying | . |
