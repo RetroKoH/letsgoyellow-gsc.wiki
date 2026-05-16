@@ -19,5 +19,8 @@ Acrobatics deals damage and its power is doubled to 110 if the user has no held 
 | Golbat | Poison/Flying | . |
 | Crobat | Poison/Flying | . |
 | Farfetch'd | Normal/Flying | . |
+| Hoppip | Grass/Flying | . |
+| Skiploom | Grass/Flying | . |
+| Jumpluff | Grass/Flying | . |
 | Gligar | Ground/Flying | . |
 | Gliscor | Ground/Flying | . |
