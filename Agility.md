@@ -16,7 +16,6 @@ Agility increases the user's Speed by two stages.
 (Incomplete)
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
-
 | Beedrill | Bug/Poison | . |
 | Pidgey | Flying/Normal | . |
 | Pidgeotto | Flying/Normal | . |
