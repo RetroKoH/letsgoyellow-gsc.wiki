@@ -25,6 +25,7 @@ Self-buffing Moves are non-damaging [moves](Moves) which raise one or more of th
 * [Work Up](Work-Up)
 
 **Special Defense**
+* [Amnesia](Amnesia)
 * [Calm Mind](Calm-Mind)
 * [Quiver Dance](Quiver-Dance)
 
