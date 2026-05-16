@@ -9,3 +9,54 @@
 
 # Effect Information
 Agility increases the user's Speed by two stages.
+
+# Learnset
+
+### Level-Up
+(Incomplete)
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+
+| Beedrill | Bug/Poison | . |
+| Pidgey | Flying/Normal | . |
+| Pidgeotto | Flying/Normal | . |
+| Pidgeot | Flying/Normal | . |
+| Spearow | Flying/Normal | . |
+| Fearow | Flying/Normal | . |
+| Pikachu | Electric | . |
+| Raichu | Electric | . |
+| Alolan Raichu | Electric/Psychic | . |
+| Sandshrew | Ground | . |
+| Sandslash | Ground | . |
+| Venomoth | Poison/Bug | . |
+| Farfetch'd | Normal/Flying | . |
+| Goldeen | Water/Normal | . |
+| Seaking | Water/Normal | . |
+| Scyther | Bug/Flying | . |
+| Scizor | Bug/Steel | . |
+| Kleavor | Bug/Rock | . |
+| Jolteon | Electric | . |
+| Porygon | Normal | . |
+| Porygon2 | Normal | . |
+| Porygon-Z | Normal | . |
+| Aerodactyl | Rock/Flying | . |
+| Articuno | Ice/Flying | . |
+| Galarian Articuno | Psychic/Flying | . |
+| Zapdos | Electric/Flying | . |
+| Galarian Zapdos | Fighting/Flying | . |
+| Moltres | Fire/Flying | . |
+| Galarian Moltres | Dark/Flying | . |
+| Dratini | Dragon | . |
+| Dragonair | Dragon | . |
+| Dragonite | Dragon/Flying | . |
+| Mewtwo | Psychic | . |
+| Furret | Normal | **Evo** |
+| Ledyba | Bug/Flying | . |
+| Ledian | Bug/Flying | . |
+| Spinarak | Bug/Poison | . |
+| Ariados | Bug/Dark | . |
+| Sneasel | Dark/Ice | . |
+| Hisuian Sneasel | Fighting/Poison | . |
+| Weavile | Dark/Ice | . |
+| Sneasler | Fighting/Poison | . |
+| Skarmory | Steel/Flying | . |
