@@ -20,5 +20,16 @@ Ancient Power deals damage and has a 10% chance of raising the user's Attack, De
 | Kabuto | Rock/Water | . |
 | Kabutops | Rock/Water | . |
 | Aerodactyl | Rock/Flying | . |
+| Articuno | Ice/Flying | . |
+| Galarian Articuno | Psychic/Flying | . |
+| Zapdos | Electric/Flying | . |
+| Galarian Zapdos | Fighting/Flying | . |
+| Moltres | Fire/Flying | . |
+| Galarian Moltres | Dark/Flying | . |
 | Mewtwo | Psychic | . |
 | Mew | Psychic | . |
+| Togepi | Fairy | . |
+| Togetic | Fairy/Flying | . |
+| Togekiss | Fairy/Flying | . |
+| Yanma | Bug/Flying | . |
+| Yanmega | Bug/Flying | . |
