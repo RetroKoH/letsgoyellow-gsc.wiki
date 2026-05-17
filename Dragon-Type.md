@@ -19,7 +19,7 @@ Dragon-type Pokémon have the following interaction properties with these move t
 | Ice<br>Dragon<br>Fairy | Fire<br>Water<br>Grass<br>Electric | None |
 
 # Pokémon
-There are 7 Dragon-type Pokémon in Let's Go: Yellow.
+There are 6 Dragon-type Pokémon in Let's Go: Yellow.
 
 ## Pure Dragon-type Pokémon
 These Pokémon have no secondary typing.
@@ -32,7 +32,6 @@ These Pokémon have two types, with Dragon as the primary type. If "Secondary ST
 
 ## Dual-type Secondary Dragon Pokémon
 These Pokémon have two types, with Dragon as the secondary type. If "Secondary STAB" is enabled, the Dragon type will receive a reduced 1.25x STAB modifier.
-* [Adnokana](025-Adnokana)
 * [Kingdra](140-Kingdra)
 * [Alolan Exeggutor](118-Exeggutor-(Alolan))
 * [Ampharos](211-Ampharos)
