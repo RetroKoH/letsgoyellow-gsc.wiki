@@ -15,5 +15,6 @@ Avalanche deals damage and is a decreased priority move. If the target had alrea
 ### Level-Up
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
-| Smoochum | Ice | . |
-| Jynx | Ice | . |
+| Smoochum | Ice/Psychic | . |
+| Jynx | Ice/Psychic | . |
+| Hijynx | Ice/Psychic | . |
