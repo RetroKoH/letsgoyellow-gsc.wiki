@@ -6,7 +6,7 @@
 | Normal | Physical | 40 | 100% | 24 |
 
 * **[Contact move](Contact-Moves)**
-* **[Priority](Priority)**: +1
+* **[Priority](Priority): +1**
 
 # Effect Information
 Quick Attack inflicts damage and has no secondary effect.
