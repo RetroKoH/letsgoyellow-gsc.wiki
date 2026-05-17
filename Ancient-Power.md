@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Rock | Special | 55 | 100% | 16 |
+| Rock | Special | 60 | 100% | 8 |
 
 # Effect Information
 Ancient Power deals damage and has a 10% chance of raising the user's Attack, Defense, Special Attack, Special Defense, and Speed by one stage each.
@@ -33,3 +33,8 @@ Ancient Power deals damage and has a 10% chance of raising the user's Attack, De
 | Togekiss | Fairy/Flying | . |
 | Yanma | Bug/Flying | . |
 | Yanmega | Bug/Flying | . |
+| Slugma | Fire | . |
+| Magcargo | Fire/Rock | . |
+| Swinub | Ice/Ground | . |
+| Piloswine | Ice/Ground | . |
+| Mamoswine | Ice/Ground | . |
