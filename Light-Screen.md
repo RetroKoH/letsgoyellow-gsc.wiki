@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Psychic | Status | -- | -- | 20 |
+| Psychic | Status | -- | -- | 24 |
 
 * **[Screen setting move](Screen-Setting-Moves)**
 
