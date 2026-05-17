@@ -26,7 +26,7 @@ If used by a Pokémon with [Sharpness](Sharpness), its power is increased by 50%
 | Zubat | Poison/Flying | . |
 | Golbat | Poison/Flying | . |
 | Crobat | Poison/Flying | . |
-| Venomoth | Poison/Bug | Evo |
+| Venomoth | Poison/Bug | **Evo** |
 | Farfetch'd | Normal/Flying | . |
 | Scyther | Bug/Flying | . |
 | Scizor | Bug/Steel | . |
