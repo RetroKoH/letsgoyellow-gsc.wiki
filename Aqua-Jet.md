@@ -21,3 +21,5 @@ Aqua Jet inflicts damage and has no secondary effect.
 | Dewgong | Water | . |
 | Gnarwall | Water | . |
 | Paldean Tauros (Aqua Breed) | Water | . |
+| Kabuto | Rock/Water | . |
+| Kabutops | Rock/Water | . |
