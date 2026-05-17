@@ -13,3 +13,17 @@ Belly Drum deducts half of the user's maximum HP (rounded down) from its current
 If the user has the [Contrary](Contrary) Ability, its Attack will be lowered to -6 stages even if the user's Attack is already at -6 stages, Belly Drum will deduct HP.
 
 Belly Drum fails if the user's current HP is less than half its maximum, or if the user's Attack is already at +6 (even if the user has Contrary).
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Poliwag | Water | . |
+| Poliwhirl | Water | . |
+| Poliwrath | Water/Fighting | . |
+| Politoed | Water | . |
+| Lickitung | Normal | . |
+| Lickilicky | Normal | . |
+| Munchlax | Normal | . |
+| Snorlax | Normal | . |
