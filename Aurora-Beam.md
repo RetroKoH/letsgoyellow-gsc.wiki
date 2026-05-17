@@ -22,3 +22,13 @@ Aurora Beam deals damage and has a 10% chance of lowering the target's Attack by
 | Shellder | Ice | . |
 | Cloyster | Ice/Water | . |
 | Vaporeon | Water | . |
+
+### Breeding
+| Pokémon | Type(s) | Group(s) |
+| :---: | :---: | :---: |
+| Tentacool | Water/Poison | Water 3 |
+| Horsea | Water | Water 1/Dragon |
+| Staryu | Water | Water 3 |
+| Lapras | Water/Ice | Monster/Water 1 |
+| Omanyte | Water/Rock | Water 1/Water 3 |
+| Kabuto | Rock/Water | Water 1/Water 3 |
