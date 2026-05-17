@@ -6,7 +6,7 @@
 | Rock | Special | 55 | 100% | 16 |
 
 # Effect Information
-Ancient Power inflicts damage and has a 10% chance of raising the user's Attack, Defense, Special Attack, Special Defense, and Speed by one stage each.
+Ancient Power deals damage and has a 10% chance of raising the user's Attack, Defense, Special Attack, Special Defense, and Speed by one stage each.
 
 # Learnset
 
@@ -15,3 +15,10 @@ Ancient Power inflicts damage and has a 10% chance of raising the user's Attack,
 | :---: | :---: | :---: |
 | Tangela | Grass | . |
 | Tangrowth | Grass | . |
+| Omanyte | Water/Rock | . |
+| Omastar | Water/Rock | . |
+| Kabuto | Rock/Water | . |
+| Kabutops | Rock/Water | . |
+| Aerodactyl | Rock/Flying | . |
+| Mewtwo | Psychic | . |
+| Mew | Psychic | . |
