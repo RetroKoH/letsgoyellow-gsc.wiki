@@ -23,3 +23,10 @@ Aqua Jet inflicts damage and has no secondary effect.
 | Paldean Tauros (Aqua Breed) | Water | . |
 | Kabuto | Rock/Water | . |
 | Kabutops | Rock/Water | . |
+
+### Breeding
+| Pokémon | Type(s) | Group(s) |
+| :---: | :---: | :---: |
+| Squirtle | Water | Monster/Water 1 |
+| Dratini | Dragon | Water 1/Dragon |
+| Azurill | Normal/Fairy | Water 1/Fairy |
