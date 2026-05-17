@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Normal | Physical | 40 | 100% | 20 |
+| Normal | Physical | 40 | 100% | 24 |
 
 * **[Contact move](Contact-Moves)**
 * **[Priority](Priority)**: +1
