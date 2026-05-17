@@ -1,4 +1,4 @@
-**Ekans** is a dual-type Poison/Dark [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
+**Adnokana** is a dual-type Poison/Dark [Pokémon](Pokémon) in Pokémon Let's Go: Yellow.
 
 It evolves from [Arbok](024-Arbok) when leveled up holding a special item. It is the final form of [Ekans](023-Ekans).
 
