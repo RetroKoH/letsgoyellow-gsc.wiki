@@ -6,7 +6,7 @@
 | Water | Physical | 40 | 100% | 20 |
 
 * **[Contact move](Contact-Moves)**
-* **[Priority](Priority)**: +1
+* **[Priority](Priority): +1**
 
 # Effect Information
 Aqua Jet inflicts damage and has no secondary effect.
