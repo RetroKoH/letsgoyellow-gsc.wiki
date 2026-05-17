@@ -26,3 +26,6 @@ When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by
 | Alolan Rattata | Normal/Dark | . |
 | Raticate | Normal | . |
 | Alolan Raticate | Normal/Dark | . |
+| Ekans | Poison | . |
+| Arbok | Poison | . |
+| Adnokana | Poison/Dark | . |
