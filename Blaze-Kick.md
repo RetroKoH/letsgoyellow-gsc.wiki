@@ -11,3 +11,10 @@
 
 # Effect Information
 Blaze Kick deals damage and has a 10% chance of burning the opponent. It also has an increased critical hit ratio.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Hitmonlee | Fighting | . |
