@@ -13,7 +13,6 @@ Agility increases the user's Speed by two stages.
 # Learnset
 
 ### Level-Up
-(Incomplete)
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
 | Beedrill | Bug/Poison | . |
@@ -43,6 +42,9 @@ Agility increases the user's Speed by two stages.
 | Farfetch'd | Normal/Flying | . |
 | Doduo | Normal/Flying | . |
 | Dodrio | Normal/Flying | . |
+| Hitmonlee | Fighting | 30 |
+| Hitmonchan | Fighting | 30 |
+| Hitmontop | Fighting | 30 |
 | Goldeen | Water/Normal | . |
 | Seaking | Water/Normal | . |
 | Scyther | Bug/Flying | . |
