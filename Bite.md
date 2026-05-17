@@ -58,3 +58,9 @@ When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by
 | Leafeon | Grass | . |
 | Glaceon | Ice | . |
 | Sylveon | Fairy | . |
+| Omanyte | Water/Rock | . |
+| Omastar | Water/Rock | . |
+| Aerodactyl | Rock/Flying | . |
+| Snorlax | Normal | . |
+| Snubbull | Normal | . |
+| Granbull | Normal | . |
