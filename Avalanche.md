@@ -3,7 +3,7 @@
 # Move Data
 | Type | Category | Power | Accuracy | PP |
 | :---: | :---: | :---: | :---: | :---: |
-| Ice | Special | 65 | 100% | 20 |
+| Ice | Special | 60 | 100% | 12 |
 
 * **[Priority](Priority): -4**
 
