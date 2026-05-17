@@ -29,3 +29,6 @@ When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by
 | Ekans | Poison | . |
 | Arbok | Poison | . |
 | Adnokana | Poison/Dark | . |
+| Nidoran♀ | Poison | . |
+| Nidorina | Poison | . |
+| Nidoqueen | Poison/Ground | . |
