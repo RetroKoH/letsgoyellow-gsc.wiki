@@ -10,3 +10,14 @@
 
 # Effect Information
 Aqua Jet inflicts damage and has no secondary effect.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Golduck | Water | . |
+| Seel | Water | . |
+| Dewgong | Water | . |
+| Gnarwall | Water | . |
+| Paldean Tauros (Aqua Breed) | Water | . |
