@@ -32,3 +32,29 @@ When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by
 | Nidoran♀ | Poison | . |
 | Nidorina | Poison | . |
 | Nidoqueen | Poison/Ground | . |
+| Zubat | Poison/Flying | . |
+| Golbat | Poison/Flying | . |
+| Crobat | Poison/Flying | . |
+| Meowth | Normal | . |
+| Alolan Meowth | Dark | . |
+| Galarian Meowth | Steel | . |
+| Persian | Normal | . |
+| Alolan Persian | Dark | . |
+| Perrserker | Steel | . |
+| Growlithe | Fire | . |
+| Hisuian Growlithe | Fire/Rock | . |
+| Arcanine | Fire | . |
+| Hisuian Arcanine | Fire/Rock | . |
+| Alolan Grimer | Poison/Dark | . |
+| Alolan Muk | Poison/Dark | . |
+| Kangaskhan | Normal | . |
+| Gyarados | Water/Flying | . |
+| Eevee | Normal | . |
+| Vaporeon | Water | . |
+| Jolteon | Electric | . |
+| Flareon | Fire | . |
+| Espeon | Psychic | . |
+| Umbreon | Dark | . |
+| Leafeon | Grass | . |
+| Glaceon | Ice | . |
+| Sylveon | Fairy | . |
