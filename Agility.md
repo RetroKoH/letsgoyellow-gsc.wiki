@@ -28,7 +28,21 @@ Agility increases the user's Speed by two stages.
 | Sandshrew | Ground | . |
 | Sandslash | Ground | . |
 | Venomoth | Poison/Bug | . |
+| Diglett | Ground | . |
+| Alolan Diglett | Ground/Steel | . |
+| Dugtrio | Ground | . |
+| Alolan Dugtrio | Ground/Steel | . |
+| Growlithe | Fire | . |
+| Hisuian Growlithe | Fire/Rock | . |
+| Arcanine | Fire | . |
+| Hisuian Arcanine | Fire/Rock | . |
+| Ponyta | Fire | . |
+| Galarian Ponyta | Psychic | . |
+| Rapidash | Fire/Fairy | . |
+| Galarian Rapidash | Psychic/Fairy | . |
 | Farfetch'd | Normal/Flying | . |
+| Doduo | Normal/Flying | . |
+| Dodrio | Normal/Flying | . |
 | Goldeen | Water/Normal | . |
 | Seaking | Water/Normal | . |
 | Scyther | Bug/Flying | . |
