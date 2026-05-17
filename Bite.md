@@ -62,5 +62,10 @@ When used by a Pokémon with [Strong Jaw](Strong-Jaw), its power is increased by
 | Omastar | Water/Rock | . |
 | Aerodactyl | Rock/Flying | . |
 | Snorlax | Normal | . |
-| Snubbull | Normal | . |
-| Granbull | Normal | . |
+| Snubbull | Fairy/Normal | . |
+| Granbull | Fairy/Normal | . |
+| Houndour | Dark/Fire | . |
+| Houndoom | Dark/Fire | . |
+| Larvitar | Rock/Ground | . |
+| Pupitar | Rock/Ground | . |
+| Tyranitar | Rock/Dark | . |
