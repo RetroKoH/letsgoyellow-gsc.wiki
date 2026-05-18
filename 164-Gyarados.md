@@ -25,7 +25,7 @@ None
 | **Evo** | [Bite](Bite) | Dark | Physical |
 | 1 | [Thrash](Thrash) | Normal | Physical |
 | 21 | [Leer](Leer) | Normal | Status |
-| 24 | [Dragon Breath](Dragon Breath) | Dragon | Special |
+| 24 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
 | 27 | [Ice Fang](Ice-Fang) | Ice | Physical |
 | 31 | [Dragon Tail](Dragon-Tail) | Dragon | Physical |
 | 35 | [Waterfall](Waterfall) | Water | Physical |
@@ -34,5 +34,5 @@ None
 | 47 | [Dragon Dance](Dragon-Dance) | Dragon | Status |
 | 51 | [Outrage](Outrage) | Dragon | Physical |
 | 54 | [Hurricane](Hurricane) | Flying | Special |
-| 57 | [Hydro Pump](Hydro Pump) | Water | Special |
-| 60 | [Hyper Beam](Hyper Beam) | Normal | Special |
+| 57 | [Hydro Pump](Hydro-Pump) | Water | Special |
+| 60 | [Hyper Beam](Hyper-Beam) | Normal | Special |
