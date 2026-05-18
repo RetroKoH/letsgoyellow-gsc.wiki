@@ -10,3 +10,13 @@
 
 # Effect Information
 Brave Bird deals damage, and the user takes recoil damage equal to 1/3 of the damage done to the target.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Farfetch'd | Normal/Flying | . |
+| Galarian Farfetch'd | Fighting | . |
+| Sirfetch'd | Fighting | . |
+| Skarmory | Steel/Flying | . |
