@@ -27,5 +27,9 @@ Body Slam deals damage and has a 30% chance of paralyzing the opponent.
 | Politoed | Water | . |
 | Jynx | Ice/Psychic | . |
 | Hijynx | Ice/Psychic | . |
+| Miltank | Normal | . |
 | Lapras | Water/Ice | . |
+| Munchlax | Normal | . |
 | Snorlax | Normal | . |
+| Slugma | Fire | . |
+| Magcargo | Fire/Rock | . |
