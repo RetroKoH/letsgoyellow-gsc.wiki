@@ -33,19 +33,20 @@ None
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | Strike | Normal | Physical |
-| 1 | Growl | Normal | Status |
-| 7 | Vine Whip | Grass | Special |
-| 10 | Leech Seed | Grass | Status |
-| 15 | Poison Powder | Poison | Status |
-| 18 | Razor Leaf | Grass | Physical |
-| 23 | Take Down | Normal | Physical |
-| 27 | Sleep Powder | Grass | Status |
-| 31 | Growth | Grass | Status |
-| 36 | Bullet Seed | Grass | Physical |
-| 40 | Healing Light | Fairy | Status |
-| 44 | Power Whip | Grass | Physical |
-| 48 | Solar Beam | Grass | Special |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl)| Normal | Status |
+| 7 | [Leech Seed](Leech-Seed) | Grass | Status |
+| 10 | [Vine Whip](Vine-Whip) | Grass | Special |
+| 15 | [Poison Powder](Poison-Powder) | Poison | Status |
+| 20 | [Take Down](Take-Down) | Normal | Physical |
+| 24 | [Razor Leaf](Razor-Leaf) | Grass | Physical |
+| 29 | [Sleep Powder](Sleep-Powder) | Grass | Status |
+| 33 | [Growth](Growth) | Grass | Status |
+| 37 | [Bullet Seed](Bullet-Seed) | Grass | Physical |
+| 41 | [Healing Light](Healing-Light) | Fairy | Status |
+| 45 | [Power Whip](Power-Whip) | Grass | Physical |
+| 50 | [Solar Beam](Solar-Beam) | Grass | Special |
+
 
 # Pokédex
 _When the bulb on its back grows large,_
