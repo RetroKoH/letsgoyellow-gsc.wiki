@@ -17,3 +17,8 @@ It evolves from [Weedle](013-Weedle) starting at level 7 and evolves into [Beedr
 | **Sp. ATK:** | 25 |
 | **Sp. DEF:** | 25 |
 | **Speed:** | 35 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Brace](Brace) | Normal | Status |
