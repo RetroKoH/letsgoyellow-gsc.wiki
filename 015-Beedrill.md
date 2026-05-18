@@ -33,4 +33,4 @@ It evolves from [Kakuna](014-Kakuna) starting at level 10. It is the final form 
 | 31 | [X-Scissor](X-Scissor) | Bug | Physical |
 | 36 | [Agility](Agility) | Psychic | Status |
 | 39 | [Flail](Flail) | Normal | Physical |
-| 43 | [Fell Stinger](QFell-Stinger) | Bug | Status |
+| 43 | [Fell Stinger](QFell-Stinger) | Bug | Physical |
