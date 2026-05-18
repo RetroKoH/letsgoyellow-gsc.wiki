@@ -33,19 +33,19 @@ None
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | Strike | Normal | Physical |
-| 1 | Growl | Normal | Status |
-| 7 | Leech Seed | Grass | Status |
-| 10 | Vine Whip | Grass | Special |
-| 15 | Poison Powder | Poison | Status |
-| 18 | Take Down | Normal | Physical |
-| 21 | Razor Leaf | Grass | Physical |
-| 25 | Sleep Powder | Grass | Status |
-| 29 | Growth | Grass | Status |
-| 31 | Bullet Seed | Grass | Physical |
-| 35 | Healing Light | Fairy | Status |
-| 39 | Power Whip | Grass | Physical |
-| 46 | Solar Beam | Grass | Special |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl)| Normal | Status |
+| 7 | [Leech Seed](Leech-Seed) | Grass | Status |
+| 10 | [Vine Whip](Vine-Whip) | Grass | Special |
+| 15 | [Poison Powder](Poison-Powder) | Poison | Status |
+| 18 | [Take Down](Take-Down) | Normal | Physical |
+| 21 | [Razor Leaf](Razor-Leaf) | Grass | Physical |
+| 25 | [Sleep Powder](Sleep-Powder) | Grass | Status |
+| 29 | [Growth](Growth) | Grass | Status |
+| 31 | [Bullet Seed](Bullet-Seed) | Grass | Physical |
+| 35 | [Healing Light](Healing-Light) | Fairy | Status |
+| 39 | [Power Whip](Power-Whip) | Grass | Physical |
+| 46 | [Solar Beam](Solar-Beam) | Grass | Special |
 
 # Pokédex
 _A strange seed was planted on its back at birth._
