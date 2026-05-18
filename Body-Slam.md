@@ -17,3 +17,15 @@ Body Slam deals damage and has a 30% chance of paralyzing the opponent.
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
 | Nidoqueen | Poison/Ground | . |
+| Clefairy | Fairy | . |
+| Clefable | Fairy | . |
+| Jigglypuff | Fairy/Normal | . |
+| Wigglytuff | Fairy/Normal | . |
+| Poliwag | Water | . |
+| Poliwhirl | Water | . |
+| Poliwrath | Water/Fighting | . |
+| Politoed | Water | . |
+| Jynx | Ice/Psychic | . |
+| Hijynx | Ice/Psychic | . |
+| Lapras | Water/Ice | . |
+| Snorlax | Normal | . |
