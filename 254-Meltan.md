@@ -28,5 +28,12 @@ Poison*
 
 *_If the attacker has the Ability Potent Acid, this immunity is removed._
 
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Headbutt](Headbutt) | Normal | Physical |
+| 1 | [Brace](Brace) | Normal | Status |
+| 1 | [Leer](Leer) | Normal | Status |
+
 # How to Obtain
 Meltan is obtained from the Mystery Box (Given to the player by Bill on Cinnabar Island). It opens after the player defeats the Elite Four and becomes Champion, then takes 400 steps during the post-game.
