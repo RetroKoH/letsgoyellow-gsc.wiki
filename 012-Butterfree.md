@@ -19,3 +19,17 @@ It evolves from [Metapod](011-Metapod) starting at level 10. It is the final for
 | **Sp. ATK:** | 90 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 70 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Gust](Gust) | Flying | Special |
+| 12 | [Confusion](Confusion) | Psychic | Special |
+| 15 | [Poison Powder](Poison-Powder) | Poison | Status |
+| 16 | [Stun Spore](Stun-Spore) | Grass | Status |
+| 17 | [Sleep Powder](Sleep-Powder) | Grass | Status |
+| 21 | [Psybeam](Psybeam) | Psychic | Special |
+| 25 | [Whirlwind](Whirlwind) | Flying | Status |
+| 30 | [Air Slash](Air-Slash) | Flying | Special |
+| 36 | [Bug Buzz](Bug-Buzz) | Bug | Special |
+| 42 | [Quiver Dance](Quiver-Dance) | Bug | Status |
