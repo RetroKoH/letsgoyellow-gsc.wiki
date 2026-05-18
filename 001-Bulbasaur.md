@@ -35,17 +35,17 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | Strike | Normal | Physical |
 | 1 | Growl | Normal | Status |
-| 7 | Vine Whip | Grass | Special |
-| 10 | Leech Seed | Grass | Status |
+| 7 | Leech Seed | Grass | Status |
+| 10 | Vine Whip | Grass | Special |
 | 15 | Poison Powder | Poison | Status |
-| 18 | Razor Leaf | Grass | Physical |
-| 23 | Take Down | Normal | Physical |
-| 27 | Sleep Powder | Grass | Status |
-| 31 | Growth | Grass | Status |
-| 36 | Bullet Seed | Grass | Physical |
-| 40 | Healing Light | Fairy | Status |
-| 44 | Power Whip | Grass | Physical |
-| 48 | Solar Beam | Grass | Special |
+| 18 | Take Down | Normal | Physical |
+| 21 | Razor Leaf | Grass | Physical |
+| 25 | Sleep Powder | Grass | Status |
+| 29 | Growth | Grass | Status |
+| 31 | Bullet Seed | Grass | Physical |
+| 35 | Healing Light | Fairy | Status |
+| 39 | Power Whip | Grass | Physical |
+| 46 | Solar Beam | Grass | Special |
 
 # Pokédex
 _A strange seed was planted on its back at birth._
