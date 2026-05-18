@@ -10,3 +10,10 @@
 
 # Effect Information
 Body Slam deals damage and has a 30% chance of paralyzing the opponent.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Nidoqueen | Poison/Ground | . |
