@@ -27,3 +27,8 @@ Fighting, Ground, Grass, Psychic†, Fairy†
 †_Resistances due to type matchup changes._
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Brace](Brace) | Normal | Status |
