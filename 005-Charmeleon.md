@@ -27,3 +27,18 @@ Ground, Rock, Water
 Bug, Steel, Fire, Grass, Ice, Fairy
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl)| Normal | Status |
+| 7 | [Ember](Ember) | Fire | Special |
+| 11 | [Smokescreen](Smokescreen) | Normal | Status |
+| 15 | [Fury Attack](Fury-Attack) | Normal | Physical |
+| 19 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
+| 24 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 30 | [Slash](Slash) | Normal | Physical |
+| 36 | [Flamethrower](Flamethrower) | Fire | Special |
+| 42 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 48 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
