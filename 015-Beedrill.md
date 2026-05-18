@@ -25,12 +25,12 @@ It evolves from [Kakuna](014-Kakuna) starting at level 10. It is the final form 
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | **Evo** | [Fury Attack](Fury-Attack) | Normal | Physical |
-| 12 | [Confusion](Confusion) | Psychic | Special |
-| 15 | [Poison Powder](Poison-Powder) | Poison | Status |
-| 16 | [Stun Spore](Stun-Spore) | Grass | Status |
-| 17 | [Sleep Powder](Sleep-Powder) | Grass | Status |
-| 21 | [Psybeam](Psybeam) | Psychic | Special |
-| 25 | [Whirlwind](Whirlwind) | Flying | Status |
-| 30 | [Air Slash](Air-Slash) | Flying | Special |
-| 36 | [Bug Buzz](Bug-Buzz) | Bug | Special |
-| 42 | [Quiver Dance](Quiver-Dance) | Bug | Status |
+| 12 | [Fury Cutter](Fury-Cutter) | Bug | Physical |
+| 16 | [Pursuit](Pursuit) | Dark | Physical |
+| 20 | [Swords Dance](Swords-Dance) | Normal | Status |
+| 24 | [Pin Missile](Pin-Missile) | Bug | Physical |
+| 27 | [Poison Jab](Poison-Jab) | Poison | Physical |
+| 31 | [X-Scissor](X-Scissor) | Bug | Physical |
+| 36 | [Agility](Agility) | Psychic | Status |
+| 39 | [Flail](Flail) | Normal | Physical |
+| 43 | [Fell Stinger](QFell-Stinger) | Bug | Status |
