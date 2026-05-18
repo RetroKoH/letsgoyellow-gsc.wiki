@@ -33,6 +33,7 @@ None
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
+| **Evo** | [Petal Dance](Petal-Dance) | Grass | Special |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Growl](Growl)| Normal | Status |
 | 7 | [Leech Seed](Leech-Seed) | Grass | Status |
