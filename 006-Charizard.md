@@ -40,6 +40,6 @@ Ground
 | 23 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
 | 28 | [Fire Fang](Fire-Fang) | Fire | Physical |
 | 33 | [Slash](Slash) | Normal | Physical |
-| 39 | [Flamethrower](Flamethrower) | Fire | Special |
-| 46 | [Fire Spin](Fire-Spin) | Fire | Special |
-| 53 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
+| 42 | [Flamethrower](Flamethrower) | Fire | Special |
+| 49 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 56 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
