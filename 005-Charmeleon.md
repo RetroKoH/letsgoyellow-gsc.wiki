@@ -36,9 +36,9 @@ None
 | 7 | [Ember](Ember) | Fire | Special |
 | 11 | [Smokescreen](Smokescreen) | Normal | Status |
 | 15 | [Fury Attack](Fury-Attack) | Normal | Physical |
-| 19 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
-| 24 | [Fire Fang](Fire-Fang) | Fire | Physical |
-| 30 | [Slash](Slash) | Normal | Physical |
-| 36 | [Flamethrower](Flamethrower) | Fire | Special |
-| 42 | [Fire Spin](Fire-Spin) | Fire | Special |
-| 48 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
+| 23 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
+| 28 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 33 | [Slash](Slash) | Normal | Physical |
+| 39 | [Flamethrower](Flamethrower) | Fire | Special |
+| 46 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 53 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
