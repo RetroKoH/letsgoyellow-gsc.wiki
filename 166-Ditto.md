@@ -29,3 +29,8 @@ None
 Ghost*
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Transform](Transform) | Normal | Status |
