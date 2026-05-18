@@ -20,3 +20,10 @@ It evolves into [Kakuna](014-Kakuna) starting at level 7, which evolves into [Be
 | **Sp. ATK:** | 20 |
 | **Sp. DEF:** | 20 |
 | **Speed:** | 50 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [String Shot](String-Shot)| Normal | Status |
+| 9 | [Leech Life](Leech-Life) | Bug | Physical |
