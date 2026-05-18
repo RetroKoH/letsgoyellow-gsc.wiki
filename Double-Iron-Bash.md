@@ -8,8 +8,16 @@
 * **[Makes contact](Contact-Moves)**
 * **[Punching move](Punching-Moves)**
 * **[Flinching move](Flinching-Moves)**
+* **[Double-hit move](Multiple-Hit-Moves)**
 
 # Effect Information
 Double Iron Bash deals damage, hitting the target twice per use, and has a 30% chance of causing the target to flinch with each hit (for an overall 51% chance), if the user attacks before the target.
 
 If a Focus Sash activates on the first strike, the following strike will cause the defending Pokémon to faint. A Focus Band can still activate repeatedly to prevent fainting, but each chance is independent.
+
+# Learnset
+
+### Level-Up
+| Pokémon | Type(s) | Level |
+| :---: | :---: | :---: |
+| Melmetal | Steel | **Evo** |
