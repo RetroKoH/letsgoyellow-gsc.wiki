@@ -27,3 +27,19 @@ It evolves from [Charmeleon](005-Charmeleon) starting at level 36. It is the fin
 Fighting, **Bug (0.25x)**, Steel, Fire, **Grass (0.25x)**, Fairy
 ### Immunities
 Ground
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Air Slash](Air-Slash) | Flying | Physical |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl)| Normal | Status |
+| 7 | [Ember](Ember) | Fire | Special |
+| 11 | [Smokescreen](Smokescreen) | Normal | Status |
+| 15 | [Fury Attack](Fury-Attack) | Normal | Physical |
+| 23 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
+| 28 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 33 | [Slash](Slash) | Normal | Physical |
+| 39 | [Flamethrower](Flamethrower) | Fire | Special |
+| 46 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 53 | [Flare Blitz](Flare-Blitz) | Fire | Physical |
