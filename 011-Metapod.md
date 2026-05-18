@@ -31,4 +31,4 @@ None
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Brace](Brace) | Normal | Status |
+| **Evo** | [Brace](Brace) | Normal | Status |
