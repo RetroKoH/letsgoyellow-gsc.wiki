@@ -17,7 +17,15 @@ When used during hail, Blizzard bypasses accuracy checks to always hit, unless t
 ### Level-Up
 | Pokémon | Type(s) | Level |
 | :---: | :---: | :---: |
+| Alolan Sandshrew | Ice/Steel | . |
+| Alolan Sandslash | Ice/Steel | . |
+| Alolan Vulpix | Ice | . |
+| Alolan Ninetales | Ice/Fairy | . |
 | Smoochum | Ice/Psychic | . |
 | Jynx | Ice/Psychic | . |
 | Hijynx | Ice/Psychic | . |
+| Glaceon | Ice | . |
 | Articuno | Ice/Flying | . |
+| Swinub | Ice/Ground | . |
+| Piloswine | Ice/Ground | . |
+| Mamoswine | Ice/Ground | . |
