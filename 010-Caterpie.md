@@ -30,3 +30,10 @@ Fighting, Ground, Grass, Psychic†, Fairy†
 †_Resistances due to type matchup changes._
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [String Shot](String-Shot)| Normal | Status |
+| 9 | [Leech Life](Leech-Life) | Bug | Physical |
