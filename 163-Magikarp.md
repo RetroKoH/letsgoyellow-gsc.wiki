@@ -30,3 +30,10 @@ Steel, Fire, Water, Ice
 Ghost*
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Splash](Splash) | Normal | Status |
+| 15 | [Strike](Strike) | Normal | Physical |
+| 25 | [Flail](Flail) | Normal | Physical |
