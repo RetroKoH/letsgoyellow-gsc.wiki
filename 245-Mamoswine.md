@@ -19,3 +19,21 @@ None
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 60 |
 | **Speed:** | 80 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Double-Edge](Double-Edge) | Normal | Physical |
+| 1 | [Ice Fang](Ice-Fang) | Ice | Physical |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Sand Attack](Sand-Attack) | Ground | Status |
+| 7 | [Flail](Flail) | Normal | Physical |
+| 13 | [Ice Shard](Ice-Shard) | Ice | Physical |
+| 19 | [Haze](Haze) | Ice | Status |
+| 25 | [Icy Wind](Icy-Wind) | Ice | Special |
+| 31 | [Amnesia](Amnesia) | Psychic | Status |
+| 38 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 44 | [Take Down](Take-Down) | Normal | Physical |
+| 50 | [Earthquake](Earthquake) | Ground | Physical |
+| 56 | [Blizzard](Blizzard) | Ice | Special |
+| 62 | [Thrash](Thrash) | Normal | Physical |
