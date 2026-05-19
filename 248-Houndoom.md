@@ -4,6 +4,7 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 
 # Changes
 - [Unnerve](Unnerve) has been replaced with Solar Power.
+- With Smog removed, Houndour gains Smokescreen, losing Poison access but gaining accuracy reduction.
 
 # Abilities
 * [Early Bird](Early-Bird)
@@ -19,3 +20,20 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 | **Sp. ATK:** | 110 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 95 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Nasty Plot](Nasty-Plot) | Dark | Status |
+| 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
+| 1 | [Ember](Ember) | Fire | Special |
+| 1 | [Leer](Leer) | Normal | Status |
+| 7 | [Smokescreen](Smokescreen) | Normal | Status |
+| 13 | [Roar](Roar) | Normal | Status |
+| 19 | [Bite](Bite) | Dark | Physical |
+| 28 | [Taunt](Taunt) | Dark | Status |
+| 35 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 42 | [Foul Play](Foul-Play) | Dark | Physical |
+| 49 | [Flamethrower](Flamethrower) | Fire | Special |
+| 56 | [Crunch](Crunch) | Dark | Physical |
+| 66 | [Overheat](Overheat) | Fire | Special |
