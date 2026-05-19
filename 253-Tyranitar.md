@@ -24,8 +24,8 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | [Brace](Brace) | Normal | Status |
 | 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
-| 1 | [Ice Fang](Thunder-Fang) | Ice | Physical |
-| 1 | [Fire Fang](Thunder-Fang) | Fire | Physical |
+| 1 | [Ice Fang](Ice-Fang) | Ice | Physical |
+| 1 | [Fire Fang](Fire-Fang) | Fire | Physical |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Leer](Leer) | Normal | Status |
 | 6 | [Rock Throw](Rock-Throw) | Rock | Physical |
