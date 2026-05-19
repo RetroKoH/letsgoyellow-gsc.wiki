@@ -34,3 +34,4 @@ It evolves into [Houndoom](248-Houndoom) starting at level 24.
 | 43 | [Flamethrower](Flamethrower) | Fire | Special |
 | 49 | [Crunch](Crunch) | Dark | Physical |
 | 55 | [Nasty Plot](Nasty-Plot) | Dark | Status |
+| 61 | [Overheat](Overheat) | Fire | Special |
