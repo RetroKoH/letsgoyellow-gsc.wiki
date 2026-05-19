@@ -19,3 +19,11 @@ It evolves from [Slugma](241-Slugma) starting at level 25.
 | **Sp. ATK:** | 90 |
 | **Sp. DEF:** | 80 |
 | **Speed:** | 30 |
+
+# Type Matchups
+### Weaknesses
+Fighting, **Ground (4x)**, Rock, **Water (4x)**
+### Resistances
+Normal, Flying, Poison, Bug, **Fire (0.25x)**, Ice, Fairy
+### Immunities
+None
