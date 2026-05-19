@@ -41,6 +41,7 @@ Electric
 | 10 | [Rollout](Rollout) | Rock | Physical |
 | 16 | [Knock Off](Knock-Off) | Dark | Physical |
 | 22 | [Body Slam](Body-Slam) | Normal | Physical |
-| 32 | [Stomping Tantrum](Stomping-Tantrum) | Ground | Physical |
-| 38 | [Double-Edge](Double-Edge) | Normal | Physical |
-| 45 | [Earthquake](Earthquake) | Normal | Physical |
+| 28 | [Take Down](Take-Down) | Normal | Physical |
+| 36 | [Stomping Tantrum](Stomping-Tantrum) | Ground | Physical |
+| 43 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 50 | [Earthquake](Earthquake) | Normal | Physical |
