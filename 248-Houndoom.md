@@ -24,7 +24,6 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Nasty Plot](Nasty-Plot) | Dark | Status |
 | 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
 | 1 | [Ember](Ember) | Fire | Special |
 | 1 | [Leer](Leer) | Normal | Status |
@@ -36,4 +35,5 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 | 42 | [Foul Play](Foul-Play) | Dark | Physical |
 | 49 | [Flamethrower](Flamethrower) | Fire | Special |
 | 56 | [Crunch](Crunch) | Dark | Physical |
-| 63 | [Overheat](Overheat) | Fire | Special |
+| 63 | [Nasty Plot](Nasty-Plot) | Dark | Status |
+| 69 | [Overheat](Overheat) | Fire | Special |
