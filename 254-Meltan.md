@@ -31,9 +31,14 @@ Poison*
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Headbutt](Headbutt) | Normal | Physical |
+| 1 | [Thunder Shock](Thunder-Shock) | Electric | Special |
 | 1 | [Brace](Brace) | Normal | Status |
-| 1 | [Leer](Leer) | Normal | Status |
+| 8 | [Leer](Leer) | Normal | Status |
+| 15 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 22 | [Headbutt](Headbutt) | Normal | Physical |
+| 29 | [Acid Armor](Acid-Armor) | Poison | Status |
+| 36 | [Iron Head](Iron-Head) | Steel | Status |
+| 43 | [Flash Cannon](Flash-Cannon) | Steel | Special |
 
 # How to Obtain
 Meltan is obtained from the Mystery Box (Given to the player by Bill on Cinnabar Island). It opens after the player defeats the Elite Four and becomes Champion, then takes 400 steps during the post-game.
