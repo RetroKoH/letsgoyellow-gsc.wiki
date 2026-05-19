@@ -30,6 +30,7 @@ Electric
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
+| **Evo** | [Fury Attack](Fury-Attack) | Normal | Physical |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Growl](Growl) | Normal | Status |
 | 1 | [Brace](Brace) | Normal | Status |
