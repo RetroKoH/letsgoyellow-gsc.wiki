@@ -32,7 +32,7 @@ None
 | 21 | [Wing Attack](Wing-Attack) | Flying | Physical |
 | 25 | [Agility](Agility) | Psychic | Status |
 | 29 | [Slash](Slash) | Normal | Physical |
-| 33 | [Drill Peck](Drill Peck) | Flying | Physical |
+| 33 | [Drill Peck](Drill-Peck) | Flying | Physical |
 | 37 | [Night Slash](Night-Slash) | Dark | Physical |
 | 42 | [Brace](Brace) | Normal | Status |
 | 48 | [Brave Bird](Brave-Bird) | Flying | Physical |
