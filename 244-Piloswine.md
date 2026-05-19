@@ -23,7 +23,7 @@ It evolves from [Swinub](243-Swinub) starting at level 33 and evolves into [Mamo
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Ice Fang](Ice-Fang) | Ice | Physical |
+| **Evo** | [Ice Fang](Ice-Fang) | Ice | Physical |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Sand Attack](Sand-Attack) | Ground | Status |
 | 7 | [Flail](Flail) | Normal | Physical |
