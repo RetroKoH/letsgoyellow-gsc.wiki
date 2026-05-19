@@ -31,7 +31,7 @@ Electric
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | **Evo** | [Fury Attack](Fury-Attack) | Normal | Physical |
-| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Horn Attack](Horn-Attack) | Normal | Physical |
 | 1 | [Growl](Growl) | Normal | Status |
 | 1 | [Brace](Brace) | Normal | Status |
 | 6 | [Flail](Flail) | Normal | Physical |
