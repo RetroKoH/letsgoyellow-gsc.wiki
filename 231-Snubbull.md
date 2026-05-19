@@ -35,6 +35,9 @@ Ghost*, Dragon
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
+| 1 | [Ice Fang](Ice-Fang) | Ice | Physical |
+| 1 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Leer](Leer) | Normal | Status |
 | 6 | [Charm](Charm) | Fairy | Status |
