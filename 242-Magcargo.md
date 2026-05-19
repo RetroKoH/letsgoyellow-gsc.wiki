@@ -27,3 +27,22 @@ Fighting, **Ground (4x)**, Rock, **Water (4x)**
 Normal, Flying, Poison, Bug, **Fire (0.25x)**, Ice, Fairy
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Shell Smash](Shell-Smash) | Normal | Status |
+| 1 | [Ember](Ember) | Fire | Special |
+| 1 | [Yawn](Yawn) | Normal | Status |
+| 5 | [Poison Gas](Poison-Gas) | Poison | Status |
+| 8 | [Rock Throw](Rock-Throw) | Rock | Physical |
+| 13 | [Brace](Brace) | Normal | Status |
+| 20 | [Clear Smog](Clear-Smog) | Poison | Special |
+| 24 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 30 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 36 | [Rock Slide](Rock-Slide) | Rock | Physical |
+| 42 | [Amnesia](Amnesia) | Psychic | Status |
+| 48 | [Body Slam](Body-Slam) | Normal | Physical |
+| 54 | [Recover](Recover) | Normal | Status |
+| 60 | [Flamethrower](Flamethrower) | Fire | Special |
+| 66 | [Earth Power](Earth-Power) | Ground | Special |
