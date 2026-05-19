@@ -26,3 +26,17 @@ Water, Grass, Ice
 Poison, Rock
 ### Immunities
 Electric
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 1 | [Brace](Brace) | Normal | Status |
+| 6 | [Flail](Flail) | Normal | Physical |
+| 10 | [Rollout](Rollout) | Rock | Physical |
+| 16 | [Bulldoze](Bulldoze) | Ground | Physical |
+| 22 | [Body Slam](Body-Slam) | Normal | Physical |
+| 28 | [Take Down](Take-Down) | Normal | Physical |
+| 34 | [Charm](Charm) | Fairy | Status |
+| 40 | [Double-Edge](Double-Edge) | Normal | Physical |
