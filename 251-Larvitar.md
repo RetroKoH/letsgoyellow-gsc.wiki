@@ -18,3 +18,20 @@ None
 | **Sp. ATK:** | 45 |
 | **Sp. DEF:** | 50 |
 | **Speed:** | 41 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
+| 6 | [Rock Throw](Rock-Throw) | Rock | Physical |
+| 10 | [Bite](Bite) | Dark | Physical |
+| 14 | [Rock Slide](Rock-Slide) | Rock | Physical |
+| 18 | [Stomping Tantrum](Stomping-Tantrum) | Ground | Physical |
+| 22 | [Screech](Screech) | Normal | Status |
+| 26 | [Crunch](Crunch) | Dark | Physical |
+| 30 | [Earthquake](Earthquake) | Ground | Physical |
+| 34 | [Stone Edge](Stone-Edge) | Rock | Physical |
+| 38 | [Thrash](Thrash) | Normal | Physical |
+| 42 | [Sandstorm](Sandstorm) | Rock | Status |
+| 46 | [Hyper Beam](Hyper-Beam) | Normal | Special |
