@@ -31,13 +31,16 @@ Electric
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | **Evo** | [Fury Attack](Fury-Attack) | Normal | Physical |
+| 1 | [Fire Fang](Fire-Fang) | Fire | Physical |
+| 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
 | 1 | [Horn Attack](Horn-Attack) | Normal | Physical |
+| 1 | [Bulldoze](Bulldoze) | Ground | Physical |
 | 1 | [Growl](Growl) | Normal | Status |
 | 1 | [Brace](Brace) | Normal | Status |
-| 6 | [Flail](Flail) | Normal | Physical |
+| 6 | [Rapid Spin](Rapid-Spin) | Normal | Physical |
 | 10 | [Rollout](Rollout) | Rock | Physical |
-| 16 | [Bulldoze](Bulldoze) | Ground | Physical |
+| 16 | [Knock Off](Knock-Off) | Dark | Physical |
 | 22 | [Body Slam](Body-Slam) | Normal | Physical |
-| 28 | [Take Down](Take-Down) | Normal | Physical |
-| 34 | [Charm](Charm) | Fairy | Status |
-| 40 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 32 | [Stomping Tantrum](Stomping-Tantrum) | Ground | Physical |
+| 38 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 45 | [Earthquake](Earthquake) | Normal | Physical |
