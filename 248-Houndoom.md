@@ -36,4 +36,4 @@ It evolves from [Houndour](247-Houndour) starting at level 24.
 | 42 | [Foul Play](Foul-Play) | Dark | Physical |
 | 49 | [Flamethrower](Flamethrower) | Fire | Special |
 | 56 | [Crunch](Crunch) | Dark | Physical |
-| 66 | [Overheat](Overheat) | Fire | Special |
+| 63 | [Overheat](Overheat) | Fire | Special |
