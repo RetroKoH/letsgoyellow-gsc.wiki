@@ -29,3 +29,16 @@ None
 Ghost*
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
+| 1 | [Lick](Lick) | Ghost | Physical |
+| 7 | [Fury Attack](Fury-Attack) | Normal | Physical |
+| 14 | [Slash](Slash) | Normal | Physical |
+| 21 | [Play Rough](Play-Rough) | Fairy | Physical |
+| 28 | [Charm](Charm) | Fairy | Status |
+| 35 | [Rest](Rest) | Psychic | Status |
+| 42 | [Thrash](Thrash) | Normal | Physical |
