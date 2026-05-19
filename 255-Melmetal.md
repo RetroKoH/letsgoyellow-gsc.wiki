@@ -27,3 +27,21 @@ Normal, Flying, Rock, Bug, Steel, Grass, Psychic, Ice, Dragon, Fairy
 Poison*
 
 *_If the attacker has the Ability Potent Acid, this immunity is removed._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Thunder Punch](Thunder-Punch) | Electric | Physical |
+| 1 | [Thunder Shock](Thunder-Shock) | Electric | Special |
+| 1 | [Brace](Brace) | Normal | Status |
+| 8 | [Leer](Leer) | Normal | Status |
+| 15 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 22 | [Headbutt](Headbutt) | Normal | Physical |
+| 29 | [Acid Armor](Acid-Armor) | Poison | Status |
+| 36 | [Iron Head](Iron-Head) | Steel | Status |
+| 43 | [Flash Cannon](Flash-Cannon) | Steel | Special |
+| 50 | [Protect](Protect) | Normal | Status |
+| 58 | [Dynamic Punch](Dynamic-Punch) | Fighting | Physical |
+| 66 | [Double Iron Bash](Double-Iron-Bash) | Steel | Physical |
+| 74 | [Superpower](Superpower) | Fighting | Physical |
+| 82 | [Hyper Beam](Hyper-Beam) | Normal | Special |
