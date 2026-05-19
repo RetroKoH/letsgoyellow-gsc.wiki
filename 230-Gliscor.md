@@ -24,6 +24,9 @@ None
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | **Evo** | [Poison Jab](Poison-Jab) | Poison | Physical |
+| 1 | [Thunder Fang](Thunder-Fang) | Electric | Physical |
+| 1 | [Ice Fang](Ice-Fang) | Ice | Physical |
+| 1 | [Fire Fang](Fire-Fang) | Fire | Physical |
 | 1 | [Poison Sting](Poison-Sting) | Poison | Physical |
 | 1 | [Sand Attack](Sand-Attack) | Ground | Status |
 | 7 | [Brace](Brace) | Normal | Status |
