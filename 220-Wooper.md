@@ -21,3 +21,16 @@ None
 | **Sp. ATK:** | 25 |
 | **Sp. DEF:** | 25 |
 | **Speed:** | 15 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
+| 6 | [Water Gun](Water-Gun) | Water | Special |
+| 12 | [Haze](Haze) | Ice | Status |
+| 18 | [Body Slam](Body-Slam) | Normal | Physical |
+| 24 | [Waterfall](Waterfall) | Water | Physical |
+| 30 | [Amnesia](Amnesia) | Psychic | Status |
+| 36 | [Toxic](Toxic) | Poison | Status |
+| 42 | [Earthquake](Earthquake) | Ground | Physical |
