@@ -32,3 +32,21 @@ Fighting, Fire*, Water, Ice*, Dark
 †_Bug Resistance removed due to type matchup changes._  
 ### Immunities
 Dragon
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Water Gun](Water-Gun) | Water | Special |
+| 1 | [Leer](Leer) | Normal | Status |
+| 3 | [Helping Hand](Helping-Hand) | Normal | Status |
+| 6 | [Bubble Beam](Bubble-Beam) | Water | Special |
+| 9 | [Charm](Charm) | Fairy | Status |
+| 12 | [Body Slam](Body-Slam) | Normal | Physical |
+| 15 | [Rollout](Rollout) | Rock | Physical |
+| 18 | [Defense Curl](Defense Curl) | Normal | Status |
+| 21 | [Take Down](Take-Down) | Normal | Physical |
+| 24 | [Play Rough](Play-Rough) | Fairy | Physical |
+| 27 | [Rain Dance](Rain-Dance) | Water | Status |
+| 30 | [Hydro Pump](Hydro-Pump) | Water | Special |
+| 33 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 36 | [Superpower](Superpower) | Fighting | Physical |
