@@ -26,3 +26,18 @@ Ground
 Flying, Steel, Electric
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 6 | [Thunder Shock](Thunder-Shock) | Electric | Special |
+| 11 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 18 | [Take Down](Take-Down) | Normal | Special |
+| 24 | [Confuse Ray](Confuse-Ray) | Ghost | Status |
+| 32 | [Thunderbolt](Thunderbolt) | Electric | Special |
+| 38 | [Signal Beam](Signal-Beam) | Bug | Special |
+| 43 | [Light Screen](Light-Screen) | Fairy | Status |
+| 48 | [Dazzling Gleam](Dazzling-Gleam) | Fairy | Special |
+| 52 | [Thunder](Thunder) | Electric | Special |
