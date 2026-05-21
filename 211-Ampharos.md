@@ -19,3 +19,19 @@ It evolves from [Flaaffy](210-Flaaffy) starting at level 30. It is the final for
 | **Sp. ATK:** | 115 |
 | **Sp. DEF:** | 90 |
 | **Speed:** | 55 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Thunder Punch](Thunder-Punch) | Electric | Physical |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 6 | [Thunder Shock](Thunder-Shock) | Electric | Special |
+| 11 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 18 | [Take Down](Take-Down) | Normal | Special |
+| 24 | [Confuse Ray](Confuse-Ray) | Ghost | Status |
+| 33 | [Thunderbolt](Thunderbolt) | Electric | Special |
+| 40 | [Signal Beam](Signal-Beam) | Bug | Special |
+| 46 | [Light Screen](Light-Screen) | Fairy | Status |
+| 52 | [Dazzling Gleam](Dazzling-Gleam) | Fairy | Special |
+| 56 | [Thunder](Thunder) | Electric | Special |
