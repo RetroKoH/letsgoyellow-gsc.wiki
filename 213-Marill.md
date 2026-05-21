@@ -43,7 +43,7 @@ Dragon
 | 9 | [Charm](Charm) | Fairy | Status |
 | 12 | [Body Slam](Body-Slam) | Normal | Physical |
 | 15 | [Rollout](Rollout) | Rock | Physical |
-| 18 | [Defense Curl](Defense Curl) | Normal | Status |
+| 18 | [Brace](Brace) | Normal | Status |
 | 21 | [Take Down](Take-Down) | Normal | Physical |
 | 24 | [Play Rough](Play-Rough) | Fairy | Physical |
 | 27 | [Rain Dance](Rain-Dance) | Water | Status |
