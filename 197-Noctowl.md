@@ -28,3 +28,19 @@ Rock, Electric, Ice
 Fighting, Bug, Grass
 ### Immunities
 Ground
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Fly](Fly) | Flying | Physical |
+| 1 | [Peck](Peck) | Flying | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 3 | [Strike](Strike) | Normal | Physical |
+| 7 | [Hypnosis](Hypnosis) | Psychic | Status |
+| 11 | [Confusion](Confusion) | Psychic | Special |
+| 14 | [Reflect](Reflect) | Psychic | Status |
+| 18 | [Air Slash](Air-Slash) | Flying | Special |
+| 26 | [Take Down](Take-Down) | Normal | Physical |
+| 34 | [Roost](Roost) | Flying | Status |
+| 42 | [Moonblast](Moonblast) | Fairy | Special |
+| 50 | [Dream Eater](Dream-Eater) | Dark | Special |
