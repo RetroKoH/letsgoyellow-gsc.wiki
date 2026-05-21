@@ -31,3 +31,13 @@ Dark
 Ghost*, Dragon
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Water Gun](Water-Gun) | Water | Special |
+| 1 | [Leer](Leer) | Normal | Status |
+| 3 | [Helping Hand](Helping-Hand) | Normal | Status |
+| 6 | [Bubble Beam](Bubble-Beam) | Water | Special |
+| 9 | [Charm](Charm) | Fairy | Status |
+| 12 | [Body Slam](Body-Slam) | Normal | Physical |
