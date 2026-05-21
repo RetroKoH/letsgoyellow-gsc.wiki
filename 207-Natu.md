@@ -19,3 +19,15 @@ None
 | **Sp. ATK:** | 70 |
 | **Sp. DEF:** | 45 |
 | **Speed:** | 70 |
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Peck](Peck) | Flying | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
+| 7 | [Teleport](Teleport) | Psychic | Status |
+| 13 | [Confuse Ray](Confuse-Ray) | Ghost | Status |
+| 20 | [Night Shade](Night-Shade) | Ghost | Special |
+| 27 | [Confuse Ray](Confuse-Ray) | Ghost | Status |
+| 33 | [Wish](Wish) | Normal | Status |
+| 40 | [Psychic](Psychic) | Psychic | Special |
