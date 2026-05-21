@@ -34,6 +34,7 @@ Ghost*
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
 | **Evo** | [Agility](Agility) | Psychic | Status |
+| 1 | [Coil](Coil) | Poison | Status |
 | 1 | [Strike](Strike) | Normal | Physical |
 | 1 | [Growl](Growl) | Normal | Status |
 | 4 | [Brace](Brace) | Normal | Status |
