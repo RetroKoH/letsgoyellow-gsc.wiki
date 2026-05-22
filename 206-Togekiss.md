@@ -48,3 +48,4 @@ Ground, Dragon
 | 36 | [Ancient-Power](Ancient-Power) | Rock | Special |
 | 42 | [Wish](Wish) | Normal | Status |
 | 48 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 54 | [Moonblast](Moonblast) | Fairy | Special |
