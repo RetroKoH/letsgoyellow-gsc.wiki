@@ -25,16 +25,18 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | [Gust](Gust) | Flying | Special |
 | 1 | [Confusion](Confusion) | Psychic | Physical |
-| 7 | [Hypnosis](Hypnosis) | Psychic | Status |
-| 14 | [Leer](Leer) | Normal | Status |
-| 21 | [Psycho Cut](Psycho-Cut) | Psychic | Special |
-| 28 | [Agility](Agility) | Psychic | Status |
-| 35 | [Ancient Power](Ancient-Power) | Normal | Special |
-| 42 | [Psybeam](Psybeam) | Psychic | Special |
-| 49 | [Roost](Roost) | Flying | Status |
-| 56 | [Trick Room](Trick-Room) | Psychic | Status |
-| 63 | [Psychic](Psychic) | Psychic | Special |
-| 70 | [Hurricane](Hurricane) | Flying | Special |
+| 8 | [Hypnosis](Hypnosis) | Psychic | Status |
+| 15 | [Leer](Leer) | Normal | Status |
+| 22 | [Psycho Cut](Psycho-Cut) | Psychic | Special |
+| 29 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 36 | [Psybeam](Psybeam) | Psychic | Special |
+| 43 | [Agility](Agility) | Psychic | Status |
+| 50 | [Calm Mind](Calm Mind) | Psychic | Status |
+| 57 | [Aurora Veil](Aurora-Veil) | Ice | Status |
+| 64 | [Roost](Roost) | Flying | Status |
+| 71 | [Fly](Fly) | Flying | Physical |
+| 78 | [Psychic](Psychic) | Psychic | Special |
+| 85 | [Hurricane](Hurricane) | Flying | Special |
 
 # How to Obtain
 Galarian Articuno is found roaming after you show Articuno to Bill during the post-game.
