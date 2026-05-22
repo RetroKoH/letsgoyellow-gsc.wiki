@@ -33,7 +33,7 @@ Ground, Dragon
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| **Evo** | [Air Slash](Air Slash) | Flying | Special |
+| **Evo** | [Air Slash](Air-Slash) | Flying | Special |
 | 1 | [Gust](Gust) | Flying | Special |
 | 1 | [Fly](Fly) | Flying | Physical |
 | 1 | [Extreme Speed](Extreme-Speed) | Normal | Physical |
