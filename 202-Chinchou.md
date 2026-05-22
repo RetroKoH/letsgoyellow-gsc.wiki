@@ -28,10 +28,11 @@ None
 | 6 | [Thunder Shock](Thunder-Shock) | Electric | Special |
 | 12 | [Confuse Ray](Confuse-Ray) | Ghost | Status |
 | 18 | [Bubble Beam](Bubble-Beam) | Water | Special |
-| 24 | [Thunderbolt](Thunderbolt) | Electric | Special |
-| 30 | [Flail](Flail) | Normal | Physical |
-| 36 | [Take Down](Take-Down) | Normal | Physical |
-| 42 | [Hydro Pump](Hydro-Pump) | Water | Special |
+| 24 | [Signal Beam](Signal-Beam) | Bug | Special |
+| 30 | [Thunderbolt](Thunderbolt) | Electric | Special |
+| 36 | [Flail](Flail) | Normal | Physical |
+| 42 | [Take Down](Take-Down) | Normal | Physical |
+| 48 | [Hydro Pump](Hydro-Pump) | Water | Special |
 
 # How to Obtain
 Chinchou is a rare water encounter found only at night. They start to appear after the player defeats the Elite Four and becomes Champion.
