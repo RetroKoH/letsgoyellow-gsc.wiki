@@ -26,3 +26,18 @@ Ice, Dragon, Fairy
 Fire, Water, Grass, Electric
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Wrap](Wrap) | Normal | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
+| 7 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 14 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
+| 21 | [Agility](Agility) | Psychic | Status |
+| 28 | [Dragon Tail](Dragon-Tail) | Dragon | Physical |
+| 37 | [Body Slam](Body-Slam) | Normal | Physical |
+| 46 | [Rain Dance](Rain-Dance) | Water | Status |
+| 55 | [Dragon Dance](Dragon-Dance) | Dragon | Status |
+| 64 | [Outrage](Dragon-Dance) | Dragon | Physical |
+| 73 | [Hyper Beam](Hyper-Beam) | Dragon | Special |
