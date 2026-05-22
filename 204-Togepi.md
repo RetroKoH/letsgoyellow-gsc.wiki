@@ -30,5 +30,19 @@ Fighting, Dark
 ### Immunities
 Dragon
 
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 6 | [Metronome](Metronome) | Normal | Status |
+| 12 | [Charm](Charm) | Fairy | Status |
+| 18 | [Draining Kiss](Draining-Kiss) | Fairy | Special |
+| 24 | [Encore](Encore) | Normal | Status |
+| 30 | [Yawn](Yawn) | Normal | Status |
+| 36 | [Ancient-Power](Ancient-Power) | Rock | Special |
+| 42 | [Wish](Wish) | Normal | Status |
+| 48 | [Double-Edge](Double-Edge) | Normal | Physical |
+
 # How to Obtain
 Togepi is given to the player as an Egg. Subsequent acquisition is only possible via breeding.
