@@ -30,5 +30,20 @@ Poison, Rock, Steel, Electric, Ice
 ### Immunities
 Ground, Dragon
 
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Gust](Gust) | Flying | Special |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 6 | [Metronome](Metronome) | Normal | Status |
+| 12 | [Charm](Charm) | Fairy | Status |
+| 18 | [Draining Kiss](Draining-Kiss) | Fairy | Special |
+| 24 | [Encore](Encore) | Normal | Status |
+| 30 | [Yawn](Yawn) | Normal | Status |
+| 36 | [Ancient-Power](Ancient-Power) | Rock | Special |
+| 42 | [Wish](Wish) | Normal | Status |
+| 48 | [Double-Edge](Double-Edge) | Normal | Physical |
+
 # How to Obtain
 Togetic can be found in the Safari Zone during the post-game.
