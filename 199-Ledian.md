@@ -19,3 +19,18 @@ It evolves from [Ledyba](198-Ledyba) starting at level 18.
 * [Swarm](Swarm)
 * [Early Bird](Early-Bird)
 * [Iron Fist](Iron-Fist) (_Hidden_)
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 6 | [Swift](Swift) | Normal | Special |
+| 12 | [Light Screen](Light-Screen) | Psychic | Status |
+| 12 | [Reflect](Reflect) | Psychic | Status |
+| 16 | [Mach Punch](Mach-Punch) | Fighting | Physical |
+| 21 | [Roost](Roost) | Flying | Status |
+| 26 | [Helping Hand](Helping-Hand) | Normal | Status |
+| 31 | [Agility](Agility) | Psychic | Status |
+| 36 | [Bug Buzz](Bug-Buzz) | Bug | Special |
+| 41 | [Air Slash](Air-Slash) | Flying | Special |
+| 46 | [Double-Edge](Double-Edge) | Normal | Physical |
