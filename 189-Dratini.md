@@ -26,3 +26,9 @@ Ice, Dragon, Fairy
 Fire, Water, Grass, Electric
 ### Immunities
 None
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Wrap](Wrap) | Normal | Physical |
+| 1 | [Leer](Leer) | Normal | Status |
