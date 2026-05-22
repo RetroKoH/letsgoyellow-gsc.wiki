@@ -32,18 +32,20 @@ Ground
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Peck](Peck) | Flying | Physical |
-| 1 | [Double Kick](Double-Kick) | Fighting | Physical |
-| 7 | [Double Team](Double-Team) | Electric | Status |
-| 14 | [Leer](Leer) | Normal | Status |
-| 21 | [Drill Peck](Drill-Peck) | Flying | Physical |
-| 28 | [Agility](Agility) | Psychic | Status |
-| 35 | [Ancient Power](Ancient-Power) | Rock | Special |
-| 42 | [Brick Break](Brick-Break) | Fighting | Physical |
-| 49 | [Roost](Roost) | Flying | Status |
-| 56 | [Bulk Up](Bulk-Up) | Fighting | Status |
-| 63 | [Close Combat](Close-Combat) | Fighting | Physical |
-| 70 | [High Jump Kick](High-Jump-Kick) | Fighting | Physical |
+| 1 | [Wing Attack](Wing-Attack) | Flying | Physical |
+| 1 | [Ember](Ember) | Fire | Special |
+| 8 | [Fire Spin](Fire-Spin) | Fire | Special |
+| 15 | [Leer](Leer) | Normal | Status |
+| 22 | [Air Slash](Air-Slash) | Flying | Special |
+| 29 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 36 | [Flamethrower](Flamethrower) | Fire | Special |
+| 43 | [Agility](Agility) | Psychic | Status |
+| 50 | [Sunny Day](Sunny-Day) | Fire | Status |
+| 57 | [Reflect](Reflect) | Psychic | Status |
+| 64 | [Roost](Roost) | Flying | Status |
+| 71 | [Fly](Fly) | Flying | Physical |
+| 78 | [Solar Beam](Solar-Beam) | Grass | Special |
+| 85 | [Hurricane](Hurricane) | Flying | Special |
 
 # How to Obtain
 Moltres is found in the Cinnabar Volcano after the player has defeated Thu-Fi-Zer in the Silph Co. building.
