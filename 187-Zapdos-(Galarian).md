@@ -25,16 +25,18 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | [Peck](Peck) | Flying | Physical |
 | 1 | [Double Kick](Double-Kick) | Fighting | Physical |
-| 7 | [Double Team](Double-Team) | Electric | Status |
-| 14 | [Leer](Leer) | Normal | Status |
-| 21 | [Drill Peck](Drill-Peck) | Flying | Physical |
-| 28 | [Agility](Agility) | Psychic | Status |
-| 35 | [Ancient Power](Ancient-Power) | Rock | Special |
-| 42 | [Brick Break](Brick-Break) | Fighting | Physical |
-| 49 | [Roost](Roost) | Flying | Status |
-| 56 | [Bulk Up](Bulk-Up) | Fighting | Status |
-| 63 | [Close Combat](Close-Combat) | Fighting | Physical |
-| 70 | [High Jump Kick](High-Jump-Kick) | Fighting | Physical |
+| 8 | [Work Up](Work-Up) | Normal | Status |
+| 15 | [Leer](Leer) | Normal | Status |
+| 22 | [Drill Peck](Drill-Peck) | Flying | Physical |
+| 29 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 36 | [Counter](Counter) | Fighting | Physical |
+| 43 | [Agility](Agility) | Psychic | Status |
+| 50 | [Bulk Up](Bulk-Up) | Fighting | Status |
+| 57 | [Light Screen](Light-Screen) | Psychic | Status |
+| 64 | [Roost](Roost) | Flying | Status |
+| 71 | [Fly](Fly) | Flying | Physical |
+| 78 | [High Jump Kick](High-Jump-Kick) | Fighting  | Physical |
+| 85 | [Hurricane](Hurricane) | Flying | Special |
 
 # How to Obtain
 Galarian Zapdos is found roaming after you show Zapdos to Bill during the post-game.
