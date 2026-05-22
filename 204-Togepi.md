@@ -40,9 +40,10 @@ Dragon
 | 18 | [Draining Kiss](Draining-Kiss) | Fairy | Special |
 | 24 | [Encore](Encore) | Normal | Status |
 | 30 | [Yawn](Yawn) | Normal | Status |
-| 36 | [Ancient-Power](Ancient-Power) | Rock | Special |
+| 36 | [Ancient Power](Ancient-Power) | Rock | Special |
 | 42 | [Wish](Wish) | Normal | Status |
 | 48 | [Double-Edge](Double-Edge) | Normal | Physical |
+| 54 | [Moonblast](Moonblast) | Fairy | Special |
 
 # How to Obtain
 Togepi is given to the player as an Egg. Subsequent acquisition is only possible via breeding.
