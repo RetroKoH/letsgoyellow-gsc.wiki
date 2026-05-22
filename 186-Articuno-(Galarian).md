@@ -20,5 +20,21 @@ None
 | **Sp. DEF:** | 100 |
 | **Speed:** | 95 |
 
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Gust](Gust) | Flying | Special |
+| 1 | [Confusion](Confusion) | Psychic | Physical |
+| 7 | [Hypnosis](Hypnosis) | Psychic | Status |
+| 14 | [Leer](Leer) | Normal | Status |
+| 21 | [Psycho Cut](Psycho-Cut) | Psychic | Special |
+| 28 | [Agility](Agility) | Psychic | Status |
+| 35 | [Ancient Power](Ancient-Power) | Normal | Special |
+| 42 | [Psybeam](Psybeam) | Psychic | Special |
+| 49 | [Roost](Roost) | Flying | Status |
+| 56 | [Trick Room](Trick-Room) | Psychic | Status |
+| 63 | [Psychic](Psychic) | Psychic | Special |
+| 70 | [Hurricane](Hurricane) | Flying | Special |
+
 # How to Obtain
 Galarian Articuno is found roaming after you show Articuno to Bill during the post-game.
