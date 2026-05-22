@@ -32,3 +32,12 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | [Wrap](Wrap) | Normal | Physical |
 | 1 | [Leer](Leer) | Normal | Status |
+| 7 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 14 | [Dragon Breath](Dragon-Breath) | Dragon | Special |
+| 21 | [Agility](Agility) | Psychic | Status |
+| 28 | [Dragon Tail](Dragon-Tail) | Dragon | Physical |
+| 35 | [Body Slam](Body-Slam) | Normal | Physical |
+| 42 | [Rain Dance](Rain-Dance) | Water | Status |
+| 49 | [Dragon Dance](Dragon-Dance) | Dragon | Status |
+| 56 | [Outrage](Dragon-Dance) | Dragon | Physical |
+| 63 | [Hyper Beam](Hyper-Beam) | Dragon | Special |
