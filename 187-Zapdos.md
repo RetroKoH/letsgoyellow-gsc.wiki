@@ -26,16 +26,18 @@ None
 | :---: | :---: | :---: | :---: |
 | 1 | [Peck](Peck) | Flying | Physical |
 | 1 | [Thunder Shock](Thunder-Shock) | Electric | Special |
-| 7 | [Thunder Wave](Thunder-Wave) | Electric | Status |
-| 14 | [Leer](Leer) | Normal | Status |
-| 21 | [Drill Peck](Drill-Peck) | Flying | Physical |
-| 28 | [Agility](Agility) | Psychic | Status |
-| 35 | [Ancient Power](Ancient-Power) | Rock | Special |
-| 42 | [Thunderbolt](Thunderbolt) | Electric | Special |
-| 49 | [Roost](Roost) | Flying | Status |
-| 56 | [Rain Dance](Rain-Dance) | Water | Status |
-| 63 | [Thunder](Thunder) | Electric | Special |
-| 70 | [Fly](Fly) | Flying | Physical |
+| 8 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 15 | [Leer](Leer) | Normal | Status |
+| 22 | [Drill Peck](Drill-Peck) | Flying | Physical |
+| 29 | [Ancient Power](Ancient-Power) | Rock | Special |
+| 36 | [Thunderbolt](Thunderbolt) | Electric | Special |
+| 43 | [Agility](Agility) | Psychic | Status |
+| 50 | [Rain Dance](Rain-Dance) | Water | Status |
+| 57 | [Light Screen](Light-Screen) | Psychic | Status |
+| 64 | [Roost](Roost) | Flying | Status |
+| 71 | [Fly](Fly) | Flying | Physical |
+| 78 | [Thunder](Thunder) | Electric | Special |
+| 85 | [Hurricane](Hurricane) | Flying | Special |
 
 # How to Obtain
 Zapdos is found in the Power Plant after the player has defeated Thu-Fi-Zer in the Silph Co. building.
