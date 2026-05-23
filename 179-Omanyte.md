@@ -20,8 +20,6 @@ None
 | **Sp. DEF:** | 55 |
 | **Speed:** | 35 |
 
-Start - Wrap	Start - Defense Curl	L6 - Rollout	L11 - Sand Attack	L16 - Water Gun	L21 - Leer	L26 - Ancient Power	L31 - Protect	L36 - Rock Throw	L41 - Rock Blast	L46 - Surf
-
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
