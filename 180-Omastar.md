@@ -23,7 +23,7 @@ None
 # Learnset
 | Level | Move | Type | Category |
 | :---: | :---: | :---: | :---: |
-| 1 | [Crunch](Crunch) | Dark | Physical |
+| **Evo** | [Crunch](Crunch) | Dark | Physical |
 | 1 | [Wrap](Wrap) | Normal | Physical |
 | 1 | [Brace](Brace) | Normal | Status |
 | 6 | [Rollout](Rollout) | Rock | Special |
