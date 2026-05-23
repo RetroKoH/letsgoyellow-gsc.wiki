@@ -31,6 +31,6 @@ It evolves into [Kabutops](182-Kabutops) starting at level 40.
 | 21 | [Leer](Leer) | Normal | Status |
 | 26 | [Ancient Power](Ancient-Power) | Rock | Special |
 | 31 | [Protect](Protect) | Normal | Status |
-| 36 | [Rock Throw](Rock-Throw) | Normal | Physical |
+| 36 | [Rock Throw](Rock-Throw) | Rock | Physical |
 | 41 | [Mega Drain](Mega-Drain) | Grass | Special |
 | 46 | [Surf](Surf) | Water | Special |
