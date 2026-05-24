@@ -31,3 +31,20 @@ None
 Ghost*
 
 *_If the attacker has the Ability Night Vision, this immunity is removed. If Porygon-Z has the Ability Glitch, and the Ghost immunity is removed, nothing else about the type interaction changes._
+
+# Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| **Evo** | [Nasty Plot](Nasty-Plot) | Psychic | Status |
+| 1 | [Brace](Brace) | Normal | Status |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Recycle](Recycle) | Normal | Status |
+| 4 | [Thunder Shock](Thunder-Shock) | Electric | Special |
+| 10 | [Agility](Agility) | Psychic | Status |
+| 14 | [Psybeam](Psybeam) | Psychic | Special |
+| 20 | [Thunder Wave](Thunder-Wave) | Electric | Status |
+| 24 | [Signal Beam](Signal-Beam) | Bug | Special |
+| 30 | [Reflect](Reflect) | Psychic | Status |
+| 34 | [Tri Attack](Tri-Attack) | Normal | Special |
+| 40 | [Recover](Recover) | Normal | Status |
+| 50 | [Hyper Beam](Hyper-Beam) | Normal | Special |
