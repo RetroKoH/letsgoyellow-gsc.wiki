@@ -38,3 +38,19 @@ None
 Ghost*
 
 *_If the attacker has the Ability Night Vision, this immunity is removed._
+
+# Learnset
+| Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Swift | L21 - Bite | L24 - Headbutt | L27 - Take Down | L30 - Helping Hand | L36 - Double-Edge |   |   |   |   |   |   |   |   |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+Evo - Water Gun | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Haze | L21 - Water Pulse | L24 - Aurora Beam | L27 - Take Down | L28 - Acid Armor | L35 - Hydro Pump |
+Evo - Thunder Shock | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Thunder Wave | L21 - Pin Missile | L24 - Thunderbolt | L27 - Take Down | L28 - Agility | L35 - Thunder |
+Evo - Ember | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Poison Gas | L21 - Fire Spin | L24 - Flamethrower | L27 - Take Down | L28 - Work Up | L35 - Flare Blitz |
+Evo - Confusion | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Swift | L21 - Psybeam | L24 - Healing Light | L27 - Take Down | L28 - Calm Mind | L35 - Psychic |
+Evo - Pursuit | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Confuse Ray | L21 - Snarl | L24 - Healing Light | L27 - Take Down | L28 - Taunt | L35 - Foul Play |
+Evo - Razor Leaf | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Swords Dance | L21 - Mega Drain | L24 - Healing Light | L27 - Take Down | L28 - Sunny Day | L35 - Leaf Blade |
+Evo - Icy Wind | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Ice Shard | L21 - Mirror Coat | L24 - Freeze-Dry | L27 - Take Down | L28 - Hail | L35 - Blizzard |
+Evo - Disarming Voice | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Swift | L21 - Dazzling Gleam | L24 - Play Rough | L27 - Take Down | L28 - Rest | L35 - Moonblast |
+
+<!--EndFragment-->
+</body>
+</html>
