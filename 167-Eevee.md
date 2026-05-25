@@ -40,6 +40,15 @@ Ghost*
 *_If the attacker has the Ability Night Vision, this immunity is removed._
 
 # Learnset
+| Level | Move | Type | Category |
+| :---: | :---: | :---: | :---: |
+| 1 | [Strike](Strike) | Normal | Physical |
+| 1 | [Growl](Growl) | Normal | Status |
+| 5 | [Leer](Leer) | Normal | Status |
+| 8 | [Quick Attack](Quick-Attack) | Normal | Physical |
+| 5 | [Sand Attack](Sand Attack) | Ground | Status |
+
+# Learnset
 | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Swift | L21 - Bite | L24 - Headbutt | L27 - Take Down | L30 - Helping Hand | L36 - Double-Edge |   |   |   |   |   |   |   |   |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 Evo - Water Gun | Start - Yawn | Start - Charm | Start - Swift | Start - Bite | Start - Take Down | Start - Helping Hand | Start - Double-Edge | Start - Strike | Start - Growl | L3 - Leer | L6 - Quick Attack | L9 - Sand Attack | L12 - Double Kick | L15 - Charm | L18 - Haze | L21 - Water Pulse | L24 - Aurora Beam | L27 - Take Down | L28 - Acid Armor | L35 - Hydro Pump |
